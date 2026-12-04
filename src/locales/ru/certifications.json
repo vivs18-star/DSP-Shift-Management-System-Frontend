@@ -1,0 +1,50 @@
+{
+  "title": "Сертификаты и лицензии",
+  "description": "Добавляйте записи о сертификатах и лицензиях по каждому DSP с отслеживанием срока действия.",
+  "addNew": "Добавить",
+  "search": "Поиск по DSP или описанию",
+  "loading": "Загрузка...",
+  "download": "Скачать",
+  "notUploaded": "Не загружено",
+  "noRecords": "Записи не найдены.",
+  "certificationCount_one": "{{count}} сертификат",
+  "certificationCount_few": "{{count}} сертификата",
+  "certificationCount_many": "{{count}} сертификатов",
+  "certificationCount_other": "{{count}} сертификата",
+  "expandDsp": "Развернуть сертификаты",
+  "collapseDsp": "Свернуть сертификаты",
+  "columns": {
+    "dsp": "DSP",
+    "certifications": "Сертификаты",
+    "submissionDate": "Дата подачи",
+    "description": "Описание",
+    "expirationDate": "Срок действия",
+    "document": "Документ",
+    "action": "Действие"
+  },
+  "addTitle": "Добавить сертификат/лицензию",
+  "editTitle": "Редактировать сертификат/лицензию",
+  "deleteTitle": "Удалить сертификат/лицензию",
+  "deleteDescription": "Вы уверены, что хотите удалить эту строку?",
+  "form": {
+    "dsp": "DSP",
+    "selectDsp": "Выберите DSP",
+    "submissionDate": "Дата подачи",
+    "description": "Описание",
+    "descriptionPlaceholder": "Введите сведения...",
+    "expirationDate": "Срок действия",
+    "datePlaceholder": "MM/DD/YYYY",
+    "remove": "Удалить",
+    "unnamedDsp": "DSP без имени",
+    "supportingDocument": "Сопроводительный документ",
+    "dragDrop": "Перетащите файл сюда или",
+    "chooseFile": "выберите файл",
+    "acceptedFormats": "Допустимые форматы: PDF, DOC/DOCX, изображения",
+    "downloadExisting": "Скачать существующий файл",
+    "uploadToReplace": "Загрузите файл, чтобы заменить его."
+  },
+  "tooltips": {
+    "edit": "Изменить",
+    "delete": "Удалить"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Events",
+  "createEvent": "Create Event",
+  "editEvent": "Edit Event",
+  "noEvents": "No events in this range.",
+  "syncButton": "Set Calendar Subscription Feed",
+  "syncWarning": "Anyone with the subscription URL can read your event titles, locations, and reminder settings. Do not put client names or other sensitive details in titles/locations, and regenerate the link if it is shared by mistake.",
+  "copyUrl": "Copy subscription URL",
+  "regenerate": "Regenerate link",
+  "regenerateConfirm": "Regenerate this subscription link? The old URL will stop working, and you will need to update it in Google, Outlook, or Apple Calendar.",
+  "regenerated": "Subscription link regenerated",
+  "copied": "Subscription URL copied",
+  "subscription": {
+    "modalTitle": "Set Calendar Subscription Feed",
+    "chooseProvider": "Choose your calendar app",
+    "selectPrompt": "Select Google Calendar, Outlook, or Apple Calendar to see setup steps and your subscription URL.",
+    "yourUrl": "Your subscription URL",
+    "loadingUrl": "Loading your subscription URL…",
+    "howItWorksTitle": "How this feed works",
+    "howItWorks": {
+      "notRealtime": "This is not instant/real-time sync. Your calendar app periodically refreshes the feed.",
+      "refresh": "Refresh timing is controlled by the calendar app (often about every few hours; sometimes sooner or later).",
+      "updates": "New events, updates, and cancelled/deleted events from Unity appear on the next refresh.",
+      "direction": "Sync is one-way: Unity → your personal calendar. Changes made in Google/Outlook/Apple do not update Unity.",
+      "prefix": "Events appear with a U- prefix (for example U-Lunch with DSP).",
+      "reminders": "Reminder 1 and Reminder 2 from Unity are included in the feed as calendar alarms."
+    },
+    "providers": {
+      "google": {
+        "label": "Google Calendar",
+        "title": "Add this feed in Google Calendar",
+        "steps": [
+          "Open Google Calendar on a computer (web).",
+          "On the left, next to Other calendars, click + and choose From URL.",
+          "Paste the subscription URL below.",
+          "Click Add calendar. Events usually appear after Google refreshes the feed (not always immediately)."
+        ]
+      },
+      "outlook": {
+        "label": "Outlook",
+        "title": "Add this feed in Outlook",
+        "steps": [
+          "Open Outlook on the web (outlook.live.com or your work Outlook), or Outlook desktop.",
+          "Go to Calendar → Add calendar → Subscribe from web (wording may vary slightly).",
+          "Paste the subscription URL below and save.",
+          "Outlook will refresh on its own schedule; new or updated Unity events appear after the next refresh."
+        ]
+      },
+      "apple": {
+        "label": "Apple Calendar",
+        "title": "Add this feed in Apple Calendar",
+        "steps": [
+          "On iPhone/iPad: Settings → Calendar → Accounts → Add Account → Other → Add Subscribed Calendar.",
+          "On Mac: Calendar app → File → New Calendar Subscription.",
+          "Paste the subscription URL below and save.",
+          "Apple Calendar refreshes periodically; allow time for the first sync and later updates."
+        ]
+      }
+    }
+  },
+  "addToCalendar": {
+    "title": "Add to calendar",
+    "hint": "Adds a one-time copy with a U- prefix. Reminder 1/2 are included in .ics (Apple / Download). Google and Outlook web links cannot set custom reminders.",
+    "oneTimeNote": "One-time personal copy (U- title). .ics includes your reminders; Google/Outlook web add uses their default reminder settings.",
+    "google": "Google Calendar",
+    "outlook": "Outlook",
+    "apple": "Apple Calendar (.ics + reminders)",
+    "downloadIcs": "Download .ics file (includes reminders)"
+  },
+  "form": {
+    "title": "Title",
+    "description": "Description",
+    "allDay": "All day",
+    "startsAt": "Starts",
+    "endsAt": "Ends",
+    "startTime": "Start time",
+    "endTime": "End time",
+    "location": "Location (optional)",
+    "reminder1": "Reminder 1",
+    "reminder2": "Reminder 2",
+    "noReminder": "None",
+    "audience": "Audience"
+  },
+  "reminders": {
+    "0": "At time of event",
+    "5": "5 minutes before",
+    "15": "15 minutes before",
+    "30": "30 minutes before",
+    "60": "1 hour before",
+    "1440": "1 day before"
+  },
+  "deleteConfirm": "Delete this event?",
+  "delete": "Delete",
+  "save": "Save",
+  "cancel": "Cancel",
+  "details": "Event details",
+  "monthStartAt": "Starts {{time}}",
+  "allDay": "All day",
+  "moreCount": "+{{count}} more",
+  "weekdays": {
+    "sun": "Sun",
+    "mon": "Mon",
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat"
+  }
+}

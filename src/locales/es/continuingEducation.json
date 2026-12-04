@@ -1,0 +1,50 @@
+{
+  "title": "Educación continua",
+  "description": "Agregue registros de educación continua por DSP con seguimiento de vencimiento.",
+  "addNew": "Agregar nuevo",
+  "search": "Buscar por DSP o descripción",
+  "loading": "Cargando...",
+  "download": "Descargar",
+  "notUploaded": "No cargado",
+  "noRecords": "No se encontraron registros.",
+  "recordCount_one": "{{count}} registro",
+  "recordCount_other": "{{count}} registros",
+  "expandDsp": "Expandir educación continua",
+  "collapseDsp": "Contraer educación continua",
+  "columns": {
+    "dsp": "DSP",
+    "records": "Registros",
+    "submissionDate": "Fecha de envío",
+    "description": "Descripción",
+    "hours": "Horas",
+    "expirationDate": "Fecha de vencimiento",
+    "document": "Documento",
+    "action": "Acción"
+  },
+  "addTitle": "Agregar educación continua",
+  "editTitle": "Editar educación continua",
+  "deleteTitle": "Eliminar educación continua",
+  "deleteDescription": "¿Está seguro de que desea eliminar esta fila?",
+  "form": {
+    "dsp": "DSP",
+    "selectDsp": "Seleccionar DSP",
+    "submissionDate": "Fecha de envío",
+    "description": "Descripción",
+    "descriptionPlaceholder": "Ingrese detalles...",
+    "hours": "Horas",
+    "expirationDate": "Fecha de vencimiento",
+    "datePlaceholder": "MM/DD/AAAA",
+    "remove": "Eliminar",
+    "unnamedDsp": "DSP sin nombre",
+    "supportingDocument": "Documento de respaldo",
+    "dragDrop": "Arrastre y suelte un archivo aquí, o",
+    "chooseFile": "elija un archivo",
+    "acceptedFormats": "Aceptados: PDF, DOC/DOCX, imágenes",
+    "downloadExisting": "Descargar archivo existente",
+    "uploadToReplace": "Cargue un archivo para reemplazarlo."
+  },
+  "tooltips": {
+    "edit": "Editar",
+    "delete": "Eliminar"
+  }
+}

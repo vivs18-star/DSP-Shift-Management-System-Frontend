@@ -1,0 +1,109 @@
+{
+  "title": "Eventos",
+  "createEvent": "Crear evento",
+  "editEvent": "Editar evento",
+  "noEvents": "No hay eventos en este rango.",
+  "syncButton": "Configurar suscripción del calendario",
+  "syncWarning": "Cualquiera con la URL de suscripción puede leer los títulos, ubicaciones y recordatorios de sus eventos. No incluya nombres de clientes ni otros datos sensibles en títulos/ubicaciones, y regenere el enlace si se comparte por error.",
+  "copyUrl": "Copiar URL de suscripción",
+  "regenerate": "Regenerar enlace",
+  "regenerateConfirm": "¿Regenerar este enlace de suscripción? La URL anterior dejará de funcionar y deberá actualizarla en Google, Outlook o Apple Calendar.",
+  "regenerated": "Enlace de suscripción regenerado",
+  "copied": "URL de suscripción copiada",
+  "subscription": {
+    "modalTitle": "Configurar suscripción del calendario",
+    "chooseProvider": "Elija su aplicación de calendario",
+    "selectPrompt": "Seleccione Google Calendar, Outlook o Apple Calendar para ver los pasos y su URL de suscripción.",
+    "yourUrl": "Su URL de suscripción",
+    "loadingUrl": "Cargando su URL de suscripción…",
+    "howItWorksTitle": "Cómo funciona este feed",
+    "howItWorks": {
+      "notRealtime": "Esto no es sincronización instantánea/en tiempo real. Su aplicación de calendario actualiza el feed periódicamente.",
+      "refresh": "El intervalo de actualización lo controla la aplicación (a menudo cada pocas horas; a veces antes o después).",
+      "updates": "Los eventos nuevos, actualizados o cancelados/eliminados de Unity aparecen en la siguiente actualización.",
+      "direction": "La sincronización es unidireccional: Unity → su calendario personal. Los cambios en Google/Outlook/Apple no actualizan Unity.",
+      "prefix": "Los eventos aparecen con el prefijo U- (por ejemplo U-Lunch with DSP).",
+      "reminders": "Los recordatorios 1 y 2 de Unity se incluyen en el feed como alarmas del calendario."
+    },
+    "providers": {
+      "google": {
+        "label": "Google Calendar",
+        "title": "Agregar este feed en Google Calendar",
+        "steps": [
+          "Abra Google Calendar en una computadora (web).",
+          "A la izquierda, junto a Otros calendarios, haga clic en + y elija Desde URL.",
+          "Pegue la URL de suscripción de abajo.",
+          "Haga clic en Agregar calendario. Los eventos suelen aparecer después de que Google actualice el feed (no siempre de inmediato)."
+        ]
+      },
+      "outlook": {
+        "label": "Outlook",
+        "title": "Agregar este feed en Outlook",
+        "steps": [
+          "Abra Outlook en la web (outlook.live.com o Outlook del trabajo) o Outlook de escritorio.",
+          "Vaya a Calendario → Agregar calendario → Suscribirse desde la web (el texto puede variar).",
+          "Pegue la URL de suscripción de abajo y guarde.",
+          "Outlook se actualizará según su propio horario; los eventos nuevos o actualizados de Unity aparecen en la siguiente actualización."
+        ]
+      },
+      "apple": {
+        "label": "Apple Calendar",
+        "title": "Agregar este feed en Apple Calendar",
+        "steps": [
+          "En iPhone/iPad: Ajustes → Calendario → Cuentas → Agregar cuenta → Otra → Agregar calendario suscrito.",
+          "En Mac: app Calendario → Archivo → Nueva suscripción a calendario.",
+          "Pegue la URL de suscripción de abajo y guarde.",
+          "Apple Calendar se actualiza periódicamente; espere la primera sincronización y las actualizaciones posteriores."
+        ]
+      }
+    }
+  },
+  "addToCalendar": {
+    "title": "Agregar al calendario",
+    "hint": "Crea una copia única con prefijo U-. Los recordatorios 1/2 se incluyen en .ics (Apple / Descarga). Los enlaces web de Google y Outlook no admiten recordatorios personalizados.",
+    "oneTimeNote": "Copia personal única (título U-). El .ics incluye sus recordatorios; agregar por web en Google/Outlook usa sus recordatorios predeterminados.",
+    "google": "Google Calendar",
+    "outlook": "Outlook",
+    "apple": "Apple Calendar (.ics + recordatorios)",
+    "downloadIcs": "Descargar archivo .ics (incluye recordatorios)"
+  },
+  "form": {
+    "title": "Título",
+    "description": "Descripción",
+    "allDay": "Todo el día",
+    "startsAt": "Inicio",
+    "endsAt": "Fin",
+    "startTime": "Hora de inicio",
+    "endTime": "Hora de fin",
+    "location": "Ubicación (opcional)",
+    "reminder1": "Recordatorio 1",
+    "reminder2": "Recordatorio 2",
+    "noReminder": "Ninguno",
+    "audience": "Audiencia"
+  },
+  "reminders": {
+    "0": "En el momento del evento",
+    "5": "5 minutos antes",
+    "15": "15 minutos antes",
+    "30": "30 minutos antes",
+    "60": "1 hora antes",
+    "1440": "1 día antes"
+  },
+  "deleteConfirm": "¿Eliminar este evento?",
+  "delete": "Eliminar",
+  "save": "Guardar",
+  "cancel": "Cancelar",
+  "details": "Detalles del evento",
+  "monthStartAt": "Empieza {{time}}",
+  "allDay": "Todo el día",
+  "moreCount": "+{{count}} más",
+  "weekdays": {
+    "sun": "Dom",
+    "mon": "Lun",
+    "tue": "Mar",
+    "wed": "Mié",
+    "thu": "Jue",
+    "fri": "Vie",
+    "sat": "Sáb"
+  }
+}

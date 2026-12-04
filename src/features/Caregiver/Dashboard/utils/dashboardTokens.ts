@@ -1,0 +1,81 @@
+/** Shared Figma-aligned spacing and sizing for the DSP dashboard. */
+export const dspDashboardTokens = {
+  sectionGapDesktop: 'gap-4',
+  sectionGapMobile: 'gap-[16px]',
+  cardPadding: 'p-5',
+  cardPaddingMobile: 'p-4',
+  cardRadius: 'rounded-lg',
+  heroRadius: 'rounded-[15px] xl:rounded-[15px]',
+  heroHeightPhone: 'h-[159px] min-h-[159px] max-h-[159px]',
+  statTilePhone: 'min-h-[88px] gap-[12px] p-[12px]',
+  iconTileStatPhone: 'h-[46px] w-[46px] rounded-full p-[7px]',
+  iconStatPhone: 'size-full',
+  avatarLg: 'h-[50px] w-[50px]',
+  avatarInitialLg: 'text-[20px] bg-mobileProfileBg !text-[#ffffff]',
+  iconTileStat: 'size-[44px] p-[10px] rounded-full',
+  iconStat: 'size-full',
+  statIconTile: 'bg-peach-50 stroke-dsp-cta dark:bg-dsp-hub-accent-surface',
+  statIconTileGreen:
+    'bg-peach-50 stroke-dsp-cta dark:bg-dsp-hub-accent-surface',
+  statIconTileBlue: 'bg-peach-50 stroke-dsp-cta dark:bg-dsp-hub-accent-surface',
+  statIconTileWarm: 'bg-peach-50 stroke-dsp-cta dark:bg-dsp-hub-accent-surface',
+  statIconGreen: 'text-dsp-link',
+  statIconBlue: 'text-dsp-link stroke-dsp-cta',
+  numberCountColorBlue: 'text-dsp-link',
+  statIconWarm: 'stroke-dsp-cta',
+  statTrendBadge:
+    'inline-flex items-center justify-center bg-peach-50 text-dsp-link rounded-[3px] py-[2px] px-[4px]',
+  widgetIconTile:
+    'flex size-[26px] p-[4px] shrink-0 items-center justify-center rounded-full sm:size-[42px] sm:p-[6px]',
+  widgetIconTraining:
+    'icon-wrapper size-full text-dsp-qa-messages-icon stroke-dsp-qa-messages-icon p-[1px]',
+  widgetIconClock: 'icon-wrapper size-full shrink-0 p-[1px] md:p-[3px]',
+  widgetIconTileBrand:
+    'bg-dsp-brand/10 ring-1 ring-dsp-brand/15 dark:bg-dsp-brand/25 dark:ring-dsp-brand/40',
+  widgetIconTileTraining: 'bg-dsp-qa-messages-circle',
+  widgetIconTileShiftHandover: 'bg-dsp-shift-yellow-surface',
+  widgetIconShiftHandoverColor: 'text-dsp-shift-yellow',
+  trainingProgressIconTile:
+    'mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-border bg-transparent sm:h-10 sm:w-10',
+  trainingProgressIcon: 'icon-wrapper h-7 w-7 text-foreground sm:h-8 sm:w-8',
+  iconTileQuick:
+    'mb-[8px] flex size-[36px] shrink-0 items-center justify-center rounded-full p-2',
+  iconQuick: 'h-[18px] w-[18px]',
+  iconQuickMessage: 'h-[22px] w-[22px]',
+  iconMd: 'h-6 w-6',
+  iconSm: 'h-3 w-3',
+  iconAlertBox: 'size-[40px] rounded-full',
+  iconAlert: 'h-6 w-6',
+  mapPin: 'h-3 w-3',
+  profileBtn: 'h-6 w-6',
+  bottomRowGrid: 'grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]',
+  bottomRowPreviewLimit: 1,
+  bottomRowMobileClientLimit: 2,
+  quickActionRadius: 'rounded-[11px]',
+  quickActionTileBase:
+    'transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-[0_8px_18px_-8px_rgba(196,92,58,0.45)] motion-reduce:transition-none motion-reduce:hover:translate-y-0',
+  quickActionTileShift: 'bg-dsp-qa-shift-tile',
+  quickActionTileAlert: 'bg-dsp-qa-action-tile',
+  quickActionTileMessages: 'bg-dsp-qa-messages-tile',
+  quickActionTileForms: 'bg-dsp-qa-forms-tile',
+  quickActionIconShift: 'bg-dsp-qa-shift-circle',
+  quickActionIconAlert: 'bg-dsp-qa-action-circle',
+  quickActionIconMessages: 'bg-dsp-qa-messages-circle',
+  quickActionIconForms: 'bg-dsp-qa-forms-circle',
+  quickActionTitleShift: 'text-foreground',
+  quickActionTitleAlert: 'text-foreground',
+  quickActionTitleMessages: 'text-foreground',
+  quickActionTitleForms: 'text-foreground',
+  quickActionIconShiftColor: 'text-dsp-qa-shift-icon stroke-dsp-qa-shift-icon',
+  quickActionIconAlertColor:
+    'text-dsp-qa-action-icon stroke-dsp-qa-action-icon',
+  quickActionIconMessagesColor:
+    'text-dsp-qa-messages-icon stroke-dsp-qa-messages-icon',
+  quickActionIconFormsColor: 'text-dsp-qa-forms-icon stroke-dsp-qa-forms-icon',
+  quickActionSubtitleMessages: 'text-muted-foreground',
+  quickActionSubtitleMessagesUnread: 'font-medium text-foreground',
+  heroMobileScrim:
+    'absolute inset-y-0 left-0 w-[58%] bg-gradient-to-r from-dsp-brand via-dsp-brand/92 to-transparent',
+  heroMobileGreeting: 'text-lg font-semibold leading-tight text-white',
+  heroMobileTagline: 'mt-1.5 text-[11px] leading-snug text-white/95'
+} as const;

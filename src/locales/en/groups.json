@@ -1,0 +1,41 @@
+{
+  "createGroup": "Create Group",
+  "editGroup": "Edit Group",
+  "createNewGroup": "Create New Group",
+  "updateGroup": "Update Group",
+  "searchGroups": "Search groups...",
+  "allStatus": "All Status",
+  "statusActive": "Active",
+  "statusInactive": "Inactive",
+  "deleteTitle": "Delete Group",
+  "deleteDescription": "Are you sure you want to delete this group? This action cannot be undone.",
+  "columns": {
+    "groupName": "Group Name",
+    "description": "Description",
+    "members": "Members",
+    "status": "Status"
+  },
+  "tooltips": {
+    "edit": "Edit Group",
+    "delete": "Delete Group"
+  },
+  "form": {
+    "groupName": "Group Name",
+    "groupNamePlaceholder": "e.g., HR, Care, Scheduling, Compliance",
+    "description": "Description",
+    "descriptionPlaceholder": "Describe the purpose of this group",
+    "status": "Status",
+    "searchMembers": "Search users by name or email",
+    "membersCountLabel": "Members ({{count}})",
+    "membersMin": "At least two members are required",
+    "loadingUsers": "Loading users...",
+    "noUsersFound": "No users found"
+  },
+  "grid": {
+    "emptyTitle": "No groups found",
+    "emptyDescription": "Try adjusting your filters or create a new group",
+    "moreMembers": "+{{count}} more",
+    "membersCount_one": "{{count}} member",
+    "membersCount_other": "{{count}} members"
+  }
+}

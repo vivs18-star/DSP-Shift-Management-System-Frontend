@@ -1,0 +1,134 @@
+{
+  "title": "Blackout Times",
+  "descriptions": {
+    "rules": "Block clock-ins by date range, days, hours, and client filters.",
+    "exceptions": "Review DSP clock-in exception requests waiting for approval."
+  },
+  "tabs": {
+    "rules": "Blackout Rules",
+    "exceptions": "Pending Exceptions"
+  },
+  "actions": {
+    "add": "Add Blackout",
+    "approve": "Approve",
+    "deny": "Deny",
+    "edit": "Edit blackout",
+    "delete": "Delete blackout",
+    "cancel": "Cancel",
+    "save": "Save",
+    "goBack": "Go back"
+  },
+  "status": {
+    "all": "All",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "filters": {
+    "title": "Filters",
+    "client": "Client",
+    "county": "County",
+    "city": "City",
+    "school": "School",
+    "allClients": "All clients",
+    "allCounties": "All counties",
+    "allCities": "All cities",
+    "allSchools": "All schools",
+    "activity": "Status",
+    "clear": "Clear filters",
+    "showing": "Showing {{shown}} of {{total}}"
+  },
+  "empty": {
+    "exceptions": "No pending exception requests.",
+    "exceptionsFiltered": "No pending exceptions match these filters.",
+    "rules": "No blackout times yet.",
+    "rulesFiltered": "No blackout times match these filters."
+  },
+  "loading": "Loading…",
+  "labels": {
+    "blackout": "Blackout",
+    "days": "Days",
+    "reason": "Reason",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "startTime": "Start time",
+    "endTime": "End time",
+    "daysOfWeek": "Days of week",
+    "clients": "Clients",
+    "counties": "Counties",
+    "cities": "Cities",
+    "schools": "Schools",
+    "denialReason": "Denial reason",
+    "requestedBy": "Requested by",
+    "client": "Client",
+    "explanation": "Explanation",
+    "linkExpires": "Link expires"
+  },
+  "days": {
+    "mon": "Mon",
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat",
+    "sun": "Sun"
+  },
+  "summary": {
+    "allClients": "All clients",
+    "clientCount": "{{count}} client(s)",
+    "counties": "Counties: {{value}}",
+    "cities": "Cities: {{value}}",
+    "schools": "Schools: {{value}}"
+  },
+  "form": {
+    "editTitle": "Edit Blackout",
+    "addTitle": "Add Blackout",
+    "reasonPlaceholder": "School hours — no community support",
+    "reasonHint": "Shown to DSPs when clock-in is blocked (e.g. “School hours”).",
+    "startDateHint": "First day this blackout is active.",
+    "endDateHint": "Last day this blackout is active.",
+    "startTimeHint": "Daily start of the blocked window.",
+    "endTimeHint": "Daily end of the blocked window.",
+    "daysHint": "Weekdays when the daily time window applies.",
+    "applyAll": "Apply to all clients",
+    "applyAllHint": "When checked, applies to every client (still filtered by county/city/school if set).",
+    "clientsPlaceholder": "Select clients",
+    "clientsHint": "Only these clients are blocked when “all clients” is off.",
+    "countiesHint": "Optional. Matches the county saved on the client profile.",
+    "citiesHint": "Optional. Matches the city in the client’s address.",
+    "schoolsPlaceholder": "Select schools",
+    "schoolsHint": "Optional. Blocks clients assigned to these schools (managed in System Settings).",
+    "activeHint": "Inactive blackouts do not block clock-in."
+  },
+  "deleteModal": {
+    "title": "Delete Blackout",
+    "descriptionNamed": "Are you sure you want to delete \"{{reason}}\"? This cannot be undone.",
+    "description": "Are you sure you want to delete this blackout?"
+  },
+  "denyModal": {
+    "title": "Deny Exception",
+    "placeholder": "Enter reason for denial",
+    "resolvePlaceholder": "Explain why this clock-in is denied"
+  },
+  "toasts": {
+    "updated": "Blackout updated",
+    "created": "Blackout created",
+    "noLongerPending": "This blackout exception is no longer pending.",
+    "deleted": "Blackout deleted",
+    "approved": "Approved",
+    "denialRequired": "Denial reason is required",
+    "denied": "Exception denied",
+    "resolveApproved": "Exception approved. The DSP may clock in once.",
+    "approveFailed": "Failed to approve request",
+    "resolveDenialRequired": "A denial reason is required",
+    "resolveDenied": "Exception denied. The DSP has been notified.",
+    "denyFailed": "Failed to deny request"
+  },
+  "resolve": {
+    "unavailableTitle": "Request unavailable",
+    "unavailableDescription": "This blackout exception could not be loaded.",
+    "resolvedTitle": "Request resolved",
+    "resolvedDescription": "This blackout exception has already been decided.",
+    "title": "Blackout Clock-In Exception",
+    "description": "Approve to allow a single clock-in, or deny with a reason."
+  }
+}

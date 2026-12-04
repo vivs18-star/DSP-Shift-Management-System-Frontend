@@ -1,0 +1,153 @@
+{
+  "language": {
+    "title": "Language",
+    "description": "Choose your preferred language for the portal.",
+    "english": "English",
+    "spanish": "Spanish",
+    "russian": "Russian",
+    "saved": "Language preference updated."
+  },
+  "welcome": {
+    "title": "Welcome to Unity!",
+    "description": "Choose your language and display size to personalize your experience.",
+    "languageSection": "Language",
+    "continue": "Continue",
+    "saving": "Saving...",
+    "saveError": "Unable to save. Check your connection and try again."
+  },
+  "communication": {
+    "cardTitle": "Preferred Communication Method",
+    "title": "Preferred Communication Method",
+    "description": "Choose how you prefer to be contacted. This preference is saved to your profile.",
+    "methods": {
+      "email": "Email",
+      "text": "Text",
+      "phoneCall": "Phone Calls"
+    },
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "name@example.com",
+    "phoneLabel": "Phone Number",
+    "phonePlaceholder": "+1 (555) 123-4567",
+    "save": "Save Changes",
+    "saving": "Saving...",
+    "saved": "Communication preference updated.",
+    "saveError": "Unable to save. Check your connection and try again."
+  },
+  "display": {
+    "cardTitle": "Display & Time Zone",
+    "title": "Display Size",
+    "description": "Adjust the size of text and interface elements to make the portal easier to use.",
+    "scaleLabels": {
+      "default": "Default",
+      "medium": "Medium",
+      "large": "Large",
+      "extraLarge": "Extra large",
+      "veryLarge": "Very large",
+      "maximum": "Maximum"
+    },
+    "continue": "Continue",
+    "saving": "Saving...",
+    "preview": "Preview",
+    "previewText": "This is how content will appear",
+    "activeOnThisDevice": "Active on this device",
+    "desktop": "Desktop",
+    "mobile": "Mobile",
+    "timezoneTitle": "Time Zone",
+    "timezoneDescription": "Choose the time zone used to display dates and times.",
+    "detectDevice": "Detect from device",
+    "timezones": {
+      "eastern": "Eastern Time",
+      "central": "Central Time",
+      "mountain": "Mountain Time",
+      "mountainArizona": "Mountain Time (AZ)",
+      "pacific": "Pacific Time",
+      "alaska": "Alaska",
+      "hawaiiAleutian": "Hawaii-Aleutian"
+    },
+    "saved": "Display preferences updated.",
+    "saveError": "Unable to save. Check your connection and try again."
+  },
+  "profileInfo": {
+    "title": "Profile Information",
+    "edit": "Edit",
+    "loading": "Loading profile...",
+    "role": "Role",
+    "joined": "Joined",
+    "notProvided": "Not provided",
+    "notAvailable": "Not available",
+    "userFallback": "User",
+    "modalSubtitle": "Update your personal information and contact details.",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Jane Cooper",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "phonePlaceholder": "+1 (555) 123-4567",
+    "aboutMe": "About Me (Optional)",
+    "aboutMePlaceholder": "About Me is not available yet.",
+    "changePhotoAria": "Change profile photo",
+    "removingPhoto": "Removing photo...",
+    "removePhoto": "Remove profile photo",
+    "nameRequired": "Please enter your full first and last name.",
+    "saveChanges": "Save Changes",
+    "saving": "Saving..."
+  },
+  "security": {
+    "title": "Security",
+    "changePassword": "Change Password",
+    "changePasswordDescription": "Update your password regularly.",
+    "twoFactor": "Two-Factor Authentication",
+    "twoFactorDescription": "Send an email verification code when you sign in.",
+    "modalTitle": "Change Password",
+    "currentPassword": "Current Password",
+    "currentPasswordPlaceholder": "Enter current password",
+    "newPassword": "New Password",
+    "newPasswordPlaceholder": "Enter new password",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Re-enter new password",
+    "updatePassword": "Update Password"
+  },
+  "appSettings": {
+    "title": "App Settings",
+    "installApp": "Install App",
+    "installDescription": "Install Rever Grand as an app on your device for quick access.",
+    "installAria": "Install Rever Grand app",
+    "installTitle": "Install app",
+    "installUnavailable": "App install is not available",
+    "doNotRemind": "Do Not Remind Me to Install",
+    "doNotRemindDescription": "When enabled, the install prompt will not appear on login. Uncheck to resume reminders on mobile."
+  },
+  "notifications": {
+    "title": "Notification Preferences",
+    "shiftReminders": {
+      "title": "Shift Reminders",
+      "description": "Get notified about upcoming shifts and schedule changes."
+    },
+    "messages": {
+      "title": "Messages",
+      "description": "Receive notifications for new messages from admin."
+    },
+    "actionCenter": {
+      "title": "Action Center Updates",
+      "description": "Get alerts for new tasks, announcements and updates."
+    },
+    "forms": {
+      "title": "Forms & Documents",
+      "description": "Notify me for new forms or documents to complete."
+    }
+  },
+  "account": {
+    "title": "Account",
+    "logout": "Logout",
+    "deleteAccount": "Delete Account",
+    "deleteDescription": "Ask your organization to delete your account.",
+    "deletionRequestedOn": "Deletion requested on {{date}}",
+    "confirmationTitle": "Request account deletion?",
+    "confirmationMessage": "Your organization's administrator will review this request and may contact you. Records your organization is legally required to keep, such as visit and shift records, are retained.",
+    "reasonLabel": "Reason (optional)",
+    "reasonPlaceholder": "Tell us why you are leaving (optional)",
+    "requestDeletion": "Request deletion",
+    "requesting": "Sending...",
+    "afterSending": "Your deletion request was sent.",
+    "privacyPolicyDescription": "Read how UnityDSP collects, uses and protects your information."
+  }
+}

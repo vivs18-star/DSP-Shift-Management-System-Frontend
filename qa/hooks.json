@@ -1,0 +1,28 @@
+[
+  {
+    "param": "qaAnnouncementsState",
+    "values": ["empty", "error", "slow", "loading"],
+    "where": "/dsp/main",
+    "what": "Forces the Announcements card's state (data-state on [data-testid=\"dsp-announcements-card\"]); loading never settles and turns slow after 1.5 s; slow shows the 'taking longer than usual' message with Retry for 6 s (or until Retry is clicked), then settles on the real feed (content, empty or error) like a slow load that finally answered. Read once when the card mounts; the same name as a localStorage key keeps the state across navigation and language switches. Inert in production.",
+    "sticky": true
+  },
+  {
+    "param": "qaShiftStatus",
+    "values": ["error", "loading", "off"],
+    "where": "/dsp/main",
+    "what": "Forces the shift status check behind the header Clock In pill and the main Clock In button to fail: error = the check is treated as failed, so both buttons show an enabled 'Clock In' and /dsp/main shows 'We could not check your shift status. You can still clock in.' with Retry ([data-testid=\"dsp-shift-status-error\"]); loading = the check never answers, so both show 'Loading shift' with a spinner for at most 5 s, then settle on Clock In plus the same error with Retry (Retry restarts the 5 s spinner). Kept in localStorage under the same name across navigation and reloads; off removes it. Announcement states are forced separately with qaAnnouncementsState. Inert in production.",
+    "sticky": true
+  },
+  {
+    "param": "show-update-banner",
+    "values": ["1", "true"],
+    "where": "*",
+    "what": "Shows the \"Update available\" banner on any page as a real update would; stays shown during in-app navigation until a full page load without the parameter, and its Reload removes the parameter. Preview only: no cache purge, no auto-reload on navigation or idle."
+  },
+  {
+    "param": "qaCurrentShiftCrash",
+    "values": ["list", "form", "page"],
+    "where": "/dsp/current-shift",
+    "what": "Makes one part of the Current Shift page throw while rendering so its error fallback can be seen: list = the Shifts list is replaced by the \"Your shifts could not be shown right now\" card ([data-testid=\"current-shift-list-error\"]) while the No active shift card stays; form = while clocked in, the live shift form is replaced by \"This shift could not be shown right now\" ([data-testid=\"current-shift-form-error\"]); page = the whole page content shows the route error screen while the sidebar and top bar stay. Read from the URL only, not stored; remove it to see the real page. Inert in production."
+  }
+]

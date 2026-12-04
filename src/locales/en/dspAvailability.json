@@ -1,0 +1,13 @@
+{
+  "title": "DSP Availability",
+  "descriptionLocked": "Configure weekly availability for this DSP before scheduling shifts.",
+  "descriptionUnlocked": "Select a DSP and configure weekly availability before scheduling shifts.",
+  "backAriaLabel": "Back to DSP Management",
+  "loading": "Loading…",
+  "dspFallback": "DSP",
+  "loadingDsps": "Loading DSPs…",
+  "selectDsp": "Select DSP",
+  "weeklySchedule": "Weekly Schedule",
+  "saveAvailability": "Save availability",
+  "toastSaved": "Availability saved"
+}

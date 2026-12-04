@@ -1,0 +1,671 @@
+{
+  "loading": "Cargando…",
+  "loadingBuilder": "Cargando el constructor de flujos de trabajo...",
+  "createFlow": "Crear flujo",
+  "empty": {
+    "title": "Aún no hay flujos de trabajo",
+    "description": "Automatice sus procesos creando su primer flujo de trabajo."
+  },
+  "deleteTitle": "Eliminar flujo de trabajo",
+  "deleteDescription": "¿Está seguro de que desea eliminar este flujo de trabajo? Esta acción no se puede deshacer.",
+  "deleteFailed": "No se pudo eliminar el flujo de trabajo. Inténtelo de nuevo.",
+  "badge": {
+    "informationLeavingOrg": "Información saliendo de la organización"
+  },
+  "columns": {
+    "workflowName": "Nombre del flujo",
+    "targetObject": "Objeto objetivo",
+    "triggerType": "Tipo de activación",
+    "status": "Estado",
+    "lastModified": "Última modificación",
+    "actions": "Acciones"
+  },
+  "status": {
+    "ACTIVE": "Activo",
+    "DRAFT": "Borrador",
+    "INACTIVE": "Inactivo"
+  },
+  "tooltips": {
+    "editWorkflow": "Editar flujo de trabajo",
+    "executionHistory": "Historial de ejecución",
+    "deleteWorkflow": "Eliminar flujo de trabajo"
+  },
+  "filters": {
+    "searchPlaceholder": "Buscar flujos de trabajo...",
+    "allStatuses": "Todos los estados",
+    "allObjects": "Todos los objetos",
+    "allTriggers": "Todos los activadores",
+    "statusDraft": "Borrador",
+    "statusActive": "Activo",
+    "statusInactive": "Inactivo"
+  },
+  "targets": {
+    "VISIT": "Turno",
+    "USER": "DSP",
+    "PATIENT": "Cliente",
+    "CARE_COORDINATOR": "Coordinador de cuidados",
+    "GROUP": "Grupo",
+    "FORM_TEMPLATE": "Plantilla de formulario",
+    "FORM_SUBMISSION": "Envío de formulario",
+    "CARE_PLAN": "Apoyos de cuidado",
+    "SHIFT": "Evento de turno",
+    "SHIFT_DOCUMENTATION": "Documentación del turno",
+    "AI_SUGGESTION": "Sugerencia de IA",
+    "TASK": "Tarea",
+    "ALERT": "Alerta"
+  },
+  "triggers": {
+    "CREATION": "Al crear",
+    "UPDATE": "Al actualizar",
+    "DELETION": "Al eliminar",
+    "STATUS_CHANGE": "Al cambiar el estado",
+    "FIELD_UPDATE": "Al actualizar cualquier campo",
+    "DRAFT": "En borrador",
+    "PUBLISHED": "Al publicar",
+    "SUBMITTED": "Al enviar",
+    "ACTIVATED": "Al activar",
+    "STARTED": "Al iniciar",
+    "ENDED": "Al finalizar",
+    "INCOMPLETE": "Incompleto",
+    "COMPLETED": "Completado",
+    "GENERATED": "Al generar",
+    "UNRESOLVED": "Sin resolver",
+    "APPROVED": "Aprobado",
+    "REJECTED": "Rechazado"
+  },
+  "recipients": {
+    "label": "Destinatarios",
+    "selectAtLeastOne": "Seleccione al menos un destinatario.",
+    "hintAllUsers": "Todos los usuarios envía a todos a menos que elija usuarios específicos abajo.",
+    "hintRoles": "Seleccione uno o más roles. Opcional: elija usuarios específicos por rol.",
+    "placeholder": "Seleccionar destinatarios…",
+    "dspUsersOptional": "Usuarios DSP (opcional)",
+    "adminUsersOptional": "Usuarios administradores (opcional)",
+    "selectDspUsers": "Seleccionar usuarios DSP…",
+    "selectAdminUsers": "Seleccionar usuarios administradores…",
+    "allUsersMessage": "Todos los usuarios activos de la organización en roles elegibles para chat recibirán este mensaje.",
+    "roles": {
+      "ALL_USERS": "Todos los usuarios",
+      "DSP": "DSP",
+      "ADMIN": "Administrador",
+      "CARE_COORDINATOR": "Coordinador de cuidados"
+    }
+  },
+  "assignForms": {
+    "assignToUserTypes": "Asignar a tipos de usuario",
+    "assignToUserTypesHint": "Seleccione qué tipos de usuario deben recibir este formulario.",
+    "selectUserTypes": "Seleccionar tipos de usuario…",
+    "assignToDsp": "Asignar a DSP",
+    "assignToAdmin": "Asignar a administrador",
+    "assignToCareCoordinator": "Asignar a coordinador de cuidados",
+    "dspHint": "Todos los DSP selecciona cada DSP asociado con el cliente creado. Elija DSP específicos para anular.",
+    "selectRole": "Seleccionar {{role}}…",
+    "allLabels": {
+      "DSP": "Todos los DSP",
+      "ADMIN": "Todos los administradores",
+      "CARE_COORDINATOR": "Todos los coordinadores de cuidados"
+    },
+    "roles": {
+      "DSP": "DSP",
+      "ADMIN": "Administrador",
+      "CARE_COORDINATOR": "Coordinador de cuidados"
+    }
+  },
+  "logs": {
+    "executionHistory": "Historial de ejecución",
+    "retryTitle": "Reintentar ejecución del flujo",
+    "retrySkipSteps": "Esto omitirá {{count}} paso(s) que ya se completaron correctamente y se reejecutará desde el punto de fallo. ¿Continuar?",
+    "retryFullRun": "Esto reejecutará el flujo completo con el mismo contexto de activación que la ejecución fallida. ¿Continuar?",
+    "retry": "Reintentar",
+    "tabs": {
+      "all": "Todos",
+      "SUCCESS": "Éxito",
+      "FAILED": "Fallido",
+      "SKIPPED": "Omitido",
+      "SCHEDULED": "Programado",
+      "WAITING": "En espera",
+      "HALTED": "Detenido"
+    },
+    "columns": {
+      "triggeredAt": "Activado a las",
+      "status": "Estado",
+      "duration": "Duración",
+      "error": "Error"
+    },
+    "empty": "Aún no hay registros de ejecución para este flujo.",
+    "detail": {
+      "triggerContext": "Contexto del activador",
+      "stepTrace": "Seguimiento de pasos",
+      "rawJson": "JSON sin procesar",
+      "backToList": "Volver a la lista de ejecuciones",
+      "duration": "Duración",
+      "steps": "Pasos",
+      "error": "Error",
+      "noStepResults": "No hay resultados de pasos registrados.",
+      "triggerFallback": "Activador",
+      "type": "Tipo",
+      "stepId": "ID del paso",
+      "stepProperties": "Propiedades del paso",
+      "noMatchingStep": "Ningún paso guardado coincide con esta fila de ejecución (tipo {{type}}). No se muestran las propiedades del constructor para no mostrar valores engañosos. Use Salida / detalle cuando esté disponible.",
+      "outputDetail": "Salida / detalle",
+      "skippedPrevious": "Omitido (ejecución anterior)",
+      "scheduledFor": "Programado para {{when}}. Los pasos siguientes se ejecutarán cuando corresponda este trabajo.",
+      "laterExecution": "ejecución posterior",
+      "branchStopped": "Rama detenida (condición)",
+      "template": "Plantilla",
+      "resolvedOutput": "Salida resuelta",
+      "retryFromHere": "Reintentar desde aquí",
+      "retryFromHereTitle": "Reintentar desde este paso: reanudar el flujo después de omitir los pasos completados",
+      "noTriggerContext": "No hay contexto de activación para esta ejecución.",
+      "copied": "¡Copiado!",
+      "copy": "Copiar",
+      "unknownUser": "Usuario desconocido",
+      "unknownRole": "Rol desconocido",
+      "role": "Rol",
+      "assign": "Asignar",
+      "remove": "Quitar",
+      "user": "Usuario",
+      "changedFields": "Campos modificados",
+      "field": "Campo",
+      "oldValue": "Valor anterior",
+      "newValue": "Valor nuevo",
+      "noData": "No hay datos."
+    }
+  },
+  "builder": {
+    "loading": "Cargando flujo de trabajo…",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "saving": "Guardando…",
+    "saveAsDraft": "Guardar como borrador",
+    "saveChanges": "Guardar cambios",
+    "updating": "Actualizando…",
+    "deactivate": "Desactivar",
+    "activateFlow": "Activar flujo",
+    "executionHistory": "Historial de ejecución",
+    "closePanel": "Cerrar panel",
+    "closeProperties": "Cerrar propiedades",
+    "flowElements": "Elementos del flujo",
+    "properties": "Propiedades",
+    "selectStepHint": "Seleccione un paso en el lienzo para ver y editar sus propiedades.",
+    "canvasMobileHint": "Toque un puerto inferior, luego otro puerto para conectar. Arrastre una tarjeta de paso para moverla.",
+    "releaseOnCanvas": "Suelte en el lienzo para colocar",
+    "removeStep": "Eliminar paso",
+    "removeConnection": "Eliminar conexión",
+    "removeConnectionDescription": "¿Está seguro de que desea eliminar esta conexión?",
+    "yesRemove": "Sí, eliminar",
+    "noCancel": "No, cancelar",
+    "unsavedChanges": "Cambios sin guardar",
+    "unsavedDraftDescription": "Tiene cambios sin guardar. Guarde como borrador para continuar más tarde, o descarte para perder sus ediciones.",
+    "unsavedDescription": "Tiene cambios sin guardar. Guarde para conservar sus ediciones, o descarte para perderlas.",
+    "continueEditing": "Continuar editando",
+    "discardChanges": "Descartar cambios",
+    "outsideOrgTitle": "Alerta de información fuera de la organización",
+    "outsideOrgDescription": "Está a punto de enviar información fuera de RG, ¿está seguro?",
+    "yesProceed": "Sí, continuar",
+    "defaultWorkflowName": "{{timestamp}} Flujo de trabajo",
+    "variables": "Variables",
+    "noVariables": "No hay variables disponibles para este objeto objetivo.",
+    "noVariablesInline": "(Sin variables)",
+    "copyVariable": "Copiar {{tag}}",
+    "nodes": {
+      "trigger": "Activador de evento",
+      "condition": "Condición de campo",
+      "updateRecord": "Actualizar registro",
+      "createNotification": "Crear alerta",
+      "createActionItem": "Crear tarea",
+      "assignForms": "Asignar formularios",
+      "sendMessage": "Enviar mensaje",
+      "assignGroup": "Asignar a grupo",
+      "schedule": "Acción programada"
+    },
+    "palette": {
+      "condition": "Evaluar una condición de campo",
+      "updateRecord": "Modificar un campo del registro",
+      "createNotification": "Enviar una alerta al rol asignado",
+      "createActionItem": "Crear tarea en el Centro de acciones para usuario o grupo",
+      "assignForms": "Asignar formularios publicados al crear cliente",
+      "sendMessage": "Iniciar una conversación de chat con destinatarios seleccionados",
+      "assignGroup": "Asignar usuario a un grupo",
+      "schedule": "Retrasar o esperar antes del siguiente paso",
+      "unavailableDeletion": "No disponible para flujos de eliminación.",
+      "noUpdatableFields": "Este objeto no tiene campos actualizables.",
+      "assignFormsClientOnly": "Asignar formularios solo está disponible para flujos de creación de cliente."
+    },
+    "fields": {
+      "stepName": "Nombre del paso",
+      "elementType": "Tipo de elemento",
+      "targetObject": "Objeto objetivo",
+      "triggerType": "Tipo de activación",
+      "description": "Descripción",
+      "field": "Campo",
+      "operator": "Operador",
+      "value": "Valor",
+      "fieldToUpdate": "Campo a actualizar",
+      "assignRelatedRecord": "Asignar registro relacionado",
+      "newValue": "Nuevo valor",
+      "priority": "Prioridad",
+      "assignee": "Asignado",
+      "notifyUsers": "Notificar usuarios",
+      "notificationTemplate": "Plantilla de notificación",
+      "alertTitle": "Título de alerta",
+      "alertMessage": "Mensaje de alerta",
+      "taskAction": "Acción de tarea",
+      "group": "Grupo",
+      "assignUsers": "Asignar usuarios",
+      "taskType": "Tipo de tarea",
+      "requiresAdminVerification": "Requiere verificación de administrador",
+      "sendLifecycleNotifications": "Enviar notificaciones automáticas del ciclo de vida",
+      "taskTitle": "Título de tarea",
+      "taskDetails": "Detalles de tarea",
+      "form": "Formulario",
+      "assignToAllDsps": "Asignar a todos los DSP asociados",
+      "conversationName": "Nombre de conversación (opcional)",
+      "message": "Mensaje",
+      "timing": "Temporización",
+      "delayDuration": "Duración del retraso",
+      "executeAt": "Ejecutar a las",
+      "repeatEveryMinutes": "Repetir cada minutos",
+      "maxAttempts": "Intentos máximos",
+      "quietHoursStart": "Inicio de horas silenciosas",
+      "quietHoursEnd": "Fin de horas silenciosas",
+      "repeatUntilResolved": "Repetir hasta resolverse"
+    },
+    "placeholders": {
+      "enterStepName": "Ingrese el nombre del paso…",
+      "selectObject": "Seleccionar objeto…",
+      "selectTrigger": "Seleccionar activador…",
+      "addNotes": "Agregar notas o descripción…",
+      "selectField": "Seleccionar campo…",
+      "selectOperator": "Seleccionar operador…",
+      "enterValue": "Ingrese valor…",
+      "selectRelatedRecord": "Seleccionar registro relacionado…",
+      "selectValue": "Seleccionar valor…",
+      "select": "Seleccionar…",
+      "enterNumber": "Ingrese número",
+      "enterNewValue": "Ingrese nuevo valor…",
+      "selectPriority": "Seleccionar prioridad…",
+      "selectAssignee": "Seleccionar asignado…",
+      "selectUsers": "Seleccionar uno o más usuarios…",
+      "optionalTemplate": "Opcional: seleccionar una plantilla",
+      "alertTitle": "Título de alerta",
+      "alertMessage": "Cuerpo del mensaje de alerta…",
+      "selectTaskAction": "Seleccionar acción de tarea…",
+      "selectTaskType": "Seleccionar tipo de tarea…",
+      "taskTitle": "Título de tarea",
+      "taskDetails": "Descripción / detalles de tarea…",
+      "clientCreationOnly": "Disponible solo para creación de cliente",
+      "loadingForms": "Cargando formularios publicados...",
+      "selectForm": "Seleccionar formulario...",
+      "enterConversationName": "Ingrese nombre de conversación…",
+      "enterMessage": "Ingrese mensaje…",
+      "loadingGroups": "Cargando grupos...",
+      "selectGroup": "Seleccionar grupo...",
+      "selectTiming": "Seleccionar temporización…",
+      "delayExample": "ej. 30 minutos, 2 horas",
+      "noLimit": "Sin límite",
+      "selectDateTime": "Seleccionar fecha y hora"
+    },
+    "hints": {
+      "notifyUsersEmpty": "Deje vacío para notificar a todos en este rol (o al DSP del turno cuando corresponda).",
+      "assignUsersEmpty": "Deje vacío para asignar a todos en este rol.",
+      "templateFilteredByCondition": "Las plantillas se filtran por la asignación del campo de condición anterior.",
+      "templateFilteredByTarget": "Las plantillas se filtran por asignaciones de {{target}}.",
+      "conversationNameEmpty": "Deje vacío para usar el nombre del flujo como título de la conversación.",
+      "assignFormsAllDsps": "Solo formulario genérico. Por defecto, todos los DSP asociados con el cliente creado reciben el formulario.",
+      "assignFormsUserTypes": "Solo formulario genérico. Elija tipos de usuario, luego Todos o usuarios específicos para cada tipo.",
+      "assignGroupDownstream": "Un paso Crear alerta posterior notificará a los miembros de este grupo. Los flujos DSP también pueden agregar o quitar al usuario del contexto del grupo.",
+      "executeAtTooSoon": "Esta hora de ejecución es demasiado pronto. Elija una hora al menos {{minutes}} minutos después de la activación.",
+      "recurringReminders": "Los recordatorios recurrentes reutilizan este horario como un bucle de repetición con intentos máximos, horas de silencio y prevención de duplicados."
+    },
+    "reminderStop": {
+      "stopCondition": "Detener recordatorios",
+      "stopField": "Detener cuando se complete este campo",
+      "stopAfterCount": "Detener después de esta cantidad de recordatorios",
+      "stopAt": "Detener en fecha/hora",
+      "conditions": {
+        "NONE": "Al resolverse (predeterminado)",
+        "UNTIL_FIELD_FILLED": "Hasta que se complete un campo",
+        "AFTER_N_TIMES": "Después de N veces",
+        "AT_DATETIME": "En una fecha/hora"
+      }
+    },
+    "tagOverrides": {
+      "templateTitle": "Plantillas por etiqueta",
+      "templateHint": "Los destinatarios con una etiqueta de la lista reciben esa plantilla. Gana la primera etiqueta que coincida.",
+      "intervalTitle": "Frecuencia por etiqueta",
+      "intervalHint": "Los registros con una etiqueta de la lista se repiten con esa frecuencia. Gana la primera etiqueta que coincida.",
+      "selectTag": "Seleccionar etiqueta…",
+      "selectTemplate": "Seleccionar plantilla…",
+      "repeatEveryMinutes": "Repetir cada minutos",
+      "add": "+ Agregar regla por etiqueta",
+      "remove": "Quitar"
+    },
+    "priority": {
+      "low": "Baja",
+      "medium": "Media",
+      "high": "Alta",
+      "urgent": "Urgente"
+    },
+    "taskAction": {
+      "none": "Ninguno",
+      "approveRejectShift": "Aprobar / Rechazar turno"
+    },
+    "assignee": {
+      "admin": "Administrador",
+      "superadmin": "Superadministrador",
+      "assignedGroup": "Grupo asignado ({{group}})"
+    },
+    "timing": {
+      "delay": "Retraso",
+      "specificTime": "Hora específica"
+    },
+    "boolean": {
+      "yes": "Sí",
+      "no": "No"
+    },
+    "schedule": {
+      "previousMonth": "Mes anterior",
+      "nextMonth": "Mes siguiente",
+      "clear": "Borrar",
+      "ok": "Aceptar",
+      "weekdaysShort": {
+        "mon": "L",
+        "tue": "M",
+        "wed": "X",
+        "thu": "J",
+        "fri": "V",
+        "sat": "S",
+        "sun": "D"
+      }
+    },
+    "operators": {
+      "equals": "Igual a",
+      "not_equals": "No igual a",
+      "contains": "Contiene",
+      "greater_than": "Mayor que",
+      "less_than": "Menor que",
+      "is_empty": "Está vacío",
+      "is_not_empty": "No está vacío"
+    },
+    "fieldLabels": {
+      "VISIT": {
+        "status": "Estado del turno",
+        "clientId": "Cliente",
+        "dspId": "DSP asignado",
+        "scheduledStartAt": "Inicio programado",
+        "scheduledEndAt": "Fin programado",
+        "startedAt": "Hora de inicio",
+        "endedAt": "Hora de fin",
+        "submittedAt": "Enviado a las",
+        "serviceType": "Tipo de servicio",
+        "notes": "Notas",
+        "runningAlertCount": "Recuento de alertas en curso",
+        "attestation": "Attestación completada",
+        "clientPresent": "Cliente presente",
+        "followUp": "Seguimiento requerido",
+        "medicationReviewed": "Medicación revisada",
+        "safetyCheck": "Verificación de seguridad completa"
+      },
+      "USER": {
+        "status": "Estado",
+        "email": "Correo electrónico",
+        "firstName": "Nombre",
+        "lastName": "Apellido",
+        "assignedClientId": "Cliente asignado",
+        "tagId": "Etiqueta"
+      },
+      "PATIENT": {
+        "firstName": "Nombre",
+        "lastName": "Apellido",
+        "status": "Estado del cliente",
+        "notes": "Notas",
+        "carePlanLabels": "Lista de los apoyos de cuidado",
+        "evvException": "Excepción EVV",
+        "phone": "Teléfono",
+        "address": "Dirección",
+        "assignedDspId": "DSP asignado",
+        "assignedCareCoordinatorId": "Coordinador de cuidados asignado",
+        "tagId": "Etiqueta"
+      },
+      "CARE_COORDINATOR": {
+        "firstName": "Nombre",
+        "lastName": "Apellido",
+        "type": "Tipo",
+        "email": "Correo electrónico",
+        "phone": "Teléfono",
+        "assignedClientId": "Cliente asignado",
+        "tagId": "Etiqueta"
+      },
+      "GROUP": {
+        "status": "Estado",
+        "name": "Nombre"
+      },
+      "FORM_TEMPLATE": {
+        "templateType": "Tipo de plantilla",
+        "targetAudience": "Audiencia objetivo",
+        "userRoleSlugs": "Selección de rol"
+      },
+      "FORM_SUBMISSION": {
+        "templateType": "Tipo de plantilla",
+        "status": "Estado del envío"
+      },
+      "CARE_PLAN": {
+        "status": "Estado"
+      },
+      "SHIFT": {
+        "status": "Estado del turno",
+        "dspId": "DSP",
+        "clientId": "Cliente"
+      },
+      "SHIFT_DOCUMENTATION": {
+        "documentationStatus": "Estado de la documentación",
+        "daysIncomplete": "Días incompletos",
+        "clientId": "Cliente"
+      },
+      "AI_SUGGESTION": {
+        "suggestionType": "Tipo de sugerencia",
+        "status": "Estado"
+      }
+    },
+    "variableLabels": {
+      "visit": {
+        "status": "Estado del turno",
+        "scheduledStartAt": "Hora de inicio programada",
+        "scheduledEndAt": "Hora de fin programada",
+        "startedAt": "Hora de inicio real",
+        "endedAt": "Hora de fin real",
+        "notes": "Notas del turno"
+      },
+      "user": {
+        "firstName": "Nombre del usuario",
+        "lastName": "Apellido del usuario",
+        "email": "Correo del usuario",
+        "status": "Estado del usuario"
+      },
+      "dsp": {
+        "firstName": "Nombre del DSP",
+        "lastName": "Apellido del DSP",
+        "email": "Correo del DSP",
+        "status": "Estado del DSP"
+      },
+      "client": {
+        "firstName": "Nombre del cliente",
+        "lastName": "Apellido del cliente",
+        "email": "Correo del cliente",
+        "phone": "Teléfono del cliente",
+        "status": "Estado del cliente",
+        "assignedDSP": "DSP asignado"
+      },
+      "careCoordinator": {
+        "firstName": "Nombre del coordinador de cuidados",
+        "lastName": "Apellido del coordinador de cuidados",
+        "email": "Correo del coordinador de cuidados",
+        "phone": "Teléfono del coordinador de cuidados"
+      },
+      "group": {
+        "name": "Nombre del grupo",
+        "status": "Estado del grupo"
+      },
+      "template": {
+        "templateName": "Nombre de la plantilla",
+        "templateType": "Tipo de plantilla",
+        "publishedAt": "Fecha de publicación"
+      },
+      "submission": {
+        "formName": "Nombre del formulario",
+        "submittedAt": "Enviado a las",
+        "status": "Estado del envío"
+      },
+      "carePlan": {
+        "sourceCarePlanVersion": "Versión de los apoyos de cuidado de origen"
+      },
+      "shift": {
+        "startTime": "Hora de inicio del turno",
+        "endTime": "Hora de fin del turno",
+        "status": "Estado del turno"
+      },
+      "documentation": {
+        "documentationStatus": "Estado de la documentación",
+        "daysIncomplete": "Días incompletos"
+      },
+      "suggestion": {
+        "suggestionType": "Tipo de sugerencia",
+        "status": "Estado de la sugerencia"
+      }
+    },
+    "preview": {
+      "removeStep": "Quitar paso",
+      "assignedGroup": "Grupo asignado",
+      "group": "Grupo",
+      "groupLoading": "Grupo: Cargando...",
+      "loading": "Cargando…",
+      "unknownUser": "Usuario desconocido",
+      "allAssociatedDsps": "Todos los DSP asociados",
+      "assignee": "Asignado",
+      "notify": "Notificar",
+      "conversation": "Conversación",
+      "recipients": "Destinatarios",
+      "usersCount": "(+{{count}} usuarios)",
+      "userCount_one": "(+{{count}} usuario)",
+      "userCount_other": "(+{{count}} usuarios)"
+    },
+    "taskTypes": {
+      "SHIFT": "Turno",
+      "DOCUMENTATION": "Documentación",
+      "CARE_PLAN": "Apoyos de cuidado",
+      "FORM": "Formulario",
+      "FOLLOW_UP": "Seguimiento"
+    },
+    "errors": {
+      "deletionUpdateRecord": "Actualizar registro no está disponible para flujos de eliminación porque el registro ya fue eliminado.",
+      "noUpdatableFields": "Este objeto actualmente no tiene campos actualizables.",
+      "loopConnections": "No se permiten conexiones en bucle.",
+      "singleNextStep": "Este paso solo puede conectarse a un siguiente paso.",
+      "conditionTwoBranches": "El paso de condición solo admite dos ramas: VERDADERO y FALSO.",
+      "conditionBranchesUsed": "Las ramas de condición ya incluyen VERDADERO y FALSO.",
+      "copyVariableFailed": "No se pudo copiar la variable. Inténtelo de nuevo.",
+      "messageRequired": "El mensaje es obligatorio.",
+      "saveFailed": "No se pudo guardar el flujo de trabajo. Inténtelo de nuevo.",
+      "deactivateFailed": "No se pudo desactivar el flujo de trabajo.",
+      "activateFailed": "No se pudo activar el flujo de trabajo. Asegúrese de que el activador esté vinculado a un paso de acción.",
+      "createdNoId": "Flujo creado pero no se pudo obtener el ID. Actualice la página."
+    },
+    "toast": {
+      "saved": "Flujo de trabajo guardado.",
+      "deactivated": "Flujo de trabajo desactivado.",
+      "activated": "Flujo de trabajo activado.",
+      "copied": "Copiado {{tag}}",
+      "copiedWithDisplay": "Copiado {{tag}} (mostrado como {{displayTag}})",
+      "copiedPasteHint": "{{message}}. Péguelo en cualquier campo de texto."
+    },
+    "validation": {
+      "nameRequired": "El nombre del flujo de trabajo es obligatorio.",
+      "unsupportedTrigger": "{{target}} no admite flujos de trabajo {{trigger}}.",
+      "requiresTrigger": "El flujo de trabajo requiere un activador.",
+      "addActionStep": "Agregue al menos un paso de acción además del activador.",
+      "addActionBesidesConditions": "Agregue al menos un paso de acción además de condiciones o programaciones.",
+      "connectTrigger": "Conecte el activador a al menos un paso de acción.",
+      "stepMustConnect": "El paso \"{{label}}\" debe estar conectado desde el activador.",
+      "scheduleMustConnect": "El paso de programación \"{{label}}\" debe conectarse a un siguiente paso de acción.",
+      "stepSingleConnection": "El paso \"{{label}}\" solo puede conectarse a un siguiente paso.",
+      "conditionNeedsBranch": "El paso de condición \"{{label}}\" debe conectarse a al menos una rama.",
+      "conditionMaxBranches": "El paso de condición \"{{label}}\" solo admite ramas VERDADERO/FALSO.",
+      "conditionNeedsLabels": "El paso de condición \"{{label}}\" requiere etiquetas VERDADERO/FALSO cuando hay dos ramas conectadas.",
+      "conditionDuplicateLabels": "El paso de condición \"{{label}}\" no puede tener etiquetas de rama duplicadas.",
+      "assignGroupNeedsDownstream": "El paso Asignar grupo \"{{label}}\" debe conectarse a un paso Crear alerta o Crear tarea.",
+      "actionFromTrigger": "El flujo de trabajo requiere al menos un paso de acción conectado desde el activador.",
+      "selfBlockingCondition": "El paso de condición \"{{conditionLabel}}\" ya requiere que este {{fieldLabel}} esté asignado, por lo que \"{{updateLabel}}\" no agregaría nada nuevo. Elimine esa condición o cámbiela a No igual a.",
+      "conditionIncomplete": "El paso de condición \"{{label}}\" está incompleto (campo y operador son obligatorios).",
+      "conditionFieldUnavailable": "El paso de condición \"{{label}}\" usa un campo que no está disponible para {{target}}.",
+      "conditionInvalidOperator": "El paso de condición \"{{label}}\" usa un operador que no es válido para {{field}}.",
+      "conditionValueRequired": "El paso de condición \"{{label}}\" está incompleto (el valor es obligatorio).",
+      "conditionInvalidValue": "El paso de condición \"{{label}}\" tiene un valor que no es válido para {{field}}.",
+      "conditionNeedsSelection": "El paso de condición \"{{label}}\" necesita un {{field}} seleccionado de la lista.",
+      "sendMessageNeedsMessage": "El paso Enviar mensaje \"{{label}}\" requiere un mensaje.",
+      "sendMessageNeedsRecipient": "El paso Enviar mensaje \"{{label}}\" requiere al menos un destinatario.",
+      "alertNeedsAssignee": "El paso Crear alerta \"{{label}}\" requiere un asignado.",
+      "alertAssignedGroupUpstream": "El paso Crear alerta \"{{label}}\" solo puede usar Grupo asignado después de un paso Asignar grupo.",
+      "alertNeedsTitle": "El paso Crear alerta \"{{label}}\" requiere un título de alerta.",
+      "alertNeedsMessage": "El paso Crear alerta \"{{label}}\" requiere un mensaje de alerta.",
+      "templateAvailabilityLoading": "La disponibilidad de plantillas de notificación aún se está cargando. Inténtelo de nuevo.",
+      "alertTemplateMismatch": "El paso Crear alerta \"{{label}}\" usa una plantilla que no está asignada al campo de condición anterior.",
+      "alertDspScope": "El paso Crear alerta \"{{label}}\" solo puede notificar a DSP para flujos DSP o Turno a menos que se seleccionen usuarios específicos.",
+      "alertCareCoordinatorUsers": "El paso Crear alerta \"{{label}}\" requiere uno o más coordinadores de cuidados con inicio de sesión habilitado.",
+      "taskNeedsAssignee": "El paso Crear tarea \"{{label}}\" requiere un asignado.",
+      "taskAssignedGroupUpstream": "El paso Crear tarea \"{{label}}\" solo puede usar Grupo asignado después de un paso Asignar grupo.",
+      "taskNoUsersWithGroup": "El paso Crear tarea \"{{label}}\" no puede establecer usuarios específicos cuando el asignado es un grupo.",
+      "taskNeedsGroup": "El paso Crear tarea \"{{label}}\" requiere seleccionar un grupo.",
+      "taskNeedsTitle": "El paso Crear tarea \"{{label}}\" requiere un título de tarea.",
+      "taskInvalidPriority": "El paso Crear tarea \"{{label}}\" usa una prioridad no admitida.",
+      "assignFormsClientOnly": "El paso Asignar formularios \"{{label}}\" solo está disponible para flujos de creación de cliente.",
+      "assignFormsNeedsForm": "El paso Asignar formularios \"{{label}}\" requiere seleccionar un formulario.",
+      "assignFormsGenericOnly": "El paso Asignar formularios \"{{label}}\" solo admite plantillas de formulario genérico.",
+      "assignFormsNeedsUserType": "El paso Asignar formularios \"{{label}}\" requiere al menos un tipo de usuario asignado.",
+      "assignFormsNeedsSelections": "El paso Asignar formularios \"{{label}}\" requiere selecciones de asignado para {{role}}.",
+      "assignGroupNeedsGroup": "El paso Asignar grupo \"{{label}}\" requiere seleccionar un grupo.",
+      "updateRecordNoFields": "El paso Actualizar registro \"{{label}}\" no se puede usar porque este objeto no tiene campos actualizables.",
+      "updateRecordNeedsField": "El paso Actualizar registro \"{{label}}\" requiere un campo para actualizar.",
+      "updateRecordInvalidField": "El paso Actualizar registro \"{{label}}\" usa un campo que no se puede actualizar para flujos de {{target}}.",
+      "updateRecordNeedsRecord": "El paso Actualizar registro \"{{label}}\" necesita un registro seleccionado para asignar.",
+      "updateRecordNeedsFromList": "El paso Actualizar registro \"{{label}}\" necesita un registro seleccionado de la lista.",
+      "updateRecordNeedsValue": "El paso Actualizar registro \"{{label}}\" requiere un nuevo valor.",
+      "scheduleInvalidTiming": "El paso de programación \"{{label}}\" solo admite retraso u hora específica.",
+      "scheduleNeedsDelay": "El paso de programación \"{{label}}\" requiere una duración de retraso.",
+      "scheduleMinDelay": "El retraso del paso de programación \"{{label}}\" debe ser de al menos {{minutes}} minutos.",
+      "scheduleNeedsTime": "El paso de programación \"{{label}}\" requiere una hora de ejecución válida.",
+      "scheduleMinLeadTime": "La hora de ejecución del paso de programación \"{{label}}\" debe ser al menos {{minutes}} minutos después de la activación.",
+      "scheduleMinInterval": "Los recordatorios recurrentes del paso de programación \"{{label}}\" necesitan un intervalo de al menos 1 minuto.",
+      "scheduleMinAttempts": "Los intentos máximos del paso de programación \"{{label}}\" deben ser al menos 1.",
+      "reminderStop": {
+        "unsupported": "El paso de programación \"{{label}}\" usa una condición de detención no compatible.",
+        "needsField": "El paso de programación \"{{label}}\" necesita un campo para \"hasta que se complete\".",
+        "needsDateTime": "El paso de programación \"{{label}}\" necesita una fecha/hora de detención válida.",
+        "needsCount": "El paso de programación \"{{label}}\" necesita una cantidad positiva de recordatorios para \"después de N veces\".",
+        "fieldNotAllowed": "El campo de detención del paso de programación \"{{label}}\" no está disponible para este objetivo."
+      },
+      "tagOverride": {
+        "notList": "El paso \"{{label}}\" tiene reglas por etiqueta no válidas.",
+        "needsTag": "El paso \"{{label}}\" tiene una regla por etiqueta sin etiqueta.",
+        "invalidTemplate": "El paso \"{{label}}\" tiene una regla por etiqueta con una plantilla no válida.",
+        "invalidInterval": "La frecuencia de la regla por etiqueta del paso \"{{label}}\" debe ser un número positivo de minutos.",
+        "duplicateTag": "El paso \"{{label}}\" usa la misma etiqueta en más de una regla.",
+        "needsTemplate": "El paso \"{{label}}\" tiene una regla por etiqueta sin plantilla.",
+        "needsInterval": "El paso \"{{label}}\" tiene una regla por etiqueta sin frecuencia."
+      },
+      "untitled": "Sin título",
+      "step": "Paso",
+      "condition": "Condición",
+      "assignGroup": "Asignar grupo",
+      "scheduledAction": "Acción programada",
+      "updateRecord": "Actualizar registro"
+    },
+    "edges": {
+      "removeConnection": "Eliminar conexión"
+    },
+    "stepCount_one": "{{count}} paso",
+    "stepCount_other": "{{count}} pasos",
+    "connectionCount_one": "{{count}} conexión",
+    "connectionCount_other": "{{count}} conexiones"
+  }
+}

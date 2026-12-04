@@ -1,0 +1,112 @@
+{
+  "pageTitle": "DSP Shift Management",
+  "empty": "No shifts found.",
+  "tabs": {
+    "all": "All",
+    "completed": "Completed",
+    "approved": "Approved",
+    "inProgress": "In progress",
+    "rejected": "Rejected"
+  },
+  "columns": {
+    "dsp": "DSP Name",
+    "client": "Client Name",
+    "start": "Start Date & Time",
+    "end": "End Date & Time",
+    "totalHours": "Total Hours Used",
+    "classification": "Default Classification",
+    "status": "Status",
+    "action": "Action"
+  },
+  "status": {
+    "escalated": "Escalated",
+    "running": "In progress",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "completed": "Completed"
+  },
+  "actions": {
+    "view": "View shift",
+    "uploadShiftForms": "Upload Shift Forms",
+    "selectAll": "Select all",
+    "selectDspForUpload": "Select DSP",
+    "selectDspForUploadDescription": "Choose the DSP these shift forms belong to.",
+    "continueUpload": "Continue"
+  },
+  "filters": {
+    "filter": "Filter",
+    "dsp": "DSP",
+    "client": "Client",
+    "classification": "Classification",
+    "status": "Status",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "selectDsp": "Select DSP",
+    "selectClient": "Select Client",
+    "selectClassification": "Select classification",
+    "selectStatus": "Select status",
+    "selectDate": "Select date",
+    "applyFilter": "Apply Filter",
+    "clearFilter": "Clear Filter",
+    "statusInProgress": "In progress",
+    "statusCompleted": "Completed",
+    "statusApproved": "Approved",
+    "statusRejected": "Rejected (kick-back)"
+  },
+  "bulk": {
+    "approve": "Approve",
+    "kickBack": "Kick-Back",
+    "approveTitle": "Approve selected shifts",
+    "approveDescription": "{{eligible}} of {{selected}} selected shift(s) can be approved (completed only).",
+    "approveDescriptionSingle": "This completed shift will be approved for billing.",
+    "kickBackTitle": "Kick back selected shifts",
+    "kickBackDescription": "{{eligible}} of {{selected}} selected shift(s) can be kicked back (completed only).",
+    "kickBackDescriptionSingle": "This completed shift will be kicked back for correction.",
+    "selectionHint": "Approve and Kick-Back only apply to completed shifts. {{skipped}} selected shift(s) will be skipped.",
+    "classificationLabel": "Service classification",
+    "classificationPlaceholder": "Select classification",
+    "rejectReasonLabel": "Rejection reason",
+    "rejectReasonPlaceholder": "Enter reason for kick-back",
+    "approveResult": "Approved {{count}} of {{total}} shift(s).",
+    "rejectResult": "Kicked back {{count}} of {{total}} shift(s)."
+  },
+  "dateOfService": {
+    "label": "Date of Service",
+    "editHint": "Edit date of service"
+  },
+  "offlineClock": {
+    "badge": "Sin conexión · Pendiente de revisión",
+    "badgeTitle": "OFFLINE_PENDING_REVIEW — registrado sin conexión en el dispositivo del DSP. No es oficial hasta su revisión.",
+    "sectionTitle": "Evidencia de registro sin conexión",
+    "unofficialNotice": "Estas marcaciones se registraron mientras el dispositivo estaba sin conexión. No son oficiales y no cuentan como tiempo oficial hasta que se revisen.",
+    "deviceTime": "Hora del dispositivo",
+    "syncedAt": "Sincronizado con el servidor",
+    "location": "Ubicación del dispositivo",
+    "locationCapturedAt": "Ubicación capturada",
+    "locationUnavailable": "Ubicación no disponible",
+    "accuracy": "Precisión ±{{value}} m",
+    "source": "Fuente: {{value}}",
+    "viewOnMap": "Ver en el mapa",
+    "reviewFlags": "Alertas de revisión",
+    "reviewNote": "Nota de revisión: {{note}}",
+    "actions": {
+      "clockIn": "Entrada sin conexión",
+      "clockOut": "Salida sin conexión"
+    },
+    "status": {
+      "validated": "Validado",
+      "rejected": "Rechazado"
+    },
+    "flags": {
+      "LOCATION_UNAVAILABLE": "Sin ubicación",
+      "DEVICE_TIME_IN_FUTURE": "Hora del dispositivo en el futuro",
+      "NO_LINKED_SHIFT": "Sin turno vinculado",
+      "SHIFT_CANCELLED": "Turno cancelado",
+      "SHIFT_ALREADY_CLOCKED_IN": "El turno ya tenía entrada",
+      "SHIFT_ALREADY_CLOCKED_OUT": "El turno ya tenía salida",
+      "DUPLICATE_ACTION": "Acción duplicada",
+      "CLOCK_OUT_WITHOUT_CLOCK_IN": "Salida sin entrada",
+      "CLOCK_OUT_BEFORE_CLOCK_IN": "Salida antes de la entrada"
+    }
+  }
+}

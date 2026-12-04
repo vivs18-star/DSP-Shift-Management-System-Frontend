@@ -1,0 +1,701 @@
+{
+  "title": "Configuración del sistema",
+  "section": "Sección",
+  "previousTab": "Pestaña anterior",
+  "nextTab": "Pestaña siguiente",
+  "groupsLabel": "Grupos de configuración",
+  "searchSettings": "Buscar la configuración",
+  "searchEmpty": "Ninguna configuración coincide con ese nombre.",
+  "groups": {
+    "people": "Personas",
+    "care": "Cuidado",
+    "records": "Registros",
+    "operations": "Operaciones"
+  },
+  "tabs": {
+    "DSP_TYPE": {
+      "label": "Tipos de DSP",
+      "description": "Administre las clasificaciones de tipos de DSP.",
+      "inputPlaceholder": "Agregar nuevo tipo de DSP..."
+    },
+    "UPDATE_CARE_AVAILABILITY": {
+      "label": "Update Care Availability",
+      "description": "Manage every choice list used by Update Care Availability."
+    },
+    "CARE_EMPLOYMENT_TYPE": {
+      "label": "Full Time or Part Time",
+      "description": "Manage the employment type options available for DSP availability.",
+      "inputPlaceholder": "Add new employment type..."
+    },
+    "CARE_MILES": {
+      "label": "Miles willing to travel",
+      "description": "Manage the travel distance options available for DSP availability.",
+      "inputPlaceholder": "Add new mileage option..."
+    },
+    "CARE_EMERGENCY_DISTANCE": {
+      "label": "Emergency Shift Distance",
+      "description": "Manage the emergency shift distance options available for DSP availability.",
+      "inputPlaceholder": "Add new emergency distance..."
+    },
+    "CARE_TIME_RANGE": {
+      "label": "Availability time ranges",
+      "description": "Manage the time range options available for DSP availability.",
+      "inputPlaceholder": "Add new time range..."
+    },
+    "CARE_NOT_WILLING": {
+      "label": "Not willing to perform",
+      "description": "Manage the tasks a DSP can mark as not willing to perform.",
+      "inputPlaceholder": "Add new task..."
+    },
+    "CARE_NURSE_SKILL": {
+      "label": "Nurse Delegated Skills",
+      "description": "Manage the nurse delegated skills options.",
+      "inputPlaceholder": "Add new nurse delegated skill..."
+    },
+    "CARE_OIS_LEVEL": {
+      "label": "OIS levels",
+      "description": "Manage the OIS level options.",
+      "inputPlaceholder": "Add new OIS level..."
+    },
+    "CARE_LANGUAGE": {
+      "label": "Languages",
+      "description": "Manage the language options available for DSP availability.",
+      "inputPlaceholder": "Add new language..."
+    },
+    "CARE_SPECIALIZATION": {
+      "label": "Specializations",
+      "description": "Manage the specialization options available for DSP availability.",
+      "inputPlaceholder": "Add new specialization..."
+    },
+    "CARE_PLAN_OPTION": {
+      "label": "Elementos de los apoyos de cuidado del asistente",
+      "description": "Administre los elementos de lista de verificación de los apoyos de cuidado del asistente disponibles para clientes y asígneles una categoría.",
+      "inputPlaceholder": "Agregar nuevo elemento de los apoyos de cuidado del asistente..."
+    },
+    "CARE_PLAN_CATEGORY": {
+      "label": "Categorías de los apoyos de cuidado",
+      "description": "Categorías globales de la lista (Metas, Lista de verificación, Necesidades de apoyo y etiquetas personalizadas) y sus colores. Otro es un elemento de lista integrado (no una categoría) para entradas libres por cliente.",
+      "inputPlaceholder": "Agregar nueva categoría (p. ej. Terapia)..."
+    },
+    "CC_TYPE": {
+      "label": "Tipos de CC",
+      "description": "Administre las clasificaciones de tipos de coordinador de cuidados.",
+      "inputPlaceholder": "Agregar nuevo tipo de CC..."
+    },
+    "CLIENT_STATUS": {
+      "label": "Estados del cliente",
+      "description": "Administre los estados disponibles para clientes.",
+      "inputPlaceholder": "Agregar nuevo estado de cliente..."
+    },
+    "DSP_STATUS": {
+      "label": "Estados de DSP",
+      "description": "Administre los estados disponibles para DSP. Los valores predeterminados del sistema (Activo, Inactivo, Invitado) no se pueden eliminar.",
+      "inputPlaceholder": "Agregar nuevo estado de DSP..."
+    },
+    "SCHOOL": {
+      "label": "Escuelas",
+      "description": "Administre las opciones de escuela disponibles en perfiles de clientes y filtros de blackout.",
+      "inputPlaceholder": "Agregar nueva escuela..."
+    },
+    "INCIDENT_KEYWORD": {
+      "label": "Palabras Clave de Incidentes",
+      "description": "Palabras o frases que marcan automáticamente un turno para revisión del administrador cuando se encuentran en las notas del turno, comentarios de la lista de verificación o el resumen del turno (no distingue mayúsculas/minúsculas, coincidencia de frase exacta).",
+      "inputPlaceholder": "Agregar una palabra clave o frase (ej. caída, moretón, policía)..."
+    },
+    "NOTIFICATIONS": {
+      "label": "Notificaciones",
+      "description": "Administre plantillas reutilizables para notificaciones de flujo de trabajo en todos los canales."
+    },
+    "TAG": {
+      "label": "Etiquetas",
+      "description": "Defina etiquetas con vencimiento opcional en días. Adjunte etiquetas a usuarios, roles, clientes, coordinadores de cuidados y DSP desde sus respectivas pantallas."
+    },
+    "FORM_FOLDER": {
+      "label": "Carpetas de formularios",
+      "description": "Administre las carpetas del constructor de formularios y elija qué roles pueden ver cada carpeta."
+    },
+    "CLIENT_FILE_TYPES": {
+      "label": "Tipos de archivos del cliente",
+      "description": "Administre las categorías utilizadas al cargar documentos del cliente, incluidas las reglas de archivos requeridos y los períodos de fechas activas."
+    },
+    "REMINDERS": {
+      "label": "Recordatorios",
+      "description": "Administre los recordatorios mostrados a los DSP durante los turnos del cliente."
+    },
+    "COMPLETED_SHIFTS_LOCK_TIMER": {
+      "label": "Temporizador de bloqueo de turnos completados"
+    },
+    "NOTIFICATION_EMAILS": {
+      "label": "Correos de notificación",
+      "description": "Administre las direcciones de correo administrativas que reciben alertas cuando se actualizan los permisos de roles."
+    },
+    "EXPIRATION_ALERTS": {
+      "label": "Alertas de vencimiento",
+      "description": "Configure plantillas utilizadas para alertas de vencimiento de certificaciones/licencias y educación continua."
+    },
+    "CARE_PLAN_RENEWAL": {
+      "label": "Renovación de los apoyos de cuidado",
+      "description": "Configure cuándo se notifica a los administradores para renovar las versiones de plantillas de los apoyos de cuidado."
+    },
+    "ORGANIZATION_RULES": {
+      "label": "Reglas de la organización",
+      "description": "Configure la tolerancia de geocerca y las reglas de retención de datos."
+    },
+    "DSP_VIEW_EDITOR": {
+      "label": "Editor de vista DSP",
+      "description": "Cambie el orden de arriba a abajo de los bloques de documentación en cada turno actual del DSP. El encabezado, el cliente y Clock Out permanecen fijos."
+    },
+    "EMERGENCY_PLAN": {
+      "label": "Planes de emergencia",
+      "description": "Cree planes de emergencia globales o por cliente como formulario o PDF."
+    }
+  },
+  "tags": {
+    "title": "Etiquetas",
+    "addTag": "Agregar etiqueta",
+    "editTag": "Editar etiqueta",
+    "searchTags": "Buscar etiquetas",
+    "columns": {
+      "name": "Nombre",
+      "roles": "Roles",
+      "expiration": "Vencimiento",
+      "action": "Acción"
+    },
+    "permanent": "Permanente",
+    "loading": "Cargando etiquetas...",
+    "empty": "No se encontraron etiquetas.",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "tagName": "Nombre de etiqueta",
+    "tagNamePlaceholder": "p. ej. Entrenador",
+    "expirationDays": "Vencimiento (días)",
+    "expirationPlaceholder": "Dejar vacío para permanente",
+    "roles": "Roles",
+    "selectRoles": "Seleccionar roles",
+    "rolesHint": "Los roles seleccionados reciben esta etiqueta por defecto. Los usuarios con esos roles heredan la etiqueta hasta que se elimine en su perfil.",
+    "confirmExpirationTitle": "Confirmar cambio de vencimiento",
+    "confirmExpirationDescription": "Acortar el vencimiento puede hacer que los usuarios actuales pierdan esta etiqueta. Confirme.",
+    "confirm": "Confirmar",
+    "deleteTitle": "Eliminar etiqueta",
+    "deleteDescription": "¿Está seguro de que desea eliminar \"{{label}}\"? Esta acción no se puede deshacer.",
+    "deleteDescriptionGeneric": "¿Está seguro de que desea eliminar esta etiqueta? Esta acción no se puede deshacer.",
+    "days_one": "{{count}} día",
+    "days_other": "{{count}} días"
+  },
+  "notifications": {
+    "title": "Notificaciones",
+    "subtitle": "Administre plantillas de notificación listas para flujos de trabajo en canales en la aplicación, correo, texto y llamada telefónica.",
+    "addTemplate": "Agregar plantilla",
+    "searchTemplates": "Buscar plantillas de notificación",
+    "columns": {
+      "name": "Nombre",
+      "channel": "Canal",
+      "subject": "Asunto",
+      "moduleFields": "Campos del módulo",
+      "status": "Estado",
+      "action": "Acción"
+    },
+    "channels": {
+      "IN_APP": "En la aplicación",
+      "EMAIL": "Correo electrónico",
+      "TEXT": "Texto",
+      "PHONE_CALL": "Llamada telefónica"
+    },
+    "loading": "Cargando plantillas...",
+    "empty": "No se encontraron plantillas de notificación.",
+    "notAssigned": "Sin asignar",
+    "fields": "Campos",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "editTemplate": "Editar plantilla de notificación",
+    "addNotificationTemplate": "Agregar plantilla de notificación",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "name": "Nombre",
+    "channel": "Canal",
+    "addModuleField": "Agregar campo de módulo",
+    "removeModuleFieldTitle": "Eliminar campo de módulo",
+    "removeModuleFieldDescription": "¿Está seguro de que desea eliminar este campo de módulo de la plantilla?",
+    "remove": "Eliminar",
+    "deleteTemplateTitle": "Eliminar plantilla de notificación",
+    "deleteTemplateDescription": "¿Está seguro de que desea eliminar \"{{name}}\"? Esta acción no se puede deshacer.",
+    "deleteTemplateDescriptionGeneric": "¿Está seguro de que desea eliminar esta plantilla de notificación? Esta acción no se puede deshacer.",
+    "selectChannelsHint": "Seleccione al menos un canal para configurar el contenido de la plantilla.",
+    "subject": "Asunto",
+    "emailSubjectPreview": "Vista previa del asunto del correo",
+    "smsCharHint": "{{count}}/160 caracteres recomendados para un segmento SMS.",
+    "placeholderHint": "Admite marcadores de posición como {{ name }}, {{ email }} y campos de flujo de trabajo cuando estén disponibles.",
+    "moduleFieldsLabel": "Campos de {{module}}",
+    "channelContent": {
+      "IN_APP": {
+        "heading": "Notificación en la aplicación",
+        "helper": "Cree el mensaje que los usuarios verán dentro de la aplicación.",
+        "bodyLabel": "Mensaje",
+        "bodyPlaceholder": "Ejemplo: Complete las notas de turno faltantes.",
+        "previewLabel": "Vista previa en la aplicación"
+      },
+      "EMAIL": {
+        "heading": "Plantilla de correo electrónico",
+        "helper": "Agregue un asunto y cuerpo de correo para la entrega de correo del flujo de trabajo.",
+        "bodyLabel": "Cuerpo del correo",
+        "bodyPlaceholder": "Ejemplo: Hola {{ name }}, complete sus notas de turno.",
+        "previewLabel": "Vista previa del correo"
+      },
+      "TEXT": {
+        "heading": "Plantilla de mensaje de texto",
+        "helper": "Mantenga el contenido SMS breve y directo. Twilio enviará este mensaje.",
+        "bodyLabel": "Mensaje SMS",
+        "bodyPlaceholder": "Ejemplo: Recordatorio: complete sus notas de turno.",
+        "previewLabel": "Vista previa SMS"
+      },
+      "PHONE_CALL": {
+        "heading": "Plantilla de tarea de llamada telefónica",
+        "helper": "Escriba instrucciones para la tarea de seguimiento manual que se creará.",
+        "bodyLabel": "Instrucciones de llamada",
+        "bodyPlaceholder": "Ejemplo: Llame al DSP y recuérdele completar las notas faltantes.",
+        "previewLabel": "Vista previa de tarea de llamada"
+      }
+    },
+    "errors": {
+      "templateNameRequired": "El nombre de la plantilla es obligatorio",
+      "selectAtLeastOneChannel": "Seleccione al menos un canal",
+      "channelBodyRequired": "El cuerpo de {{channel}} es obligatorio",
+      "emailSubjectRequired": "El asunto es obligatorio para el canal de correo",
+      "templateRequired": "La plantilla es obligatoria",
+      "selectAtLeastOneModuleField": "Seleccione al menos un campo de módulo",
+      "assignModuleFieldBeforeActivate": "Asigne al menos un campo de módulo antes de activar esta plantilla"
+    },
+    "toast": {
+      "availabilitySaved": "Disponibilidad de notificación guardada correctamente",
+      "availabilitySaveFailed": "Error al guardar la disponibilidad de notificación",
+      "removeModuleFieldFailed": "Error al eliminar la asignación del campo de módulo"
+    },
+    "availability": {
+      "template": "Plantilla",
+      "assignedModuleFields": "Campos de módulo asignados",
+      "noModuleFieldsAssigned": "Aún no hay campos de módulo asignados.",
+      "selectModuleFields": "Seleccionar campos de módulo",
+      "selectModuleFieldsHint": "Seleccione uno o más módulos, luego elija uno o más campos en cada módulo seleccionado.",
+      "modules": "Módulos",
+      "selectModules": "Seleccionar módulos",
+      "selectFields": "Seleccionar campos de {{module}}"
+    }
+  },
+  "shared": {
+    "loading": "Cargando...",
+    "saving": "Guardando...",
+    "yes": "Sí",
+    "no": "No",
+    "none": "Ninguno",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "required": "Obligatorio",
+    "optional": "Opcional",
+    "action": "Acción",
+    "status": "Estado",
+    "name": "Nombre",
+    "root": "Raíz"
+  },
+  "reminders": {
+    "description": "Cree recordatorios que se pueden asignar a clientes y mostrar durante los turnos de DSP.",
+    "addReminder": "Agregar recordatorio",
+    "editReminder": "Editar recordatorio",
+    "saveReminder": "Guardar recordatorio",
+    "createReminder": "Crear recordatorio",
+    "loading": "Cargando...",
+    "empty": "No se han creado recordatorios.",
+    "required": "Obligatorio",
+    "optional": "Opcional",
+    "editTooltip": "Editar recordatorio",
+    "deleteTooltip": "Eliminar recordatorio",
+    "reminderTitle": "Título del recordatorio",
+    "reminderTitlePlaceholder": "Ingrese el título del recordatorio",
+    "reminderBody": "Cuerpo del recordatorio",
+    "reminderBodyPlaceholder": "Ingrese el cuerpo del recordatorio",
+    "requiredReminder": "Recordatorio obligatorio",
+    "titleAndBodyRequired": "El título y el cuerpo del recordatorio son obligatorios.",
+    "removed": "\"{{title}}\" eliminado"
+  },
+  "organizationRules": {
+    "settingsTabs": {
+      "ORGANIZATIONAL": "Nivel organizacional",
+      "DSP": "Nivel DSP"
+    },
+    "geofenceToleranceLabel": "Distancia de geocerca",
+    "geofenceTolerancePlaceholder": "Ingrese la distancia",
+    "geofenceToleranceUnitLabel": "Unidad de distancia",
+    "geofenceToleranceUnitPlaceholder": "Seleccionar unidad",
+    "geofenceToleranceHint": "Permite el envío de visitas dentro de esta distancia de la ubicación esperada.",
+    "geofenceSuggestionClockInCountLabel": "Cantidad de entradas para sugerir geocerca",
+    "geofenceSuggestionClockInCountPlaceholder": "Ingrese la cantidad",
+    "geofenceSuggestionClockInCountHint": "Después de esta cantidad de entradas dentro del radio de geocerca en la misma área, se alertará a los administradores para agregar una geocerca allí.",
+    "mileageLowBalanceThresholdLabel": "Umbral de millas bajas",
+    "mileageLowBalanceThresholdPlaceholder": "Ingrese millas",
+    "mileageLowBalanceThresholdHint": "Los DSP deben confirmar cuando las millas restantes del cliente del mes estén en o por debajo de este valor antes del cierre.",
+    "dataRetentionLabel": "Retención de datos (años)",
+    "dataRetentionPlaceholder": "Seleccionar retención de datos",
+    "saveRules": "Guardar reglas",
+    "dataRetentionOptions": {
+      "7": "7 años (predeterminado)",
+      "5": "5 años",
+      "3": "3 años",
+      "1": "1 año"
+    },
+    "clockOutReminder": {
+      "sectionDescription": "Configuración predeterminada de la empresa para el recordatorio \"¿Olvidó registrar su salida?\". Las anulaciones por DSP se configuran al editar un usuario.",
+      "distanceValueLabel": "Distancia de geocerca",
+      "distanceValuePlaceholder": "Ingrese la distancia",
+      "distanceUnitLabel": "Unidad de distancia",
+      "distanceUnitPlaceholder": "Seleccionar unidad",
+      "distanceHint": "Activa un recordatorio cuando el DSP se aleja de esta distancia desde el inicio del turno.",
+      "hoursLabel": "Umbral de horas",
+      "hoursPlaceholder": "Ingrese las horas",
+      "hoursHint": "Activa un recordatorio cuando un DSP permanece registrado más tiempo que estas horas.",
+      "distanceUnits": {
+        "MILES": "Millas",
+        "FEET": "Pies"
+      }
+    }
+  },
+  "clientFileTypes": {
+    "description": "Administre las categorías globales de archivos de clientes y las reglas de documentos requeridos.",
+    "addType": "Agregar tipo de archivo de cliente",
+    "editType": "Editar tipo de archivo de cliente",
+    "loading": "Cargando...",
+    "empty": "No se han creado tipos de archivos de cliente.",
+    "columns": {
+      "name": "Nombre",
+      "effective": "Vigencia",
+      "expiration": "Vencimiento",
+      "required": "Obligatorio",
+      "status": "Estado",
+      "action": "Acción"
+    },
+    "saveChanges": "Guardar cambios",
+    "createType": "Crear tipo",
+    "searchPlaceholder": "Buscar tipos de archivos de cliente",
+    "namePlaceholder": "Ingrese el nombre del tipo de archivo",
+    "effectiveDate": "Fecha de vigencia",
+    "enableExpirationDate": "Habilitar fecha de vencimiento",
+    "expirationDate": "Fecha de vencimiento",
+    "requiredForClientSave": "Obligatorio para guardar cliente",
+    "datePlaceholder": "DD/MM/AAAA",
+    "editTooltip": "Editar tipo de archivo de cliente",
+    "deleteTooltip": "Eliminar tipo de archivo de cliente",
+    "editAriaLabel": "Editar {{name}}",
+    "deleteAriaLabel": "Eliminar {{name}}",
+    "deleteTitle": "Eliminar tipo de archivo de cliente",
+    "deleteDescription": "¿Está seguro de que desea eliminar \"{{name}}\"?",
+    "errors": {
+      "nameRequired": "El nombre del tipo de archivo es obligatorio.",
+      "effectiveDateRequired": "La fecha de vigencia es obligatoria.",
+      "expirationBeforeEffective": "La fecha de vencimiento debe ser igual o posterior a la fecha de vigencia."
+    }
+  },
+  "expirationAlerts": {
+    "loading": "Cargando alertas de vencimiento...",
+    "certLicenseLabel": "Alertas de vencimiento de certificados y licencias",
+    "continuingEdLabel": "Alertas de vencimiento de educación continua",
+    "templatePlaceholder": "Ingrese la plantilla de alerta...",
+    "errors": {
+      "bothRequired": "Ambas plantillas de alerta de vencimiento son obligatorias."
+    },
+    "toast": {
+      "saved": "Configuración de alertas de vencimiento guardada."
+    }
+  },
+  "formFolders": {
+    "roleAccessHint": "El acceso por roles controla solo la visibilidad de carpetas. El acceso a formularios aún se configura en la audiencia objetivo de cada formulario.",
+    "loading": "Cargando carpetas...",
+    "folders": "Carpetas",
+    "total": "{{count}} en total",
+    "noFoldersYet": "Aún no hay carpetas",
+    "newFolder": "Nueva carpeta",
+    "folderNamePlaceholder": "Nombre de carpeta...",
+    "parentFolderPlaceholder": "Carpeta principal (opcional)",
+    "rootNoParent": "Raíz (sin principal)",
+    "visibleToRoles": "Visible para roles",
+    "addFolder": "Agregar carpeta",
+    "untitledFolder": "Carpeta sin título",
+    "system": "Sistema",
+    "removeFolderTooltip": "Eliminar {{name}}",
+    "folderNameLabel": "Nombre de carpeta",
+    "visibleToRolesLabel": "Visible para roles",
+    "selectRolesPlaceholder": "Seleccionar roles que pueden ver esta carpeta",
+    "parentFolder": "Carpeta principal",
+    "visibilityHint": "Las carpetas controlan la navegación y visibilidad en el constructor de formularios. No otorgan acceso a formularios; la audiencia objetivo sigue controlando quién puede enviar cada formulario.",
+    "childFolders": "Subcarpetas",
+    "childFoldersHint": "Solo lectura — administre subcarpetas desde el árbol o cree nuevas carpetas abajo.",
+    "formsInThisFolder": "Formularios en esta carpeta",
+    "formsVisibilityHint": "Los formularios se muestran aquí solo para visibilidad. Mueva formularios desde el editor del constructor de formularios.",
+    "loadingForms": "Cargando formularios...",
+    "noFormsInFolder": "Aún no hay formularios en esta carpeta",
+    "updated": "Actualizado {{date}}",
+    "version": "v{{version}}",
+    "draft": "Borrador",
+    "statusPublished": "Publicado",
+    "statusDraft": "Borrador",
+    "statusRetired": "Retirado",
+    "saveChanges": "Guardar cambios",
+    "selectFolder": "Seleccionar una carpeta",
+    "selectFolderHint": "Elija una carpeta del panel izquierdo o cree una nueva.",
+    "deleteTitle": "Eliminar carpeta",
+    "deleteDescription": "¿Está seguro de que desea eliminar \"{{name}}\"? Esto no se puede deshacer.",
+    "deleteConfirm": "Eliminar carpeta",
+    "roleCategorySystem": "SISTEMA",
+    "roleCategoryOther": "Otro",
+    "errors": {
+      "folderNameRequired": "El nombre de la carpeta es obligatorio",
+      "selectAtLeastOneRole": "Seleccione al menos un rol para esta carpeta",
+      "addFailed": "Error al agregar carpeta",
+      "updateFailed": "Error al actualizar carpeta",
+      "removeFailed": "Error al eliminar carpeta"
+    },
+    "toast": {
+      "folderAdded": "Carpeta \"{{name}}\" agregada",
+      "folderUpdated": "Carpeta \"{{name}}\" actualizada",
+      "folderRemoved": "Carpeta \"{{name}}\" eliminada"
+    },
+    "formsInFolder_one": "{{count}} formulario en esta carpeta",
+    "formsInFolder_other": "{{count}} formularios en esta carpeta",
+    "formCount_one": "{{count}} formulario",
+    "formCount_other": "{{count}} formularios",
+    "roleCount_one": "{{count}} rol",
+    "roleCount_other": "{{count}} roles"
+  },
+  "notificationEmails": {
+    "loading": "Cargando…",
+    "empty": "Aún no hay correos de notificación.",
+    "columns": {
+      "fullName": "Nombre completo",
+      "emailAddress": "Dirección de correo",
+      "status": "Estado"
+    },
+    "fullNamePlaceholder": "Nombre completo",
+    "emailPlaceholder": "Dirección de correo",
+    "deleteTitle": "Eliminar correo de notificación",
+    "deleteDescription": "¿Está seguro de que desea eliminar \"{{email}}\"? Esto detendrá el envío de notificaciones de seguridad a esta dirección.",
+    "deleteDescriptionGeneric": "¿Está seguro de que desea eliminar este correo de notificación? Esta acción no se puede deshacer.",
+    "errors": {
+      "fullNameRequired": "El nombre completo es obligatorio",
+      "emailRequired": "El correo es obligatorio",
+      "invalidEmail": "Ingrese una dirección de correo válida",
+      "updateFailed": "Error al actualizar el registro",
+      "addFailed": "Error al agregar correo de notificación"
+    },
+    "toast": {
+      "updated": "Registro actualizado correctamente",
+      "removed": "\"{{email}}\" eliminado correctamente",
+      "added": "Correo de notificación agregado correctamente"
+    }
+  },
+  "carePlanRenewal": {
+    "description": "Cuando está habilitado, el sistema verifica diariamente a la hora configurada si alguna versión publicada de plantilla de los apoyos de cuidado es más antigua que el período de renovación. Se crea una tarea de renovación por apoyos de cuidado (no por cliente). Las tareas aparecen en el Centro de acción para que los administradores creen una nueva versión de plantilla en el constructor de formularios. La hora de verificación usa la hora local del servidor (igual que el sistema de alertas por correo).",
+    "enableLabel": "Habilitar recordatorios de renovación de los apoyos de cuidado",
+    "renewalPeriodLabel": "Período de renovación (días)",
+    "renewalPeriodPlaceholder": "p. ej. 30",
+    "dailyCheckTimeLabel": "Hora de verificación diaria",
+    "dailyCheckTimePlaceholder": "09:00",
+    "serverTimeNow": "Hora del servidor ahora:",
+    "toast": {
+      "saved": "Configuración de renovación de los apoyos de cuidado guardada",
+      "saveFailed": "Error al guardar la configuración de renovación de los apoyos de cuidado"
+    }
+  },
+  "carePlanOptions": {
+    "nameField": "Nombre del elemento",
+    "categoryField": "Categoría",
+    "categoryPlaceholder": "Seleccionar categoría",
+    "isParentField": "Es elemento principal",
+    "parentItemField": "Elemento principal",
+    "parentItemPlaceholder": "Seleccionar elemento principal",
+    "noParentOption": "Ninguno (elemento de nivel superior)",
+    "parentBadge": "Elemento principal",
+    "subItemOf": "Subelemento de {{parent}}",
+    "subItemCount_one": "{{count}} subelemento",
+    "subItemCount_other": "{{count}} subelementos",
+    "unassignedCategory": "Lista de verificación",
+    "emptyList": "Aún no hay elementos de apoyos de cuidado.",
+    "addHeading": "Agregar nuevo elemento",
+    "addHint": "Marque un elemento como principal para permitir subelementos y elija un elemento principal para anidarlo. Los elementos admiten hasta tres niveles.",
+    "columns": {
+      "itemName": "Nombre del elemento",
+      "category": "Categoría",
+      "parentItem": "Elemento principal",
+      "required": "Obligatorio",
+      "actions": "Acciones",
+      "timeRequired": "Hora obligatoria",
+      "notesRequired": "Notas obligatorias"
+    },
+    "requirements": {
+      "timeRequired": "Hora obligatoria",
+      "notesRequired": "Notas obligatorias",
+      "inherited": "Heredado",
+      "overridden": "Personalizado",
+      "reset": "Restablecer a la categoría",
+      "yes": "Sí",
+      "no": "No",
+      "hint": "Cada elemento hereda Hora obligatoria y Notas obligatorias de su categoría. Cambie un valor para personalizarlo en este elemento, o restablézcalo para seguir a la categoría."
+    },
+    "isRequiredField": "Obligatorio",
+    "requiredBadge": "Obligatorio",
+    "editTooltip": "Editar {{label}}",
+    "showWhenCheckedField": "Si se marca, mostrar",
+    "showWhenCheckedPlaceholder": "Seleccionar elementos a mostrar",
+    "showWhenCheckedHint": "Estos elementos permanecen ocultos en la lista del turno hasta que se marque este elemento, y solo son obligatorios mientras esté marcado.",
+    "showWhenCheckedSummary": "Si se marca, muestra: {{items}}",
+    "errors": {
+      "addFailed": "Error al agregar elemento",
+      "updateFailed": "Error al actualizar elemento",
+      "parentRequired": "Seleccione un elemento principal o marque esto como elemento principal"
+    }
+  },
+  "carePlanCategories": {
+    "labelField": "Etiqueta de categoría",
+    "colorField": "Color de tono",
+    "add": "Agregar categoría",
+    "systemDefault": "Predeterminado del sistema",
+    "categoriesHeading": "Categorías",
+    "reorderHint": "Arrastre las categorías para cambiar el orden en que aparecen para los DSP y en los apoyos de cuidado del cliente.",
+    "dragHandle": "Arrastre para reordenar la categoría",
+    "checklistItemHeading": "Elemento de lista predeterminado",
+    "checklistItemBadge": "Elemento de lista",
+    "notACategory": "No es una categoría",
+    "otherDescription": "Otro es un elemento de lista integrado (blanco) para entradas libres por cliente. No es una categoría y no se puede eliminar.",
+    "errors": {
+      "labelRequired": "La etiqueta de categoría es obligatoria",
+      "colorInvalid": "Ingrese un color hexadecimal válido (p. ej. #DBEAFE)",
+      "addFailed": "Error al agregar la categoría",
+      "updateFailed": "Error al actualizar la categoría",
+      "removeFailed": "Error al eliminar la categoría",
+      "otherReserved": "Otro está reservado como elemento de lista predeterminado, no como categoría",
+      "reorderFailed": "Error al reordenar las categorías"
+    },
+    "edit": {
+      "title": "Configuración: {{name}}",
+      "aiSummaryAvailable": "Resumen de IA disponible",
+      "aiSummaryHint": "Cuando está activado, los DSP pueden generar notas asistidas por IA para los elementos de esta categoría.",
+      "condensed": "Condensada",
+      "condensedHint": "Cuando está activado, los DSP ven esta categoría contraída en una fila. Al tocarla se expande la lista de elementos en el mismo lugar, agrupada por subcategoría (si hay).",
+      "oneSummaryForSection": "Un resumen para toda la sección",
+      "oneSummaryForSectionHint": "Cuando está activado, los DSP marcan los elementos como casillas simples y escriben un solo resumen \"¿Cómo apoyó todos los elementos anteriores?\" para toda la sección en lugar de una nota por elemento.",
+      "itemDefaultsHeading": "Valores predeterminados de los elementos",
+      "itemDefaultsHint": "Los elementos nuevos o restablecidos de esta categoría usan estos valores. Cada elemento puede personalizarlos en Elementos de apoyos de cuidado.",
+      "timeRequired": "Hora obligatoria",
+      "notesRequired": "Notas obligatorias",
+      "statusOptionsHeading": "Opciones de estado",
+      "statusOptionsHint": "Elija qué estados pueden seleccionar los DSP. Configure los campos obligatorios por estado abajo.",
+      "statusLabel": "Etiqueta de estado",
+      "addStatusLabel": "Agregar estado personalizado",
+      "addStatusPlaceholder": "Escriba para agregar (p. ej. Parcialmente hecho)...",
+      "addStatus": "Agregar estado",
+      "configureStatus": "Configurar requisitos del estado",
+      "requireChange": "No aceptar sin cambio",
+      "requireComment": "Requerir nota al completar",
+      "requireTime": "Requerir hora al completar",
+      "commentHelpText": "Texto de ayuda del campo de nota",
+      "timeHelpText": "Texto de ayuda del campo de hora",
+      "statusLabelRequired": "Ingrese una etiqueta de estado para agregar"
+    }
+  },
+  "dspViewEditor": {
+    "fixedTitle": "Fijo en cada turno",
+    "fixedHeader": "Encabezado y estado",
+    "fixedClient": "Tarjeta del cliente",
+    "fixedClockOut": "Clock Out",
+    "sortableTitle": "Bloques de documentación",
+    "dragHandle": "Arrastre para reordenar",
+    "moveUp": "Mover arriba",
+    "moveDown": "Mover abajo",
+    "resetToDefault": "Restablecer valor predeterminado",
+    "blocks": {
+      "notepad": "Agregar una nota y guardar",
+      "carePlan": "Apoyos de cuidado del asistente (obligatorio)",
+      "aiSummary": "Resumen sugerido por IA",
+      "shiftNotes": "Notas del turno",
+      "medicalProfessionalVisits": "Visitas de profesionales médicos",
+      "reviewPlans": "Revisar apoyos de cuidado / plan de riesgo",
+      "reportIncident": "Reportar incidente",
+      "photo": "Foto"
+    },
+    "toast": {
+      "saved": "Orden de la vista DSP guardado.",
+      "saveFailed": "No se pudo guardar el orden de la vista DSP. Inténtelo de nuevo."
+    }
+  },
+  "completedShiftsLockTimer": {
+    "description": "Después de que un DSP envía un turno completado, puede editarlo hasta que expire este temporizador. Cuando se alcanza el límite, el turno se bloquea y no se puede modificar.",
+    "lockTimerValueLabel": "Valor del temporizador de bloqueo",
+    "lockTimerValuePlaceholder": "p. ej. 24",
+    "unitLabel": "Unidad",
+    "unitPlaceholder": "Seleccionar unidad",
+    "units": {
+      "MINUTES": "Minutos",
+      "HOURS": "Horas",
+      "DAYS": "Días"
+    },
+    "toast": {
+      "saved": "Temporizador de bloqueo de turnos completados guardado",
+      "saveFailed": "Error al guardar la configuración del temporizador de bloqueo"
+    }
+  },
+  "configList": {
+    "loading": "Cargando...",
+    "empty": "No items yet.",
+    "editTooltip": "Edit {{label}}",
+    "removeTooltip": "Eliminar {{label}}",
+    "columns": {
+      "itemName": "Item name",
+      "actions": "Actions"
+    },
+    "errors": {
+      "fieldRequired": "Este campo es obligatorio",
+      "alreadyExists": "\"{{label}}\" ya existe",
+      "addFailed": "Error al agregar elemento",
+      "removeFailed": "Error al eliminar elemento",
+      "updateFailed": "Error al actualizar elemento"
+    }
+  },
+  "emergencyPlans": {
+    "add": "Agregar plan de emergencia",
+    "addTitle": "Agregar plan de emergencia",
+    "name": "Nombre del plan",
+    "scope": "Asignación",
+    "scopeGlobal": "Global (todos los clientes)",
+    "scopeClients": "Clientes específicos",
+    "scopeClientsCount": "{{count}} clientes",
+    "clients": "Clientes",
+    "source": "Tipo de contenido",
+    "sourceForm": "Formulario",
+    "sourceDocument": "PDF",
+    "selectTemplate": "Formulario de plan de emergencia",
+    "selectTemplatePlaceholder": "Seleccione un formulario publicado",
+    "noTemplates": "Aún no hay formularios de Plan de emergencia. Créelos en el Constructor de formularios.",
+    "loadingTemplate": "Cargando formulario…",
+    "pdfUpload": "Archivo PDF",
+    "pdfOnly": "Solo se permiten archivos PDF.",
+    "empty": "Aún no hay planes de emergencia.",
+    "noSearchResults": "Ningún plan coincide con su búsqueda.",
+    "searchPlaceholder": "Buscar por nombre, cliente o tipo…",
+    "viewPlan": "Ver plan",
+    "submittedAnswers": "Respuestas enviadas",
+    "noSubmittedValues": "No hay valores enviados para este plan.",
+    "previewUnavailable": "La vista previa del PDF no está disponible.",
+    "columns": {
+      "name": "Nombre",
+      "clients": "Clientes",
+      "assignment": "Asignación",
+      "type": "Tipo",
+      "source": "Fuente",
+      "actions": "Acciones"
+    },
+    "created": "Plan de emergencia creado.",
+    "saveFailed": "No se pudo guardar el plan de emergencia.",
+    "uploadFailed": "Error al subir el archivo.",
+    "deleted": "Se eliminó “{{name}}”.",
+    "deleteFailed": "No se pudo eliminar el plan de emergencia.",
+    "delete": "Eliminar {{name}}"
+  }
+}

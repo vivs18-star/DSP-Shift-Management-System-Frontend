@@ -1,0 +1,137 @@
+import { useState } from 'react';
+
+import Button from '@lib/Common/Button';
+import Modal from '@lib/Common/Modal';
+import clsx from 'clsx';
+import { useTranslation } from 'react-i18next';
+
+import {
+  UI_SCALE_OPTIONS,
+  type UiScaleValue
+} from '@/constants/displayPreferences';
+
+type UiScaleSetupModalProps = {
+  isOpen: boolean;
+  onConfirm: (scale: UiScaleValue) => Promise<void>;
+};
+
+const UiScaleSetupModal = ({ isOpen, onConfirm }: UiScaleSetupModalProps) => {
+  const { t } = useTranslation('profile');
+  const [selectedScale, setSelectedScale] = useState<UiScaleValue | null>(null);
+  const [isSaving, setIsSaving] = useState(false);
+  const [saveFailed, setSaveFailed] = useState(false);
+
+  const handleConfirm = async () => {
+    if (selectedScale === null || isSaving) return;
+
+    setIsSaving(true);
+    setSaveFailed(false);
+    try {
+      await onConfirm(selectedScale);
+    } catch {
+      setSaveFailed(true);
+    } finally {
+      setIsSaving(false);
+    }
+  };
+
+  return (
+    <Modal
+      isOpen={isOpen}
+      onClose={() => undefined}
+      hideCloseButton
+      width="sm"
+      parentClassName="z-[120]"
+      className="!rounded-2xl"
+      modalBodyRGClassName="!p-5 sm:!p-7"
+      footerClassName="!px-5 sm:!px-7"
+      footer={
+        <Button
+          variant="filled"
+          title={isSaving ? t('display.saving') : t('display.continue')}
+          onClick={() => void handleConfirm()}
+          isLoading={isSaving}
+          isDisabled={selectedScale === null || isSaving}
+          className="min-h-12 w-full rounded-xl font-semibold!"
+          parentClassName="w-full"
+        />
+      }
+    >
+      <div className="flex flex-col gap-6">
+        <header className="space-y-2">
+          <h2 className="text-xl font-semibold text-foreground sm:text-2xl">
+            {t('display.title')}
+          </h2>
+          <p className="text-sm leading-6 text-muted-foreground">
+            {t('display.description')}
+          </p>
+        </header>
+
+        <div
+          role="radiogroup"
+          aria-label={t('display.title')}
+          className="grid grid-cols-2 gap-3 sm:grid-cols-3"
+        >
+          {UI_SCALE_OPTIONS.map(({ value, labelKey }) => {
+            const isSelected = selectedScale === value;
+            return (
+              <button
+                key={value}
+                type="button"
+                role="radio"
+                aria-checked={isSelected}
+                aria-label={`${value}% ${t(`display.scaleLabels.${labelKey}`)}`}
+                onClick={() => {
+                  setSelectedScale(value);
+                  setSaveFailed(false);
+                }}
+                className={clsx(
+                  'min-h-24 rounded-xl border p-3 text-left transition-colors focus:outline-none focus:ring-2 focus:ring-primary',
+                  isSelected
+                    ? 'border-primary bg-primary/5'
+                    : 'border-border bg-card hover:bg-muted/40'
+                )}
+              >
+                <span className="block text-lg font-semibold text-foreground">
+                  {value}%
+                </span>
+                <span className="mt-1 block text-xs text-muted-foreground">
+                  {t(`display.scaleLabels.${labelKey}`)}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+
+        <section className="overflow-hidden rounded-xl border border-border bg-muted/30 p-4">
+          <p className="mb-3 text-xs font-medium uppercase tracking-wide text-muted-foreground">
+            {t('display.preview')}
+          </p>
+          <div className="flex min-h-16 items-center justify-center overflow-hidden rounded-lg bg-card">
+            <div
+              className="origin-center text-center transition-transform"
+              style={{
+                transform: `scale(${(selectedScale ?? 100) / 100})`
+              }}
+            >
+              <p className="text-sm font-semibold text-foreground">
+                {selectedScale ?? 100}%
+              </p>
+              <p className="text-xs text-muted-foreground">
+                {t('display.previewText')}
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {saveFailed && (
+          <p role="alert" className="text-sm text-red">
+            {t('display.saveError')}
+          </p>
+        )}
+      </div>
+    </Modal>
+  );
+};
+
+export default UiScaleSetupModal;

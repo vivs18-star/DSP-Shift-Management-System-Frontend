@@ -1,0 +1,1680 @@
+/* @import './styles/fonts.css'; */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import './styles/figma-tokens.css';
+@import './lib/Common/Toast/toast.css';
+@import 'tailwindcss';
+@config "../tailwind.config.js";
+
+:root {
+  --invited: #1e88e5;
+
+  /* Width the desktop sidebar steals from the left of the viewport. Mirrors the
+     `[--app-sidebar-offset]` values set on the Layout shell, but declared here so
+     fixed overlays rendered outside Layout (toasts) can centre on the content
+     area instead of the whole window. Stays 0 on auth screens and below `xl`,
+     where the sidebar is hidden or drawn as an overlay drawer. */
+  --app-sidebar-offset: 0px;
+}
+
+@media (min-width: 1280px) {
+  html[data-app-sidebar='open'] {
+    --app-sidebar-offset: 270px;
+  }
+
+  html[data-app-sidebar='collapsed'] {
+    --app-sidebar-offset: 78px;
+  }
+
+  /* DSP display zoom scales every CSS pixel. Divide the sidebar back by that
+     zoom so it stays the same on-screen width as the admin sidebar, and the
+     top bar keeps the extra length. */
+  html[data-portal='dsp'][data-app-sidebar='open'] {
+    --app-sidebar-offset: calc(270px / var(--ui-zoom, 1));
+  }
+
+  html[data-portal='dsp'][data-app-sidebar='collapsed'] {
+    --app-sidebar-offset: calc(78px / var(--ui-zoom, 1));
+  }
+
+  .dsp-portal {
+    --app-sidebar-offset: calc(270px / var(--ui-zoom, 1));
+  }
+
+  .dsp-portal:has(> .sidebar-plateau[data-sidebar-state='collapsed']) {
+    --app-sidebar-offset: calc(78px / var(--ui-zoom, 1));
+  }
+
+  .dsp-portal > .sidebar-plateau[data-sidebar-state='open'] {
+    width: calc(270px / var(--ui-zoom, 1));
+    min-width: calc(270px / var(--ui-zoom, 1));
+    max-width: calc(270px / var(--ui-zoom, 1));
+    flex: 0 0 calc(270px / var(--ui-zoom, 1));
+  }
+
+  .dsp-portal > .sidebar-plateau[data-sidebar-state='collapsed'] {
+    width: calc(78px / var(--ui-zoom, 1));
+    min-width: calc(78px / var(--ui-zoom, 1));
+    max-width: calc(78px / var(--ui-zoom, 1));
+    flex: 0 0 calc(78px / var(--ui-zoom, 1));
+  }
+}
+
+/* Your custom CSS below */
+body {
+  /* font-family: 'Poppins'; */
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Clickable controls always show a pointer; disabled stays not-allowed. */
+button:not(:disabled),
+[role='button']:not([aria-disabled='true']),
+a[href],
+summary,
+label[for],
+select:not(:disabled),
+input[type='button']:not(:disabled),
+input[type='submit']:not(:disabled),
+input[type='reset']:not(:disabled),
+input[type='checkbox']:not(:disabled),
+input[type='radio']:not(:disabled),
+input[type='file']:not(:disabled),
+input[type='search']::-webkit-search-cancel-button {
+  cursor: pointer;
+}
+
+button:disabled,
+[role='button'][aria-disabled='true'],
+select:disabled,
+input:disabled {
+  cursor: not-allowed;
+}
+
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img,
+video,
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Unlayered overrides so fill thumbs beat the height:auto rule above. */
+img.object-cover,
+img[class*='object-cover'] {
+  max-height: none;
+}
+
+img.object-cover.size-full,
+img.object-cover.h-full,
+img[class*='object-cover'][class*='h-full'],
+img[class*='object-cover'][class*='size-full'],
+img[class*='object-cover'][class*='inset-0'] {
+  height: 100%;
+}
+
+.iConWrapper svg {
+  @apply size-full;
+}
+
+/* Sidebar nav — consistent sizing for admin and DSP portals */
+.sidebar-nav a {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.sidebar-nav .icon-wrapper {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+}
+
+.sidebar-nav .icon-wrapper svg {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+
+.sidebar-nav .sidebar-submenu-chevron {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+/* Desktop sidebar — beveled plateau ridge (Option 3) */
+/* .sidebar-plateau {
+  background: linear-gradient(
+    180deg,
+    var(--sidebar-plateau-top) 0%,
+    var(--sidebar) 42%,
+    var(--sidebar-plateau-bottom) 100%
+  );
+} */
+
+/* .sidebar-plateau::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 3px;
+  pointer-events: none;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    var(--sidebar-ridge-highlight) 0%,
+    var(--sidebar-ridge-mid) 45%,
+    var(--sidebar-ridge-shadow) 100%
+  );
+  box-shadow: var(--sidebar-ridge-glow);
+} */
+
+/* React Flow v12 renders each edge in its own <svg> without intrinsic height.
+   Global `svg { height: auto }` collapses those layers and hides connections. */
+.react-flow svg {
+  max-width: none;
+  height: unset;
+  overflow: visible;
+}
+
+@layer utilities {
+  .page-stack {
+    @apply flex min-w-0 w-full flex-col gap-4 sm:gap-5;
+  }
+
+  .page-toolbar {
+    @apply flex min-w-0 w-full flex-wrap items-center gap-3 sm:gap-5;
+  }
+}
+
+/* Fixed bottom nav clearance — tablet/desktop fallback when Layout uses CSS class. */
+.admin-mobile-scroll-padding {
+  padding-bottom: calc(5.5rem + 2rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 768px) {
+  .admin-mobile-scroll-padding {
+    padding-bottom: 1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .admin-mobile-scroll-padding {
+    padding-bottom: 20px;
+  }
+}
+
+.dsp-mobile-scroll-padding {
+  padding-bottom: calc(7.5rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 768px) {
+  .dsp-mobile-scroll-padding {
+    padding-bottom: 1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .dsp-mobile-scroll-padding {
+    padding-bottom: 20px;
+  }
+}
+
+.h-screen {
+  height: 100dvh !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.checkbox_icon:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* `appearance-none` removes the UA's checkmark, so draw our own. Scoped to that
+   class so natively rendered `.checkbox_icon` inputs keep their own glyph. */
+.checkbox_icon.appearance-none:checked {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M3.5 8.5l3 3 6-6'/></svg>");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+.scroll-disable::-webkit-scrollbar {
+  @apply hidden;
+}
+
+.time_picker_parent .react-datepicker__time-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.time_picker_parent .react-datepicker__time-list::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 999px;
+}
+
+.react-datepicker-popper.time_picker_parent {
+  z-index: 10050 !important;
+  width: var(--time-picker-width) !important;
+  pointer-events: auto;
+}
+
+.time_picker_parent .react-datepicker {
+  width: var(--time-picker-width) !important;
+  overflow: hidden;
+  border: 1px solid var(--border) !important;
+  border-radius: 14px !important;
+  background-color: var(--card) !important;
+  color: var(--foreground);
+  box-shadow: 0 0 24px 0 #0000003f;
+}
+
+.time_picker_parent .react-datepicker__time-container {
+  width: 100% !important;
+  overflow: hidden;
+  border: 0 !important;
+  border-radius: 14px !important;
+  box-shadow: none !important;
+  background-color: var(--card) !important;
+}
+
+.time_picker_parent .react-datepicker__header {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem !important;
+  background-color: var(--muted) !important;
+  border-bottom: 1px solid var(--border) !important;
+}
+
+.time_picker_parent .react-datepicker-time__header {
+  color: var(--foreground) !important;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.time_picker_parent .react-datepicker__time {
+  width: 100% !important;
+  padding: 0.375rem 0;
+  background-color: var(--card) !important;
+}
+
+.time_picker_parent .react-datepicker__time-box {
+  width: 100% !important;
+  max-height: 240px;
+}
+
+.time_picker_parent .react-datepicker__time-list {
+  height: auto !important;
+  max-height: 240px;
+  padding: 0.25rem 0;
+}
+
+.time_picker_parent .react-datepicker__time-list-item {
+  height: auto !important;
+  padding: 0.75rem 1rem !important;
+  text-align: left;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: var(--foreground) !important;
+}
+
+.time_picker_parent .react-datepicker__time-list-item:hover {
+  background-color: color-mix(
+    in srgb,
+    var(--primary) 22%,
+    transparent
+  ) !important;
+  color: var(--foreground) !important;
+}
+
+.time_picker_parent .react-datepicker__time-list-item--selected,
+.time_picker_parent .react-datepicker__time-list-item--selected:hover {
+  background-color: var(--primary) !important;
+  color: var(--primary-foreground) !important;
+  font-weight: 600;
+}
+
+/* Filtered-out slots (past times, before scheduled start, etc.): omit from list */
+.time_picker_parent
+  .react-datepicker__time-list-item--disabled:not([data-time-picker-empty]) {
+  display: none !important;
+}
+
+.time_picker_parent [data-time-picker-empty='true'] {
+  display: block !important;
+  padding: 1.25rem 1rem !important;
+  text-align: center;
+  color: var(--muted-foreground) !important;
+  cursor: default;
+  pointer-events: none;
+}
+
+.time_picker_parent .react-datepicker__time-box::-webkit-scrollbar {
+  width: 4px;
+}
+
+.time_picker_parent .react-datepicker__time-box::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 999px;
+}
+
+/* datepicker css start  */
+.date_picker_parent .react-datepicker__day-name {
+  @apply w-9! sm:w-10! leading-9! sm:leading-10! font-bold text-base;
+}
+
+.date_picker_parent .react-datepicker__day {
+  @apply hover:bg-primary/30!;
+}
+
+.date_picker_parent .react-datepicker__day--disabled {
+  @apply hover:bg-transparent!;
+}
+
+.date_picker_parent .react-datepicker__day--today {
+  @apply bg-primarybtn! text-white hover:bg-primarybtn!;
+}
+
+.date_picker_parent .react-datepicker__header {
+  @apply bg-primarybtn border-b-0 pb-5 rounded-t-14px!;
+}
+
+.date_picker_parent_button .react-datepicker__close-icon {
+  @apply pr-10!;
+}
+
+/* datepicker css finish */
+
+.react-datepicker-popper.date_picker_parent {
+  z-index: 10050 !important;
+}
+
+.date_picker_parent_button {
+  position: relative;
+  z-index: 0;
+}
+
+.date_picker_parent .react-datepicker {
+  overflow: visible !important;
+}
+
+.date_picker_parent .react-datepicker__header {
+  overflow: visible !important;
+}
+
+.date_picker_parent .react-datepicker__month-container {
+  overflow: visible !important;
+}
+
+.date_range_picker_parent.react-datepicker-popper,
+.date-range-picker-popover {
+  z-index: 10100 !important;
+}
+
+.date_range_picker_parent.react-datepicker-popper {
+  width: min(532px, calc(100vw - 32px)) !important;
+  max-width: min(532px, calc(100vw - 32px)) !important;
+}
+
+.date_range_picker_parent.react-datepicker-popper:not([data-popper-placement]) {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+.date-range-picker-popover {
+  pointer-events: auto;
+  box-sizing: border-box;
+  max-width: min(532px, calc(100vw - 32px));
+}
+
+@media (max-width: 639px) {
+  .date-range-picker-popover {
+    max-width: min(280px, calc(100vw - 32px));
+  }
+}
+
+.date-range-picker-popover .date-range-picker-shell,
+.date_range_picker_parent .date-range-picker-shell {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
+}
+
+.date-range-picker-popover .date-range-picker-inline,
+.date_range_picker_parent .date-range-picker-inline {
+  display: flex !important;
+  width: 100% !important;
+  border: 0 !important;
+  background: var(--card) !important;
+  box-shadow: none !important;
+}
+
+.date-range-picker-popover
+  .date-range-picker-inline
+  .react-datepicker__month-container,
+.date_range_picker_parent
+  .date-range-picker-months
+  .react-datepicker__month-container,
+.date_range_picker_parent
+  .date-range-picker-inline
+  .react-datepicker__month-container {
+  float: none !important;
+  flex: 1 1 0;
+  width: 50% !important;
+  min-width: 0;
+  margin: 0;
+  padding: 0 0 0.75rem;
+  overflow: hidden;
+  background: var(--card);
+}
+
+.date-range-picker-popover
+  .date-range-picker-inline
+  .react-datepicker__month-container
+  + .react-datepicker__month-container,
+.date_range_picker_parent
+  .date-range-picker-months
+  .react-datepicker__month-container
+  + .react-datepicker__month-container,
+.date_range_picker_parent
+  .date-range-picker-inline
+  .react-datepicker__month-container
+  + .react-datepicker__month-container {
+  border-left: 1px solid var(--border);
+}
+
+.date_range_picker_parent .react-datepicker {
+  width: 100% !important;
+  min-width: 0 !important;
+  border: 0 !important;
+  overflow: hidden !important;
+  background: var(--card) !important;
+  box-shadow: none !important;
+}
+
+.date_range_picker_parent .react-datepicker__header {
+  @apply border-b-0 bg-primarybtn pb-2 pt-2;
+}
+
+.date_range_picker_parent .react-datepicker__day-names {
+  margin-bottom: 0.25rem;
+  background: var(--card);
+}
+
+.date_range_picker_parent .react-datepicker__day-name {
+  @apply m-0.5! h-8! w-8! sm:h-8! sm:w-8! leading-8! sm:leading-8! text-xs font-semibold text-white/90;
+}
+
+.date_range_picker_parent .react-datepicker__day {
+  @apply m-0.5! h-8! w-8! sm:h-8! sm:w-8! leading-8! sm:leading-8! text-sm;
+}
+
+.date_range_picker_parent .react-datepicker__day--outside-month {
+  @apply bg-transparent! text-transparent! hover:bg-transparent!;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.date_range_picker_parent .react-datepicker__month {
+  margin: 0.25rem 0.5rem 0;
+  background: var(--card);
+}
+
+.date_range_picker_parent .date-range-picker-footer {
+  @apply border-t border-border bg-card px-4 py-3;
+}
+
+@media (max-width: 639px) {
+  .date-range-picker-popover .date-range-picker-inline,
+  .date_range_picker_parent .date-range-picker-inline {
+    flex-direction: column;
+  }
+
+  .date-range-picker-popover
+    .date-range-picker-inline
+    .react-datepicker__month-container,
+  .date_range_picker_parent
+    .date-range-picker-inline
+    .react-datepicker__month-container {
+    width: 100% !important;
+  }
+
+  .date-range-picker-popover
+    .date-range-picker-inline
+    .react-datepicker__month-container
+    + .react-datepicker__month-container,
+  .date_range_picker_parent
+    .date-range-picker-inline
+    .react-datepicker__month-container
+    + .react-datepicker__month-container {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+  }
+}
+
+.date_picker_parent .react-datepicker__day--in-range,
+.date_range_picker_parent
+  .react-datepicker__day--in-range:not(.react-datepicker__day--range-start):not(
+    .react-datepicker__day--range-end
+  ) {
+  @apply rounded-none! bg-primary/12! text-foreground!;
+}
+
+.date_picker_parent .react-datepicker__day--range-start,
+.date_picker_parent .react-datepicker__day--range-end,
+.date_range_picker_parent .react-datepicker__day--range-start,
+.date_range_picker_parent .react-datepicker__day--range-end {
+  @apply bg-primarybtn! font-semibold! text-white! hover:bg-primarybtn!;
+}
+
+.date_range_picker_parent
+  .react-datepicker__day--range-start:not(.react-datepicker__day--range-end) {
+  border-radius: 8px 0 0 8px !important;
+}
+
+.date_range_picker_parent
+  .react-datepicker__day--range-end:not(.react-datepicker__day--range-start) {
+  border-radius: 0 8px 8px 0 !important;
+}
+
+.date_range_picker_parent
+  .react-datepicker__day--range-start.react-datepicker__day--range-end {
+  border-radius: 8px !important;
+}
+
+/* Today: ring outline — never the same solid fill as range endpoints */
+.date_range_picker_parent
+  .react-datepicker__day--today:not(.react-datepicker__day--range-start):not(
+    .react-datepicker__day--range-end
+  ) {
+  @apply bg-primary/10! font-semibold! text-primary!;
+  box-shadow: inset 0 0 0 2px var(--primarybtn);
+}
+
+.date_range_picker_parent
+  .react-datepicker__day--today.react-datepicker__day--in-range:not(
+    .react-datepicker__day--range-start
+  ):not(.react-datepicker__day--range-end) {
+  @apply bg-primary/18! text-primary!;
+  box-shadow: inset 0 0 0 2px var(--primarybtn);
+}
+
+/* Today that is also the range start or end */
+.date_range_picker_parent
+  .react-datepicker__day--today.react-datepicker__day--range-start,
+.date_range_picker_parent
+  .react-datepicker__day--today.react-datepicker__day--range-end {
+  @apply bg-primarybtn! text-white!;
+  box-shadow: inset 0 0 0 2px rgb(255 255 255 / 0.85);
+}
+
+.date_picker_parent .react-datepicker__day--in-selecting-range,
+.date_range_picker_parent .react-datepicker__day--in-selecting-range {
+  @apply rounded-none! bg-primary/20! text-foreground!;
+}
+
+.date_range_picker_parent .react-datepicker__day:hover {
+  @apply bg-primary/20!;
+}
+
+.date_range_picker_parent .react-datepicker__day--range-start:hover,
+.date_range_picker_parent .react-datepicker__day--range-end:hover {
+  @apply bg-primarybtn!;
+}
+
+[data-tippy-root] {
+  @apply pl-3.5 lg:pl-0 pr-5;
+}
+
+.leaflet-pane {
+  @apply z-0!;
+}
+
+/* ── Dark mode: react-datepicker ── */
+.dark .react-datepicker {
+  background-color: var(--card);
+  border-color: var(--border);
+  color: var(--foreground);
+}
+
+.dark .react-datepicker__header {
+  background-color: var(--muted);
+  border-bottom-color: var(--border);
+  color: var(--foreground);
+}
+
+.dark .react-datepicker__current-month,
+.dark .react-datepicker__day-name,
+.dark .react-datepicker-time__header,
+.dark .react-datepicker__month-read-view,
+.dark .react-datepicker__year-read-view {
+  color: var(--foreground);
+}
+
+.dark .react-datepicker__day {
+  color: var(--foreground);
+}
+
+.dark .react-datepicker__day:hover {
+  background-color: var(--muted);
+}
+
+.dark .react-datepicker__day--disabled {
+  color: var(--muted-foreground);
+}
+
+.dark .react-datepicker__day--today {
+  background-color: var(--primary) !important;
+  color: var(--primary-foreground) !important;
+}
+
+.dark .react-datepicker__day--selected,
+.dark .react-datepicker__day--range-start,
+.dark .react-datepicker__day--range-end {
+  background-color: var(--primary) !important;
+  color: var(--primary-foreground) !important;
+}
+
+.dark .react-datepicker__day--in-range {
+  background-color: var(--primary) !important;
+  opacity: 0.3;
+  color: var(--primary-foreground) !important;
+}
+
+.dark
+  .date_range_picker_parent
+  .react-datepicker__day--in-range:not(.react-datepicker__day--range-start):not(
+    .react-datepicker__day--range-end
+  ) {
+  background-color: color-mix(
+    in srgb,
+    var(--primary) 16%,
+    transparent
+  ) !important;
+  opacity: 1 !important;
+  color: var(--foreground) !important;
+}
+
+.dark
+  .date_range_picker_parent
+  .react-datepicker__day--today:not(.react-datepicker__day--range-start):not(
+    .react-datepicker__day--range-end
+  ) {
+  background-color: color-mix(
+    in srgb,
+    var(--primary) 14%,
+    transparent
+  ) !important;
+  color: var(--primary) !important;
+  box-shadow: inset 0 0 0 2px var(--primary);
+}
+
+.dark
+  .date_range_picker_parent
+  .react-datepicker__day--today.react-datepicker__day--range-start,
+.dark
+  .date_range_picker_parent
+  .react-datepicker__day--today.react-datepicker__day--range-end {
+  background-color: var(--primarybtn) !important;
+  color: #fff !important;
+  box-shadow: inset 0 0 0 2px rgb(255 255 255 / 0.85);
+}
+
+.dark .react-datepicker__navigation-icon::before {
+  border-color: var(--muted-foreground);
+}
+
+.dark
+  .react-datepicker__navigation:hover
+  .react-datepicker__navigation-icon::before {
+  border-color: var(--foreground);
+}
+
+.dark .react-datepicker__time-container {
+  border-left-color: var(--border) !important;
+}
+
+/* Library CSS sets `.react-datepicker__time { background: white }` — override for dark. */
+.dark .react-datepicker__time-container .react-datepicker__time,
+.dark .react-datepicker__time-container .react-datepicker__time-box,
+.dark .react-datepicker__time-container .react-datepicker__time-list {
+  background-color: var(--card) !important;
+  color: var(--foreground) !important;
+}
+
+.dark .react-datepicker__time-container .react-datepicker__time-list-item {
+  color: var(--foreground) !important;
+  background-color: transparent !important;
+}
+
+.dark
+  .react-datepicker__time-container
+  .react-datepicker__time-list-item:hover {
+  background-color: var(--muted) !important;
+  color: var(--foreground) !important;
+}
+
+.dark
+  .react-datepicker__time-container
+  .react-datepicker__time-list-item--selected,
+.dark
+  .react-datepicker__time-container
+  .react-datepicker__time-list-item--selected:hover {
+  background-color: var(--primary) !important;
+  color: var(--primary-foreground) !important;
+}
+
+.dark
+  .react-datepicker__time-container
+  .react-datepicker__time-list-item--disabled,
+.dark
+  .react-datepicker__time-container
+  .react-datepicker__time-list-item--disabled:hover {
+  color: var(--muted-foreground) !important;
+  background-color: transparent !important;
+}
+
+.dark .date_picker_parent .react-datepicker__header--time {
+  background-color: var(--primarybtn) !important;
+  border-bottom-color: var(--border) !important;
+}
+
+.dark
+  .date_picker_parent
+  .react-datepicker__header--time
+  .react-datepicker-time__header {
+  color: #ffffff !important;
+}
+
+.dark .react-datepicker__close-icon::after {
+  background-color: var(--muted-foreground);
+}
+
+/* Style for the focused segments in Chrome/Webkit time inputs */
+input[type='time']::-webkit-datetime-edit,
+input[type='time']::-webkit-datetime-edit-fields-wrapper {
+  color: var(--foreground);
+}
+
+input[type='time']::-webkit-calendar-picker-indicator {
+  opacity: 0.7;
+}
+
+input[type='time']::-webkit-datetime-edit-hour-field:focus,
+input[type='time']::-webkit-datetime-edit-minute-field:focus,
+input[type='time']::-webkit-datetime-edit-second-field:focus,
+input[type='time']::-webkit-datetime-edit-ampm-field:focus,
+input[type='time']::-webkit-datetime-edit-day-field:focus,
+input[type='time']::-webkit-datetime-edit-month-field:focus,
+input[type='time']::-webkit-datetime-edit-year-field:focus {
+  background-color: var(--primary) !important;
+  color: var(--primary-foreground) !important;
+}
+
+/* Global text selection color to match theme */
+::selection {
+  background-color: var(--primary) !important;
+  color: var(--primary-foreground) !important;
+}
+
+input::selection,
+textarea::selection,
+select::selection {
+  background-color: var(--primary) !important;
+  color: var(--primary-foreground) !important;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom slim horizontal scrollbar */
+.scrollbar-thin-h::-webkit-scrollbar {
+  height: 3px !important;
+}
+
+.scrollbar-thin-h::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+.scrollbar-thin-h::-webkit-scrollbar-thumb {
+  background: var(--border) !important;
+  border-radius: 4px !important;
+}
+
+.scrollbar-thin-h::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground) !important;
+}
+
+/* Firefox-specific styling */
+@-moz-document url-prefix() {
+  .scrollbar-thin-h {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
+}
+
+/* Workflow builder: edges & ports — muted grey default (Figma), red on hover */
+.workflow-builder-flow.react-flow {
+  --workflow-edge-stroke: #b8c0cc;
+  --workflow-edge-stroke-hover: var(--destructive);
+  --workflow-port-fill: #c5cdd6;
+  --xy-edge-stroke: var(--workflow-edge-stroke);
+  --xy-edge-stroke-width: 2;
+  --xy-connectionline-stroke: var(--workflow-edge-stroke);
+  --xy-connectionline-stroke-width: 2;
+}
+
+.workflow-builder-flow .react-flow__edge-path,
+.workflow-builder-flow .workflow-edge-path {
+  stroke: var(--workflow-edge-stroke) !important;
+  stroke-width: 2 !important;
+  stroke-dasharray: 6 5 !important;
+  opacity: 0.9 !important;
+  transition:
+    stroke 0.15s ease,
+    stroke-width 0.15s ease,
+    opacity 0.15s ease !important;
+}
+
+.workflow-builder-flow .workflow-edge-path--hover,
+.workflow-builder-flow .react-flow__edge.animated .workflow-edge-path--hover {
+  stroke: var(--workflow-edge-stroke-hover) !important;
+  stroke-width: 2.5 !important;
+  opacity: 1 !important;
+}
+
+.workflow-builder-flow
+  .react-flow__edge.animated
+  .react-flow__edge-path:not(.workflow-edge-path--hover) {
+  stroke: var(--workflow-edge-stroke) !important;
+}
+
+.workflow-builder-flow .react-flow__connection-path {
+  stroke: var(--workflow-edge-stroke) !important;
+  stroke-width: 2 !important;
+  stroke-dasharray: 6 5 !important;
+  opacity: 0.85 !important;
+}
+
+/* Touch: let React Flow own pan/zoom/drag (not browser scroll) */
+.workflow-builder-flow .react-flow__pane,
+.workflow-builder-flow .react-flow__viewport,
+.workflow-builder-flow .react-flow__node {
+  touch-action: none;
+}
+
+.workflow-builder-flow .react-flow__node.dragging {
+  transition: none !important;
+}
+
+/* Connection ports — small faded dot; outer handle stays large for touch hit area */
+.workflow-builder-flow .workflow-connect-handle,
+.workflow-builder-flow .react-flow__handle.workflow-connect-handle {
+  pointer-events: all !important;
+  touch-action: none;
+  z-index: 40;
+  background: transparent !important;
+  border: none !important;
+}
+
+.workflow-builder-flow .workflow-connect-handle-dot {
+  background: var(--workflow-port-fill) !important;
+  border-color: var(--card) !important;
+  opacity: 0.85;
+}
+
+.workflow-builder-flow
+  .react-flow__handle.workflow-connect-handle.connecting
+  .workflow-connect-handle-dot {
+  background: var(--primary) !important;
+  opacity: 0.9;
+  animation: workflow-handle-pulse 1s ease-in-out infinite;
+}
+
+@keyframes workflow-handle-pulse {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.12);
+  }
+}
+
+.dark .workflow-builder-flow.react-flow {
+  --workflow-edge-stroke: #6b7280;
+  --workflow-port-fill: #9ca3af;
+}
+
+/* Touch: always show edge delete control when edge is selected */
+@media (pointer: coarse) {
+  .workflow-builder-flow
+    .react-flow__edge.selected
+    .workflow-edge-delete-label {
+    opacity: 1 !important;
+    pointer-events: all !important;
+  }
+
+  /* Form builder — show field delete on touch (no hover) */
+  .form-builder-field-card .form-field-delete-btn button {
+    opacity: 1 !important;
+  }
+
+  .form-builder-field-card .form-builder-field-drag-handle {
+    opacity: 1 !important;
+  }
+}
+
+/* Form builder — touch drag (prevent scroll stealing pointer) */
+.form-builder-library-item,
+.form-builder-field-card .form-builder-field-drag-handle {
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Custom slim vertical scrollbar */
+.scrollbar-thin-v::-webkit-scrollbar {
+  width: 6px !important;
+}
+
+.scrollbar-thin-v::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+.scrollbar-thin-v::-webkit-scrollbar-thumb {
+  background: var(--border) !important;
+  border-radius: 6px !important;
+}
+
+.scrollbar-thin-v::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground) !important;
+}
+
+/* Firefox-specific styling */
+@-moz-document url-prefix() {
+  .scrollbar-thin-v {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
+}
+
+/* DSP Messages — slim themed vertical scrollbar (light + dark) */
+.scrollbar-dsp::-webkit-scrollbar {
+  width: 8px !important;
+}
+
+.scrollbar-dsp::-webkit-scrollbar-button {
+  display: none !important;
+  height: 0 !important;
+  width: 0 !important;
+}
+
+.scrollbar-dsp::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+.scrollbar-dsp::-webkit-scrollbar-thumb {
+  background: color-mix(
+    in srgb,
+    var(--muted-foreground) 28%,
+    transparent
+  ) !important;
+  border-radius: 9999px !important;
+  border: 2px solid transparent !important;
+  background-clip: padding-box !important;
+}
+
+.scrollbar-dsp::-webkit-scrollbar-thumb:hover {
+  background: color-mix(
+    in srgb,
+    var(--muted-foreground) 45%,
+    transparent
+  ) !important;
+}
+
+.dark .scrollbar-dsp::-webkit-scrollbar-thumb {
+  background: var(--border) !important;
+}
+
+.dark .scrollbar-dsp::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--border) 75%, white 25%) !important;
+}
+
+@supports (scrollbar-width: thin) {
+  .scrollbar-dsp {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(
+        in srgb,
+        var(--muted-foreground) 35%,
+        transparent
+      )
+      transparent;
+  }
+
+  .dark .scrollbar-dsp {
+    scrollbar-color: var(--border) transparent;
+  }
+}
+
+@keyframes help-chat-typing-pulse {
+  0%,
+  60%,
+  100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+
+  30% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+.help-chat-typing-dots {
+  min-width: 2.75rem;
+  min-height: 1.25rem;
+}
+
+.help-chat-typing-dot {
+  display: block;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background-color: color-mix(
+    in srgb,
+    var(--muted-foreground) 75%,
+    transparent
+  );
+  animation: help-chat-typing-pulse 1.4s infinite ease-in-out;
+}
+
+.help-chat-typing-dot:nth-child(1) {
+  animation-delay: 0ms;
+}
+
+.help-chat-typing-dot:nth-child(2) {
+  animation-delay: 200ms;
+}
+
+.help-chat-typing-dot:nth-child(3) {
+  animation-delay: 400ms;
+}
+
+/* dp css start */
+:root {
+  --brand100: #ffb088;
+  --brand200: #ff9966;
+  --brand300: #e8784a;
+  --brand400: #c45c3a;
+  --brand500: #8f3f28;
+  --base50: #ffb088;
+  --base100: #e8784a;
+  --base200: #3d322c;
+  --base300: #c45c3a;
+  --base400: #241c19;
+  --base500: #161110;
+  --base950: #000000;
+  --lightBorder: #f0e6df;
+  --mediumDarkBorder: #efe3db;
+  --grey100: #faf5f1;
+  --grey200: #ece2dc;
+  --grey300: #c6b9b2;
+  --grey400: #857772;
+  --grey500: #3d332f;
+  /* Legacy brand-accent ramp. These were never status colours — true success
+     state uses --success. Kept as aliases so the peach rollout has one source
+     of truth; --success700 resolves to coral so white-on-fill still hits AA. */
+  --success500: var(--peach-500);
+  --success600: var(--peach-600);
+  --success700: var(--peach-700);
+  --error600: #c32d22;
+}
+
+.dark {
+  --grey500: #ffffff;
+}
+
+/* scrollbar hide css start */
+.hideScrollbar__SD::-webkit-scrollbar,
+.sidebar .sMenu__Wrapper::-webkit-scrollbar,
+.compose__email__modal.salesEmailCompose
+  .tiptapEditorContent::-webkit-scrollbar {
+  display: none;
+}
+.hideScrollbar__SD,
+.sidebar .sMenu__Wrapper,
+.compose__email__modal.salesEmailCompose .tiptapEditorContent {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+/* scrollbar hide css end */
+
+/* comman css */
+/* fieldLabelRG */
+.fieldLabelRG {
+  @apply flex text-[12px] font-medium text-grey500 w-full mb-[5px] md:font-semibold;
+}
+/* fieldLabelRG end */
+
+/* inputRG */
+.inputRG {
+  @apply w-full rounded-[8px] border border-mediumDarkBorder h-[36px] text-grey500 text-[12px] px-[8px] py-[2px] placeholder:text-grey300 placeholder:opacity-100 focus:border-primary! focus:outline-none! dark:border-base200 dark:bg-base500;
+}
+
+input[type='search']::-webkit-search-cancel-button {
+  cursor: pointer;
+}
+/* inputRG end */
+
+/* textarea */
+.textareaRG {
+  @apply w-full min-h-[100px] border border-mediumDarkBorder rounded-[8px] py-[6px] px-[10px] text-[12px] text-grey500 placeholder:text-grey400 placeholder:opacity-1 focus:outline-none focus:shadow-none md:text-[12px] dark:border-base200 dark:bg-base500;
+}
+
+.textareaWrapper.withCount {
+  @apply py-[8px] px-[14px] bg-grey100 border border-mediumDarkBorder rounded-[10px] dark:bg-base500 dark:border-base200;
+}
+.textareaWrapper.withCount .textareaRG {
+  @apply w-full min-h-[100px] text-[12px] text-grey500 p-0 rounded-none border-none placeholder:text-grey400 placeholder:opacity-1 focus:outline-none focus:shadow-none;
+}
+.textareaWrapper.withCount .textCount {
+  @apply text-[10px] text-grey400 text-right;
+}
+/* textarea end */
+
+/* phoneFieldRG */
+.phoneFieldRG {
+  @apply flex gap-[5px];
+}
+.phoneFieldRG .phoneFlagRG {
+  @apply flex items-center text-[16px] justify-center h-[36px] w-[46px] rounded-[8px] border border-mediumDarkBorder shrink-0 dark:border-base200 dark:bg-base500;
+}
+/* phoneFieldRG end */
+
+/* selectBoxDefaultRG */
+.selectBoxDefaultRG {
+  @apply w-full rounded-[8px] border border-mediumDarkBorder min-h-[36px] text-grey500 text-[12px] px-[8px] py-[2px] placeholder:text-grey300 placeholder:opacity-100 focus:border-primary! focus:outline-none! dark:border-base200 dark:bg-base500;
+}
+.selectBoxDefaultRG option:hover {
+  /* background-color:var(--primary); */
+  box-shadow: 0 0 10px 100px var(--primary) inset;
+  color: #ffffff;
+}
+/* selectBoxDefaultRG end */
+
+/* selectBoxRG */
+body .selectBoxRG__control {
+  @apply min-h-[36px] h-auto rounded-[8px] border border-mediumDarkBorder bg-white py-[4px] pl-[8px] !outline-none dark:bg-base500 dark:border-base200;
+}
+body .selectBoxRG__control .fieldInfoIcon {
+  @apply size-[18px] stroke-grey400 mr-[4px];
+}
+body .selectBoxRG__control .selectBoxRG__value-container {
+  @apply p-0 min-h-[unset];
+}
+body .selectBoxRG__control .selectBoxRG__placeholder {
+  @apply text-[12px] text-grey300;
+}
+body .selectBoxRG__control .selectBoxRG__single-value {
+  @apply text-[12px] text-grey500;
+}
+body .selectBoxRG__control .selectBoxRG__indicators {
+  @apply min-h-[unset];
+}
+body .selectBoxRG__control .selectBoxRG__indicator {
+  @apply p-0 pr-[7px];
+}
+body
+  .selectBoxRG__control.selectBoxRG__control--is-focused
+  .selectBoxRG__indicator
+  .downArrow {
+  @apply rotate-180;
+}
+
+body .selectBoxRG__control .selectBoxRG__multi-value {
+  @apply bg-grey100 border border-mediumDarkBorder py-[2px] px-[6px] dark:bg-base400 dark:border-base200;
+}
+body
+  .selectBoxRG__control
+  .selectBoxRG__multi-value
+  .selectBoxRG__multi-value__label {
+  @apply p-0 text-[12px] text-grey500;
+}
+body
+  .selectBoxRG__control
+  .selectBoxRG__multi-value
+  .selectBoxRG__multi-value__remove {
+  @apply p-0 shrink-0 relative right-[-2px] text-grey500 hover:bg-transparent!;
+}
+body
+  .selectBoxRG__control
+  .selectBoxRG__multi-value
+  .selectBoxRG__multi-value__remove {
+  @apply fill-grey500 dark:fill-[#ffffff];
+}
+
+body .selectBoxRG__menu {
+  @apply mt-1 shadow-xl border border-mediumDarkBorder bg-white dark:border-base200 dark:bg-base400 dark:shadow-2xl!;
+}
+body .selectBoxRG__menu .selectBoxRG__option {
+  @apply text-grey500 text-[12px] py-[8px] px-[12px];
+}
+body .selectBoxRG__menu .selectBoxRG__option.selectBoxRG__option--is-focused {
+  @apply bg-grey100 dark:bg-base500;
+}
+body .selectBoxRG__menu .selectBoxRG__option.selectBoxRG__option--is-selected,
+body
+  .selectBoxRG__menu
+  .selectBoxRG__option.selectBoxRG__option--is-selected.selectBoxRG__option--is-focused {
+  @apply bg-primary text-[#ffffff] dark:bg-success700;
+}
+/* County checkbox multi-select (menu is portaled — use dedicated class prefix) */
+body .countySelectRG__menu {
+  @apply mt-1 shadow-xl border border-mediumDarkBorder bg-white dark:border-base200 dark:bg-base400 dark:shadow-2xl!;
+}
+body .countySelectRG__menu .countySelectRG__option {
+  @apply text-grey500 text-[12px] py-[8px] px-[12px];
+}
+body
+  .countySelectRG__menu
+  .countySelectRG__option.countySelectRG__option--is-focused {
+  @apply bg-grey100 dark:bg-base500;
+}
+body
+  .countySelectRG__menu
+  .countySelectRG__option.countySelectRG__option--is-selected,
+body
+  .countySelectRG__menu
+  .countySelectRG__option.countySelectRG__option--is-selected.countySelectRG__option--is-focused {
+  @apply bg-white text-grey500 dark:bg-base400 dark:text-[#ffffff];
+}
+body
+  .countySelectRG__menu
+  .countySelectRG__option.countySelectRG__option--is-selected.countySelectRG__option--is-focused {
+  @apply bg-grey100 dark:bg-base500;
+}
+body
+  .county-select-field
+  .countySelectRG__control.countySelectRG__control--is-focused {
+  border-color: var(--primarybtn) !important;
+  box-shadow: 0 0 0 1px var(--primarybtn) !important;
+  outline: none !important;
+}
+body .county-select-field .countySelectRG__input input {
+  outline: none !important;
+  box-shadow: none !important;
+}
+body .county-select-field:not(.county-select-compact) .countySelectRG__control {
+  min-height: 40px !important;
+  height: 40px !important;
+}
+body .county-select-compact .countySelectRG__control {
+  min-height: 34px !important;
+  height: 34px !important;
+}
+body .county-select-compact .countySelectRG__value-container {
+  @apply py-0 text-[12px];
+}
+body .county-select-compact .countySelectRG__indicators {
+  height: 34px !important;
+}
+/* selectBoxRG end */
+
+/* datepickerRG */
+.datepickerInput {
+  @apply pr-[56px] w-full border border-mediumDarkBorder min-h-[36px] rounded-[8px] py-[4px] px-[8px] text-[12px] text-grey500 placeholder:opacity-100 placeholder:text-grey300 focus:outline-none dark:border-base200 dark:bg-base500;
+}
+.datepickerRG .datepickerIcon {
+  @apply absolute top-[50%] translate-y-[-50%] right-[7px] z-[5];
+}
+.datepickerRG .datepickerIcon .icon-wrapper {
+  @apply size-[18px] stroke-grey400 mr-[4px];
+}
+.datepickerRG .react-datepicker__close-icon {
+  @apply pr-[35px]!;
+}
+.datepickerRG .react-datepicker__close-icon::after {
+  @apply bg-transparent text-error600 p-0 text-[20px] leading-[20p] pt-[1px];
+}
+
+body .react-datepicker {
+  @apply border border-mediumDarkBorder rounded-[10px] shadow-xl;
+}
+body .react-datepicker .react-datepicker__header {
+  @apply py-4 !rounded-t-[10px];
+}
+body .react-datepicker .react-datepicker__header .selectBoxRG__control {
+  @apply min-h-[30px];
+}
+body .react-datepicker .react-datepicker__day {
+  @apply hover:!bg-grey200 dark:hover:bg-base500!;
+}
+body .react-datepicker .react-datepicker__day--today,
+body
+  .react-datepicker
+  .react-datepicker__day.react-datepicker__day--keyboard-selected,
+body
+  .react-datepicker
+  .react-datepicker__day.react-datepicker__day--keyboard-selected {
+  @apply !bg-primary hover:!bg-primary text-[#ffffff]! font-semibold!;
+}
+/* datepickerRG end */
+
+/* datepicker time input bottom */
+.react-datepicker__input-time-container {
+  @apply border-t border-t-mediumDarkBorder float-none! m-0! px-4 py-3 flex items-center justify-center bg-primary rounded-b-[10px] mb-[-1px]! mx-[-1px]! w-[calc(100%+2px)]!;
+}
+.react-datepicker__input-time-container .react-datepicker-time__caption {
+  @apply text-[16px] font-semibold text-[#ffffff];
+}
+.react-datepicker__input-time-container input.react-datepicker-time__input {
+  @apply w-[130px]! text-[18px] font-medium border border-mediumDarkBorder rounded-[5px] ml-0! px-2 pl-[26px] py-3.5 duration-300 focus:outline-none focus:border-primary;
+  color: var(--foreground);
+  background-color: var(--card);
+  border-color: var(--border);
+}
+.react-datepicker__input-time-container input[type='time'] {
+  color: var(--foreground);
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  accent-color: var(--error600);
+  color-scheme: light dark;
+}
+
+.date_picker_parent .react-datepicker__input-time-container input[type='time'] {
+  accent-color: var(--error600) !important;
+}
+
+.dark .react-datepicker__input-time-container input[type='time'],
+.dark
+  .react-datepicker__input-time-container
+  input.react-datepicker-time__input {
+  color: var(--foreground) !important;
+  background-color: var(--card) !important;
+  border-color: var(--border) !important;
+  -webkit-text-fill-color: var(--foreground);
+}
+
+.dark
+  .date_picker_parent
+  .react-datepicker__input-time-container
+  input[type='time']::-webkit-datetime-edit,
+.dark
+  .date_picker_parent
+  .react-datepicker__input-time-container
+  input[type='time']::-webkit-datetime-edit-fields-wrapper,
+.dark
+  .date_picker_parent
+  .react-datepicker__input-time-container
+  input[type='time']::-webkit-datetime-edit-text,
+.dark
+  .date_picker_parent
+  .react-datepicker__input-time-container
+  input[type='time']::-webkit-datetime-edit-hour-field,
+.dark
+  .date_picker_parent
+  .react-datepicker__input-time-container
+  input[type='time']::-webkit-datetime-edit-minute-field,
+.dark
+  .date_picker_parent
+  .react-datepicker__input-time-container
+  input[type='time']::-webkit-datetime-edit-ampm-field {
+  color: var(--foreground);
+  -webkit-text-fill-color: var(--foreground);
+}
+
+.dark
+  .date_picker_parent
+  .react-datepicker__input-time-container
+  input[type='time']::-webkit-calendar-picker-indicator {
+  filter: invert(0.85);
+  opacity: 0.9;
+}
+
+.date_picker_parent
+  .react-datepicker__input-time-container
+  input[type='time']::-webkit-datetime-edit-hour-field:focus,
+.date_picker_parent
+  .react-datepicker__input-time-container
+  input[type='time']::-webkit-datetime-edit-minute-field:focus,
+.date_picker_parent
+  .react-datepicker__input-time-container
+  input[type='time']::-webkit-datetime-edit-second-field:focus,
+.date_picker_parent
+  .react-datepicker__input-time-container
+  input[type='time']::-webkit-datetime-edit-ampm-field:focus {
+  background-color: var(--error600) !important;
+  color: #ffffff !important;
+}
+/* datepicker time input bottom end */
+
+/* date-range-picker-popover */
+.date-range-picker-popover .date-range-picker-shell,
+.date_range_picker_parent .date-range-picker-shell {
+  @apply border border-mediumDarkBorder bg-white shadow-xl dark:border-base200;
+}
+.date-range-picker-popover .datepickerBox:nth-child(1) .dateHeaderDark {
+  @apply rounded-tr-none;
+}
+.date-range-picker-popover .datepickerBox:nth-child(2) .dateHeaderDark {
+  @apply rounded-tl-none;
+}
+.date-range-picker-popover .date-range-picker-footer {
+  @apply px-0;
+}
+/* date-range-picker-popover end */
+
+/* toggleBtnRG */
+.toggleBtnRG {
+  @apply w-[26px] h-[16px] border border-primary rounded-[100px] relative dark:border-[#ffffff];
+}
+.toggleBtnRG.active {
+  @apply bg-primary;
+}
+.toggleBtnRG .toggleBtnRoundRG {
+  @apply absolute top-[2px] left-[1px] size-[10px] rounded-full border border-primary bg-white transition-[left,background-color,border-color] duration-200 dark:border-[#ffffff] dark:bg-base100;
+}
+.toggleBtnRG.active .toggleBtnRoundRG {
+  @apply left-[12px] border-[#ffffff] bg-[#ffffff];
+}
+/* toggleBtnRG end */
+
+/* checkboxFieldRG */
+.checkboxFieldRG {
+  @apply flex items-center gap-1.5;
+}
+.checkboxFieldRG .checkRadioLabel {
+  @apply text-[13px] relative cursor-pointer md:text-[14px];
+}
+.checkboxFieldRG input {
+  @apply size-[16px] cursor-pointer rounded;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  color-scheme: light;
+  forced-color-adjust: none;
+  background-color: var(--checkbox-background);
+  border: 1px solid var(--checkbox-border);
+  flex-shrink: 0;
+}
+.dark .checkboxFieldRG input {
+  border: 1px solid #dbdbdb;
+}
+.checkboxFieldRG input:checked {
+  background-color: var(--checkbox-checked-background);
+  border-color: var(--checkbox-checked-background);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3.5 8.5 6.5 11.5 12.5 4.5' stroke='%23ffffff' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 96% 96%;
+}
+.dark .checkboxFieldRG input:checked {
+  border: 1px solid var(--success700);
+  background-color: var(--success700);
+  background-size: 86% 86%;
+}
+/* checkboxFieldRG end */
+
+/* radioFieldRG */
+.radioFieldRG {
+  @apply flex items-center gap-1.5;
+}
+.radioFieldRG input {
+  @apply size-[16px] border-[2px] border-mediumDarkBorder accent-primary;
+}
+.dark .radioFieldRG input {
+  @apply bg-transparent;
+}
+.radioFieldRG .checkRadioLabel {
+  @apply text-[13px] relative top-[1px] cursor-pointer md:text-[14px];
+}
+/* radioFieldRG end */
+
+/* fileFieldRG */
+.fileFieldRG {
+  @apply min-h-[120px] relative border-[2px] border-dashed border-mediumDarkBorder rounded-lg;
+}
+.fileFieldRG input {
+  @apply opacity-0 size-full z-[5];
+}
+/* fileFieldRG end */
+
+/* signatureRG */
+.signatureRG {
+  @apply bg-white rounded-10px w-full dark:bg-base500 dark:border-base200;
+}
+/* signatureRG end */
+
+/* modal */
+.modalWrapperRG {
+  @apply fixed inset-0 z-70 flex items-center justify-center overflow-hidden p-4 overscroll-none touch-none bg-peach-900/20 backdrop-blur-[20px] dark:bg-peach-900/80;
+}
+
+/* Tippy defaults to z-index 9999 — hide stray table tooltips under open modals. */
+body.modal-open [data-tippy-root] {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+body.modal-open [data-tippy-root][data-allow-in-modal='true'] {
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+.modalCNWrapperRG {
+  /* @apply w-full max-h-[min(100dvh-2rem,100%)] touch-auto overflow-y-auto overscroll-contain rounded-2xl border border-border bg-card p-6 shadow-2xl; */
+  /* max-h-full (not vh units) so the shell stays inside the viewport when
+     `document.documentElement.style.zoom` is set by the UI scale preference —
+     viewport units ignore CSS zoom and would overflow the visible area. */
+  @apply max-w-full rounded-[8px] bg-white border border-grey300 overflow-hidden flex flex-col max-h-full min-h-0 dark:bg-base400 dark:border-base200;
+}
+.modalHeaderRG {
+  @apply flex-none px-[10px] md:px-[20px];
+}
+.modalHeaderRG .modalHeaderInnerRG {
+  @apply flex items-center justify-between gap-3 py-[10px] border-b-[1px] border-b-mediumDarkBorder md:py-[20px] dark:border-b-base200;
+}
+.modalBodyRG {
+  /* min-h-0 lets the body shrink below its content height so the header close
+     button and footer actions are never pushed out of the shell. */
+  @apply h-full flex-auto min-h-0 overflow-y-auto p-[10px] md:p-[20px];
+}
+.modalFooterRG {
+  @apply flex-none px-[10px] md:px-[20px];
+}
+.modalFooterRG .modalFooterInnerRG {
+  @apply py-[10px] border-t-[1px] border-t-mediumDarkBorder flex items-center justify-end md:py-[20px] dark:border-t-base200;
+}
+/* modal */
+
+/* Google Places Autocomplete dropdown sits on document.body and must stack
+   above the modal overlay (`z-70`) so predictions stay clickable. */
+.pac-container {
+  z-index: 10000;
+  margin-top: 4px;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+  font-family: inherit;
+}
+.pac-item {
+  cursor: pointer;
+  padding: 8px 12px;
+  line-height: 1.4;
+}
+.pac-item:hover,
+.pac-item-selected {
+  background-color: var(--muted);
+}
+
+.leaflet-tooltip.safe-zone-map-label {
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--card, #fff);
+  color: var(--foreground);
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: none;
+  white-space: nowrap;
+}
+.leaflet-tooltip.safe-zone-map-label::before {
+  display: none;
+}
+/* comman css end */
+
+/* authPages */
+.authPages .checkboxFieldRG input:checked {
+  @apply bg-success700 border-success700;
+}
+.authPages .mobileBottomMenu {
+  @apply hidden;
+}
+.dark .authPages .checkboxFieldRG.rememberCheckBox input {
+  @apply border-dsp-cta bg-transparent checked:bg-dsp-cta checked:border-dsp-cta;
+}
+/* Square login heroes (2508²) sit in a square card so headlines stay in frame. */
+.authPages .auth-desktop-hero-panel {
+  container-type: size;
+}
+.authPages .auth-desktop-hero-frame {
+  aspect-ratio: 1 / 1;
+  width: min(100%, 100cqb);
+  height: auto;
+}
+.authPages .auth-desktop-hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+/* authPages end */
+
+/* calendar page */
+.weekBox.active .calendarEventBox {
+  @apply bg-white dark:bg-base400;
+}
+/* calendar page end */
+
+/* dp css end */

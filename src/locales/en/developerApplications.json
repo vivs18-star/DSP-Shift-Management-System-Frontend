@@ -1,0 +1,78 @@
+{
+  "title": "My Applications",
+  "subtitle": "Applications your organization uses to call the RiverGrand API. Sandbox credentials work against the Sandbox environment only.",
+  "createApplication": "Create application",
+  "empty": "No applications yet. Create one to issue Sandbox credentials.",
+  "loadError": "Could not load applications.",
+  "notFound": "This application was not found.",
+  "backToList": "Back to My Applications",
+  "viewDetails": "View details",
+  "columns": {
+    "name": "Name",
+    "status": "Status",
+    "sandboxCredential": "Sandbox credential",
+    "created": "Created"
+  },
+  "statuses": {
+    "ACTIVE": "Active",
+    "DISABLED": "Disabled"
+  },
+  "credentialStatuses": {
+    "active": "Active",
+    "rotated": "Rotated",
+    "revoked": "Revoked",
+    "none": "Not issued"
+  },
+  "form": {
+    "title": "Create application",
+    "name": "Application name",
+    "namePlaceholder": "e.g. Scheduling integration",
+    "description": "Description",
+    "descriptionPlaceholder": "What this application does (optional)",
+    "submit": "Create application",
+    "nameRequired": "Application name is required",
+    "nameTooLong": "Application name must not exceed 120 characters",
+    "descriptionTooLong": "Description must not exceed 500 characters"
+  },
+  "detail": {
+    "overview": "Overview",
+    "product": "Product",
+    "description": "Description",
+    "noDescription": "No description",
+    "created": "Created",
+    "sandboxTitle": "Sandbox credential",
+    "sandboxHint": "Each application can have one active Sandbox credential. The API key is shown only once, when it is issued or rotated.",
+    "noActiveCredential": "No active Sandbox credential.",
+    "keyPrefix": "Key",
+    "issuedAt": "Issued",
+    "lastUsed": "Last used",
+    "neverUsed": "Never",
+    "issue": "Issue Sandbox credential",
+    "rotate": "Rotate",
+    "revoke": "Revoke",
+    "applicationDisabled": "This application is disabled. Credentials cannot be issued or rotated.",
+    "historyTitle": "Credential history",
+    "historyEmpty": "No credentials have been issued yet.",
+    "revokedAt": "Ended"
+  },
+  "rotateConfirm": {
+    "title": "Rotate Sandbox credential?",
+    "description": "The current API key stops working immediately, with no grace period. A new key will be shown once.",
+    "confirm": "Rotate key"
+  },
+  "revokeConfirm": {
+    "title": "Revoke Sandbox credential?",
+    "description": "The API key and any access tokens minted from it stop working immediately. This cannot be undone.",
+    "confirm": "Revoke key"
+  },
+  "secret": {
+    "title": "Store your Sandbox API key",
+    "warning": "This is the only time the API key is shown. Copy it now and store it somewhere safe; it cannot be retrieved later.",
+    "label": "Sandbox API key",
+    "copy": "Copy",
+    "copied": "API key copied to clipboard",
+    "copyFailed": "Could not copy. Select the key and copy it manually.",
+    "acknowledge": "I have stored this API key",
+    "done": "Done"
+  }
+}

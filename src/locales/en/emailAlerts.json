@@ -1,0 +1,173 @@
+{
+  "searchPlaceholder": "Search email alerts",
+  "addEmailAlert": "Add Email Alert",
+  "editEmailAlert": "Edit Email Alert",
+  "badge": {
+    "informationLeavingOrg": "Information Leaving Org"
+  },
+  "columns": {
+    "name": "Name",
+    "manageRecipients": "Manage Recipients",
+    "status": "Status",
+    "notificationFrequency": "Notification Frequency",
+    "history": "History",
+    "action": "Action"
+  },
+  "recipients": {
+    "addUsersRolesTags": "Add users / roles / tags",
+    "tagPrefix": "Tag: {{label}}"
+  },
+  "actions": {
+    "viewTemplate": "View Template",
+    "editNotificationFrequency": "Edit Notification Frequency",
+    "editAlert": "Edit Alert"
+  },
+  "tooltips": {
+    "executionHistory": "Execution History"
+  },
+  "previewModal": {
+    "title": "View Template",
+    "emailAlert": "Email Alert",
+    "subject": "Subject",
+    "messagePreview": "Message Preview",
+    "recipients": "Recipients",
+    "badgeRole": "Role",
+    "badgeTag": "Tag"
+  },
+  "frequencyModal": {
+    "setTitle": "Set Notification Frequency",
+    "editTitle": "Edit Notification Frequency",
+    "saveFrequency": "Save Frequency",
+    "recurringAlert": "Recurring Alert",
+    "scheduledAlert": "Scheduled Alert",
+    "alertStartTime": "Alert Start Time",
+    "alertEndTime": "Alert End Time",
+    "everyMinutes": "Every (minutes)",
+    "maxAttemptsOptional": "Max Attempts (optional)",
+    "noLimit": "No limit",
+    "randomize": "Randomize",
+    "randomMinMinutes": "Random Min Minutes",
+    "randomMaxMinutes": "Random Max Minutes",
+    "whatTime": "What time?",
+    "howOften": "How often?",
+    "repeatDaily": "Daily",
+    "repeatWeekly": "Weekly",
+    "repeatMonthly": "Monthly",
+    "selectDays": "Select Days",
+    "enableQuietHours": "Enable quiet hours",
+    "clearQuietHours": "Clear quiet hours",
+    "quietHoursStart": "Quiet Hours Start",
+    "quietHoursEnd": "Quiet Hours End",
+    "duplicatePrevention": "Duplicate prevention enabled",
+    "monthlyDates": "Monthly Dates",
+    "monthlyDatesPlaceholder": "Search monthly dates",
+    "monthlyDatesHint": "Select recurring day numbers. Use Last day of month for 28/29/30/31.",
+    "lastDayOfMonth": "Last day of month",
+    "badgeDate": "Date",
+    "badgeMonthEnd": "Month end"
+  },
+  "outsideOrgModal": {
+    "title": "Outside Organization Alert",
+    "description": "You are about to send information outside of RG, are you sure?",
+    "yesProceed": "Yes, Proceed"
+  },
+  "form": {
+    "lowHoursThreshold": "Low Hours Threshold (Available Hours ≤ X)",
+    "lowHoursPlaceholder": "e.g. 5",
+    "name": "Name",
+    "subject": "Subject",
+    "body": "Body",
+    "bodyTooltip": "Use only the placeholders listed in the field key. Low-hours values apply when a shift drops a client at or below the threshold you set above.",
+    "bodyPlaceholder": "Use {{name}}, {{email}}, {{alertName}}, {{clientName}}, {{availableHours}}, {{threshold}}",
+    "users": "Users",
+    "usersPlaceholder": "Search users by name, email, or role",
+    "roles": "Roles",
+    "rolesPlaceholder": "Search roles",
+    "tags": "Tags",
+    "tagsPlaceholder": "Search tags"
+  },
+  "roles": {
+    "superAdmin": "Super Admin",
+    "admin": "Admin",
+    "dsp": "DSP",
+    "careCoordinator": "Care Coordinator",
+    "designatedRepresentative": "Designated Representative",
+    "fallback": "Role"
+  },
+  "tags": {
+    "permanent": "Permanent",
+    "days": "{{count}}d"
+  },
+  "users": {
+    "unnamed": "Unnamed User"
+  },
+  "frequencySummary": {
+    "toBeSet": "To be set",
+    "selectedDays": "selected days",
+    "lastDay": "last day",
+    "selectedDates": "selected dates",
+    "scheduledWeekly": "Scheduled {{time}} weekly ({{days}})",
+    "scheduledMonthly": "Scheduled {{time}} monthly on {{dates}}",
+    "scheduledDaily": "Scheduled {{time}} daily",
+    "randomInterval": "Random {{min}}-{{max}}m",
+    "everyInterval": "Every {{interval}}m"
+  },
+  "placeholderKey": {
+    "title": "Field key",
+    "hint": "Insert these tokens in the subject or body. They are replaced when the email is sent.",
+    "configurable": {
+      "name": "Recipient's full name.",
+      "email": "Recipient's email address.",
+      "alertName": "This alert's name (from the Name field above).",
+      "clientName": "Client full name (low-hours alerts only).",
+      "availableHours": "Client available hours after the shift (low-hours alerts only).",
+      "threshold": "Low hours threshold configured on this alert (low-hours alerts only)."
+    },
+    "hardCoded": {
+      "name": "Recipient admin's full name.",
+      "requesterName": "Caregiver (DSP) who triggered the alert.",
+      "clientName": "Client the request relates to.",
+      "fieldToChange": "Time card field being adjusted (time card alerts).",
+      "shiftDate": "Shift date/time tied to the request (time card alerts).",
+      "blackoutReason": "Blackout window reason (blackout exception alerts).",
+      "explanation": "Caregiver's explanation for the exception (blackout alerts)."
+    }
+  },
+  "hardCoded": {
+    "title": "Hard Coded Alerts",
+    "description": "System-defined alerts with fixed trigger logic. Admins with edit permission can customize the email template, recipients, and active status.",
+    "editTitle": "Edit Hard Coded Alert",
+    "badge": "Hard Coded Alert",
+    "addUsers": "Add users",
+    "deliveryHistory": "Delivery History",
+    "previewAttestationHeader": "Home Visit Attestation",
+    "previewResolveButton": "Resolve Time Card Adjustment",
+    "activateRequiresUser": "Select at least one user before activating this alert"
+  },
+  "validation": {
+    "requiredFields": "Name, subject, and body are required",
+    "recipientRequired": "Select at least one recipient (user, role, or tag)",
+    "unsupportedPlaceholders": "Unsupported placeholders: {{placeholders}}",
+    "lowHoursThresholdNonNegative": "Low hours threshold cannot be negative",
+    "maxAttempts": "Max attempts must be greater than 0",
+    "alertTimesRequired": "Alert start time and end time are required",
+    "alertTimesValid": "Alert start time and end time must be valid",
+    "alertEndAfterStart": "Alert end time must be after alert start time",
+    "intervalRange": "Every minutes must be between 1 and 60",
+    "randomRange": "Random min and max minutes must be between 1 and 60",
+    "randomMinGreater": "Random min minutes cannot be greater than max minutes",
+    "randomMaxLower": "Random max minutes cannot be lower than min minutes",
+    "scheduledTimeRequired": "Scheduled time is required",
+    "scheduledTimeValid": "Scheduled time must be valid",
+    "monthlyDateRequired": "Select at least one monthly date or last day of month",
+    "monthlyDateRange": "Monthly dates must be between 1 and 31",
+    "dayRequired": "Select at least one day",
+    "quietHoursRequired": "Select quiet hours start and end before saving",
+    "quietHoursValid": "Quiet hours start and end must be valid",
+    "quietHoursSame": "Quiet hours start and end cannot be the same",
+    "quietHoursOvernight": "Overnight quiet hours must start at 18:00 or later",
+    "alertOverlapQuietHours": "Alert time window cannot overlap quiet hours",
+    "scheduledInQuietHours": "Scheduled time cannot be inside quiet hours",
+    "recipientMustRemain": "At least one recipient must remain selected"
+  }
+}

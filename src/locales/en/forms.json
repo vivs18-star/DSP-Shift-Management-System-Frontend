@@ -1,0 +1,97 @@
+{
+  "assignViaBuilder": "Assign via Forms Builder",
+  "title": "Forms",
+  "subtitle": "Submit forms assigned to you. Each published version can be submitted once.",
+  "stats": {
+    "pending": "Pending",
+    "submitted": "Submitted",
+    "totalForm": "Total Form"
+  },
+  "filters": {
+    "title": "Filters",
+    "clearAll": "Clear All",
+    "search": "Search forms",
+    "type": "Type",
+    "status": "Status",
+    "priority": "Priority",
+    "allTypes": "All Types",
+    "allStatus": "All Status",
+    "allPriorities": "All Priorities"
+  },
+  "typeOptions": {
+    "all": "All Types",
+    "generalForm": "General Form",
+    "carePlan": "Care Supports"
+  },
+  "statusOptions": {
+    "all": "All Status",
+    "pending": "Pending",
+    "draft": "Draft",
+    "submitted": "Submitted"
+  },
+  "priorityOptions": {
+    "all": "All Priorities",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "tabs": {
+    "all": "All Forms",
+    "pending": "Pending",
+    "submitted": "Submitted"
+  },
+  "status": {
+    "pending": "Pending",
+    "draft": "Draft",
+    "submitted": "Submitted"
+  },
+  "empty": {
+    "noneAssigned": "No forms are assigned to you right now.",
+    "noMatch": "No forms match the selected filter."
+  },
+  "loadError": {
+    "message": "We couldn't load your forms.",
+    "retry": "Try again"
+  },
+  "assignedBy": "Assigned by: Admin",
+  "carePlanSubmittedByAdmin": "Care supports filled for a client",
+  "carePlanForClient": "Client: {{name}}",
+  "defaultDescription": "Please review all information carefully and submit.",
+  "submittedOn": "Submitted: {{date}}",
+  "assignedOn": "Assigned: {{date}}",
+  "due": "Due: -",
+  "viewSubmission": "View Submission",
+  "startForm": "Start Form",
+  "pagination": {
+    "showing": "Showing",
+    "to": "to",
+    "of": "of",
+    "items": "items",
+    "previousPage": "Previous page",
+    "nextPage": "Next page"
+  },
+  "publicSubmission": {
+    "loading": "Loading form...",
+    "missingEntity": "This form link is missing entityType or entityId.",
+    "unavailableTitle": "Form unavailable",
+    "unavailableMessage": "This form may be unpublished, retired, or no longer available.",
+    "successTitle": "Submission received",
+    "successMessage": "Thank you. Your form has been submitted successfully.",
+    "submitSuccess": "Form submitted successfully",
+    "submitError": "Unable to submit form",
+    "noFields": "This form has no fields."
+  },
+  "renderer": {
+    "selectPlaceholder": "Select...",
+    "multipleSelection": "Multiple selection",
+    "searchable": "Searchable",
+    "noFilesUploaded": "No files uploaded",
+    "anyFileType": "Any file type",
+    "singleFile": "Single file",
+    "saving": "Saving...",
+    "saveDraft": "Save Draft",
+    "submitting": "Submitting...",
+    "submitForm": "Submit Form",
+    "unsupportedFieldType": "Unsupported field type: {{type}}"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "pageTitle": "DSP Shift Management",
+  "empty": "No shifts found.",
+  "tabs": {
+    "all": "All",
+    "completed": "Completed",
+    "approved": "Approved",
+    "inProgress": "In progress",
+    "rejected": "Rejected"
+  },
+  "columns": {
+    "dsp": "DSP Name",
+    "client": "Client Name",
+    "start": "Start Date & Time",
+    "end": "End Date & Time",
+    "totalHours": "Total Hours Used",
+    "classification": "Default Classification",
+    "status": "Status",
+    "action": "Action"
+  },
+  "status": {
+    "escalated": "Escalated",
+    "running": "In progress",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "completed": "Completed"
+  },
+  "actions": {
+    "view": "View shift",
+    "uploadShiftForms": "Upload Shift Forms",
+    "selectAll": "Select all",
+    "selectDspForUpload": "Select DSP",
+    "selectDspForUploadDescription": "Choose the DSP these shift forms belong to.",
+    "continueUpload": "Continue"
+  },
+  "filters": {
+    "filter": "Filter",
+    "dsp": "DSP",
+    "client": "Client",
+    "classification": "Classification",
+    "status": "Status",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "selectDsp": "Select DSP",
+    "selectClient": "Select Client",
+    "selectClassification": "Select classification",
+    "selectStatus": "Select status",
+    "selectDate": "Select date",
+    "applyFilter": "Apply Filter",
+    "clearFilter": "Clear Filter",
+    "statusInProgress": "In progress",
+    "statusCompleted": "Completed",
+    "statusApproved": "Approved",
+    "statusRejected": "Rejected (kick-back)"
+  },
+  "bulk": {
+    "approve": "Approve",
+    "kickBack": "Kick-Back",
+    "approveTitle": "Approve selected shifts",
+    "approveDescription": "{{eligible}} of {{selected}} selected shift(s) can be approved (completed only).",
+    "approveDescriptionSingle": "This completed shift will be approved for billing.",
+    "kickBackTitle": "Kick back selected shifts",
+    "kickBackDescription": "{{eligible}} of {{selected}} selected shift(s) can be kicked back (completed only).",
+    "kickBackDescriptionSingle": "This completed shift will be kicked back for correction.",
+    "selectionHint": "Approve and Kick-Back only apply to completed shifts. {{skipped}} selected shift(s) will be skipped.",
+    "classificationLabel": "Service classification",
+    "classificationPlaceholder": "Select classification",
+    "rejectReasonLabel": "Rejection reason",
+    "rejectReasonPlaceholder": "Enter reason for kick-back",
+    "approveResult": "Approved {{count}} of {{total}} shift(s).",
+    "rejectResult": "Kicked back {{count}} of {{total}} shift(s)."
+  },
+  "dateOfService": {
+    "label": "Date of Service",
+    "editHint": "Edit date of service"
+  },
+  "offlineClock": {
+    "badge": "Офлайн · На проверке",
+    "badgeTitle": "OFFLINE_PENDING_REVIEW — записано без сети на устройстве DSP. Неофициально до проверки.",
+    "sectionTitle": "Подтверждение офлайн-отметок",
+    "unofficialNotice": "Эти отметки сделаны, когда устройство было без сети. Они неофициальны и не учитываются как официальное время до проверки.",
+    "deviceTime": "Время устройства",
+    "syncedAt": "Синхронизировано с сервером",
+    "location": "Местоположение устройства",
+    "locationCapturedAt": "Время определения местоположения",
+    "locationUnavailable": "Местоположение недоступно",
+    "accuracy": "Точность ±{{value}} м",
+    "source": "Источник: {{value}}",
+    "viewOnMap": "Открыть на карте",
+    "reviewFlags": "Отметки для проверки",
+    "reviewNote": "Комментарий проверки: {{note}}",
+    "actions": {
+      "clockIn": "Офлайн-начало смены",
+      "clockOut": "Офлайн-окончание смены"
+    },
+    "status": {
+      "validated": "Подтверждено",
+      "rejected": "Отклонено"
+    },
+    "flags": {
+      "LOCATION_UNAVAILABLE": "Нет местоположения",
+      "DEVICE_TIME_IN_FUTURE": "Время устройства в будущем",
+      "NO_LINKED_SHIFT": "Нет связанной смены",
+      "SHIFT_CANCELLED": "Смена отменена",
+      "SHIFT_ALREADY_CLOCKED_IN": "Смена уже начата",
+      "SHIFT_ALREADY_CLOCKED_OUT": "Смена уже завершена",
+      "DUPLICATE_ACTION": "Повторное действие",
+      "CLOCK_OUT_WITHOUT_CLOCK_IN": "Окончание без начала",
+      "CLOCK_OUT_BEFORE_CLOCK_IN": "Окончание раньше начала"
+    }
+  }
+}

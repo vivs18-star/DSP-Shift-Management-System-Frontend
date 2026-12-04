@@ -1,0 +1,5 @@
+npx lint-staged
+
+# Type errors are project-wide, so this runs over the whole app rather than the
+# staged files alone. Fix them before committing — no branch is exempt.
+npm run typecheck

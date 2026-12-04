@@ -1,0 +1,15 @@
+{
+  "search": "Search",
+  "columns": {
+    "patient": "Patient",
+    "careGiver": "Care Giver",
+    "startTime": "Start Time",
+    "endTime": "End Time",
+    "submittedAt": "Submitted At",
+    "address": "Address",
+    "status": "Status",
+    "docs": "Docs"
+  },
+  "docsIncomplete": "Incomplete",
+  "docsComplete": "Complete"
+}

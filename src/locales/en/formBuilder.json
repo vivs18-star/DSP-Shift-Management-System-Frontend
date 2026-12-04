@@ -1,0 +1,342 @@
+{
+  "title": "Forms Builder",
+  "subtitle": "Create, manage, publish, and version reusable form templates for Clients, DSPs, and Care Coordinators",
+  "createPage": {
+    "title": "Create New Template",
+    "subtitle": "Set up basic information for your new form template",
+    "templateCreated": "Template created successfully",
+    "createFailed": "Failed to create template",
+    "descriptionOptional": "Description (Optional)",
+    "lifecycleMetadata": "Lifecycle & Audit Metadata",
+    "currentUserAuto": "Current User (Auto-set)",
+    "todayAuto": "Today (Auto-set)",
+    "initialVersion": "Initial Version",
+    "auditHint": "All template changes are versioned and auditable. Draft templates can be edited freely before publishing.",
+    "nextTitle": "Next: Build Your Form",
+    "nextDescription": "After creating this draft, you'll design your form using the template editor. Draft templates can be freely edited and tested before publishing for live use.",
+    "createDraft": "Create Draft"
+  },
+  "searchTemplates": "Search templates...",
+  "allRoles": "All Roles",
+  "adminOnly": "Admin Only",
+  "allStatuses": "All Statuses",
+  "statusDraft": "Draft",
+  "statusPublished": "Published",
+  "statusRetired": "Retired",
+  "newTemplate": "New Template",
+  "importTemplate": "Import Template",
+  "allFolders": "All Folders",
+  "loadingFolders": "Loading folders...",
+  "noFolders": "No folders available",
+  "noFoldersHint": "Contact your administrator to set up form folders in System Settings.",
+  "foldersCount": "Folders ({{count}})",
+  "loadingTemplates": "Loading templates...",
+  "noTemplates": "No templates found",
+  "noTemplatesHint": "Get started by creating your first form template in this folder",
+  "createTemplate": "Create Template",
+  "columns": {
+    "templateName": "Template Name",
+    "type": "Type",
+    "targetAudience": "Target Audience",
+    "currentVersion": "Current Version",
+    "status": "Status",
+    "lastUpdated": "Last Updated",
+    "updatedBy": "Updated By",
+    "actions": "Actions"
+  },
+  "templateType": {
+    "carePlan": "Care Supports",
+    "genericForm": "Generic Form",
+    "emergencyPlan": "Emergency Plan"
+  },
+  "actions": {
+    "view": "View",
+    "edit": "Edit",
+    "publish": "Publish",
+    "retire": "Retire",
+    "moveTo": "Move to...",
+    "versions": "Versions",
+    "submissions": "Submissions",
+    "viewSubmissions": "View submissions"
+  },
+  "moveModal": {
+    "moveTemplates": "Move {{count}} templates",
+    "moveToFolder": "Move to Folder",
+    "moving": "Moving: {{name}}",
+    "moveHere": "Move Here"
+  },
+  "publishModal": {
+    "title": "Publish Template",
+    "description": "Publishing will snapshot the current draft as a new version. This version becomes available for live submissions. Future changes will require creating a new draft.",
+    "versionNotes": "Version Notes",
+    "optional": "(optional)",
+    "notesPlaceholder": "Describe what changed in this version...",
+    "cancel": "Cancel",
+    "publishing": "Publishing...",
+    "publish": "Publish Template"
+  },
+  "retireModal": {
+    "title": "Retire Template",
+    "description": "Retiring this template will prevent new submissions while preserving all historical submissions and version history for audit purposes.",
+    "cancel": "Cancel",
+    "retire": "Retire Template"
+  },
+  "toast": {
+    "folderNotFound": "Folder not found or you do not have access.",
+    "moved": "Template moved successfully",
+    "bulkMoved": "{{count}} templates moved successfully",
+    "published": "Template published successfully",
+    "retired": "Template retired successfully",
+    "draftSaved": "Draft saved",
+    "saveDraftFailed": "Failed to save draft",
+    "publishFailed": "Failed to publish template",
+    "newDraftVersionCreated": "New draft version created",
+    "createVersionFailed": "Failed to create new version",
+    "previewSaveFailed": "Draft could not be saved before preview",
+    "carePlanRenewed": "Care supports renewed. Related renewal task(s) marked complete.",
+    "templateCreatedNoOpen": "Template was created but could not open it automatically.",
+    "duplicateTemplateName": "A form template with this name already exists"
+  },
+  "editor": {
+    "loadingTemplate": "Loading template...",
+    "loadError": "Failed to load template. It may have been deleted or you don't have access.",
+    "retry": "Retry",
+    "backToList": "Back to list",
+    "backToFormsBuilder": "Back to Forms Builder",
+    "formTemplateEditor": "Form Template Editor",
+    "versions": "Versions",
+    "preview": "Preview",
+    "saving": "Saving...",
+    "saveDraft": "Save Draft",
+    "publishing": "Publishing...",
+    "publish": "Publish",
+    "creating": "Creating…",
+    "createNewVersion": "Create New Version",
+    "templateName": "Template Name",
+    "templateNamePlaceholder": "e.g., Client Intake Form",
+    "templateType": "Template Type",
+    "folder": "Folder",
+    "status": "Status",
+    "hideDetails": "Hide Details",
+    "editDetails": "Edit Details",
+    "selectFolder": "Select a folder",
+    "noFoldersHint": "No folders are available. Add a Form Folder in System Settings and assign your role to it.",
+    "description": "Description",
+    "descriptionPlaceholder": "Describe the purpose of this template...",
+    "currentVersion": "Current Version",
+    "draft": "Draft",
+    "createdBy": "Created By",
+    "createdDate": "Created Date",
+    "lastUpdated": "Last Updated",
+    "viewOnly": "View only",
+    "viewOnlyDescription": "This template is locked. Create a new version to edit a copy of the published schema as a new draft.",
+    "displayStatusEditingDraft": "{{status}} (editing v{{version}} draft)",
+    "displayStatusUnsaved": "DRAFT (unsaved)",
+    "validation": {
+      "addInputField": "Add at least one input field before publishing.",
+      "allFieldsNeedLabel": "All fields must have a label before publishing.",
+      "fieldMinOptions_one": "{{label}} must have at least {{count}} option before publishing.",
+      "fieldMinOptions_other": "{{label}} must have at least {{count}} options before publishing.",
+      "fieldOptionsUnique": "{{label}} options must be unique before publishing.",
+      "minLengthGreaterThanMax": "{{label}}: Min Length cannot be greater than Max Length.",
+      "minValueGreaterThanMax": "{{label}}: Min Value cannot be greater than Max Value.",
+      "minDateAfterMax": "{{label}}: Min Date cannot be after Max Date.",
+      "minTimeAfterMax": "{{label}}: Min Time cannot be after Max Time.",
+      "timeStepInvalid": "{{label}}: Time Step must be greater than 0.",
+      "fileTypeRequired": "{{label}}: At least one accepted file type is required.",
+      "maxSizeInvalid": "{{label}}: Max Size must be greater than 0.",
+      "maxFilesInvalid": "{{label}}: Max Files must be greater than 0.",
+      "templateNameRequired": "Please enter a template name",
+      "folderRequired": "Please select a folder",
+      "roleRequired": "Please select a role",
+      "selectUserFromRole": "Select at least one user from the selected role",
+      "roleNoUsers": "Selected role doesn't have any user",
+      "unsupportedFieldType": "{{label}} uses an unsupported field type ({{type}}) and cannot be published."
+    }
+  },
+  "submissions": {
+    "title": "Form Submissions",
+    "subtitle": "View submissions for {{name}}",
+    "allStatuses": "All Statuses",
+    "statusSubmitted": "Submitted",
+    "statusDraft": "Draft",
+    "noSubmissions": "No submissions found",
+    "submissionDetails": "Submission Details",
+    "publicLink": "Public link",
+    "submittedAnswers": "Submitted Answers",
+    "columns": {
+      "template": "Template",
+      "targetAudience": "Target Audience",
+      "version": "Version",
+      "status": "Status",
+      "submittedAt": "Submitted At",
+      "createdAt": "Created At",
+      "submittedBy": "Submitted By",
+      "entityId": "Entity ID",
+      "templateVersion": "Template Version"
+    }
+  },
+  "propertiesPanel": {
+    "title": "Field Properties",
+    "selectField": "Select a field to edit its properties",
+    "readOnly": "Read-only",
+    "readOnlyDescription": "Published and retired templates cannot be edited. Create a new version to change fields.",
+    "label": "Label",
+    "type": "Type",
+    "required": "Required",
+    "yes": "Yes",
+    "fieldLabel": "Field Label",
+    "internalKey": "Internal Key",
+    "dataMappingHint": "Used for data mapping",
+    "requiredField": "Required field",
+    "helpText": "Help Text",
+    "placeholder": "Placeholder",
+    "options": "Options",
+    "oneOptionPerLine": "One option per line",
+    "addMinOptions_one": "Add at least {{count}} option.",
+    "addMinOptions_other": "Add at least {{count}} options.",
+    "optionsMustBeUnique": "Options must be unique.",
+    "optionsHelpMin_one": "Add at least {{min}} options, one per line.",
+    "optionsHelpMin_other": "Add at least {{min}} options, one per line.",
+    "optionsHelpRange": "Add {{min}}-{{max}} options, one per line.",
+    "optionLayout": "Option Layout",
+    "layoutVertical": "Vertical",
+    "layoutHorizontal": "Horizontal",
+    "dropdownBehavior": "Dropdown Behavior",
+    "allowMultipleSelections": "Allow multiple selections",
+    "searchableDropdown": "Searchable dropdown",
+    "dateFormat": "Date Format",
+    "dateFormatHint": "The selected format is shown as the date field hint.",
+    "textAlignment": "Text Alignment",
+    "alignLeft": "Left",
+    "alignCenter": "Center",
+    "alignRight": "Right",
+    "headingLevel": "Heading Level",
+    "headingLarge": "Large Heading",
+    "headingMedium": "Medium Heading",
+    "headingSmall": "Small Heading",
+    "instructionStyle": "Instruction Style",
+    "toneDefault": "Default",
+    "toneInfo": "Info",
+    "toneWarning": "Warning",
+    "toneSuccess": "Success",
+    "minLength": "Min Length",
+    "maxLength": "Max Length",
+    "minValue": "Min Value",
+    "maxValue": "Max Value",
+    "minDate": "Min Date",
+    "maxDate": "Max Date",
+    "minTime": "Min Time",
+    "maxTime": "Max Time",
+    "timeStep": "Time Step (minutes)",
+    "timeStepHint": "Controls the selectable time interval, such as 15 or 30 minutes.",
+    "clear": "Clear",
+    "acceptedFileTypes": "Accepted File Types",
+    "selectFileTypes": "Select file types",
+    "fileTypesHint": "Select one or more file types allowed by the files module.",
+    "maxSizeMb": "Max Size (MB)",
+    "maxFiles": "Max Files",
+    "penColor": "Pen Color",
+    "background": "Background",
+    "reset": "Reset",
+    "deleteField": "Delete Field",
+    "fileTypes": {
+      "pdf": "PDF",
+      "wordDoc": "Word Document (.doc)",
+      "wordDocx": "Word Document (.docx)",
+      "excelXls": "Excel Spreadsheet (.xls)",
+      "excelXlsx": "Excel Spreadsheet (.xlsx)",
+      "jpeg": "JPEG Image",
+      "png": "PNG Image",
+      "gif": "GIF Image",
+      "webp": "WebP Image",
+      "zip": "ZIP Archive"
+    }
+  },
+  "versions": {
+    "current": "Current",
+    "unsupportedFieldsWarning_one": "{{count}} field in this version uses a field type that cannot be displayed. It is shown as a notice below.",
+    "unsupportedFieldsWarning_other": "{{count}} fields in this version use field types that cannot be displayed. They are shown as notices below.",
+    "publishDraft": "Publish draft version",
+    "discardDraft": "Discard draft version",
+    "notesTooLong": "Version notes must be {{max}} characters or fewer.",
+    "discardModal": {
+      "title": "Discard Draft Version",
+      "description": "Discarding v{{version}} permanently deletes this draft. Published versions and historical submissions are not affected.",
+      "cancel": "Cancel",
+      "discarding": "Discarding...",
+      "discard": "Discard Draft"
+    },
+    "toast": {
+      "discarded": "Draft version discarded",
+      "discardFailed": "Failed to discard draft version"
+    }
+  },
+  "carePlanHistory": {
+    "noPastVersions": "No past versions found.",
+    "version": "Version v{{version}}",
+    "submitted": "Submitted {{date}}",
+    "viewCarePlanAria": "View care supports v{{version}}"
+  },
+  "library": {
+    "title": "Field Library",
+    "searchPlaceholder": "Search fields...",
+    "categories": {
+      "basic": "Basic",
+      "dateTime": "Date/Time",
+      "choice": "Choice",
+      "advanced": "Advanced",
+      "layout": "Layout"
+    },
+    "types": {
+      "text": {
+        "label": "Single Line Text",
+        "shortLabel": "Text"
+      },
+      "textarea": {
+        "label": "Multi Line Text",
+        "shortLabel": "Multi"
+      },
+      "number": {
+        "label": "Number",
+        "shortLabel": "Number"
+      },
+      "date": {
+        "label": "Date",
+        "shortLabel": "Date"
+      },
+      "time": {
+        "label": "Time",
+        "shortLabel": "Time"
+      },
+      "checkbox": {
+        "label": "Checkbox",
+        "shortLabel": "Check"
+      },
+      "radio": {
+        "label": "Radio/Select",
+        "shortLabel": "Radio"
+      },
+      "select": {
+        "label": "Dropdown",
+        "shortLabel": "Dropdown"
+      },
+      "file_upload": {
+        "label": "File Upload",
+        "shortLabel": "File"
+      },
+      "signature": {
+        "label": "Signature",
+        "shortLabel": "Sign"
+      },
+      "section_header": {
+        "label": "Section Header",
+        "shortLabel": "Section"
+      },
+      "instructions": {
+        "label": "Instructions/Help Text",
+        "shortLabel": "Help"
+      }
+    }
+  }
+}

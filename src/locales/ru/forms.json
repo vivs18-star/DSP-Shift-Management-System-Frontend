@@ -1,0 +1,97 @@
+{
+  "assignViaBuilder": "Назначить через конструктор форм",
+  "title": "Формы",
+  "subtitle": "Отправляйте назначенные вам формы. Каждую опубликованную версию можно отправить один раз.",
+  "stats": {
+    "pending": "Ожидают",
+    "submitted": "Отправлены",
+    "totalForm": "Всего форм"
+  },
+  "filters": {
+    "title": "Фильтры",
+    "clearAll": "Сбросить все",
+    "search": "Поиск форм",
+    "type": "Тип",
+    "status": "Статус",
+    "priority": "Приоритет",
+    "allTypes": "Все типы",
+    "allStatus": "Все статусы",
+    "allPriorities": "Все приоритеты"
+  },
+  "typeOptions": {
+    "all": "Все типы",
+    "generalForm": "Общая форма",
+    "carePlan": "Меры поддержки"
+  },
+  "statusOptions": {
+    "all": "Все статусы",
+    "pending": "Ожидает",
+    "draft": "Черновик",
+    "submitted": "Отправлена"
+  },
+  "priorityOptions": {
+    "all": "Все приоритеты",
+    "high": "Высокий",
+    "medium": "Средний",
+    "low": "Низкий"
+  },
+  "tabs": {
+    "all": "Все формы",
+    "pending": "Ожидают",
+    "submitted": "Отправлены"
+  },
+  "status": {
+    "pending": "Ожидает",
+    "draft": "Черновик",
+    "submitted": "Отправлена"
+  },
+  "empty": {
+    "noneAssigned": "Сейчас вам не назначено ни одной формы.",
+    "noMatch": "Нет форм, соответствующих выбранному фильтру."
+  },
+  "loadError": {
+    "message": "Не удалось загрузить ваши формы.",
+    "retry": "Повторить"
+  },
+  "assignedBy": "Назначил: администратор",
+  "carePlanSubmittedByAdmin": "Меры поддержки заполнены для клиента",
+  "carePlanForClient": "Клиент: {{name}}",
+  "defaultDescription": "Внимательно проверьте все данные и отправьте форму.",
+  "submittedOn": "Отправлено: {{date}}",
+  "assignedOn": "Назначено: {{date}}",
+  "due": "Срок: -",
+  "viewSubmission": "Просмотреть отправку",
+  "startForm": "Начать форму",
+  "pagination": {
+    "showing": "Показано",
+    "to": "по",
+    "of": "из",
+    "items": "элементов",
+    "previousPage": "Предыдущая страница",
+    "nextPage": "Следующая страница"
+  },
+  "publicSubmission": {
+    "loading": "Загрузка формы...",
+    "missingEntity": "В ссылке на форму отсутствуют entityType или entityId.",
+    "unavailableTitle": "Форма недоступна",
+    "unavailableMessage": "Эта форма может быть снята с публикации, выведена из обращения или больше недоступна.",
+    "successTitle": "Отправка получена",
+    "successMessage": "Спасибо. Форма успешно отправлена.",
+    "submitSuccess": "Форма успешно отправлена",
+    "submitError": "Не удалось отправить форму",
+    "noFields": "В этой форме нет полей."
+  },
+  "renderer": {
+    "selectPlaceholder": "Выберите...",
+    "multipleSelection": "Множественный выбор",
+    "searchable": "С поиском",
+    "noFilesUploaded": "Файлы не загружены",
+    "anyFileType": "Любой тип файла",
+    "singleFile": "Один файл",
+    "saving": "Сохранение...",
+    "saveDraft": "Сохранить черновик",
+    "submitting": "Отправка...",
+    "submitForm": "Отправить форму",
+    "unsupportedFieldType": "Неподдерживаемый тип поля: {{type}}"
+  }
+}

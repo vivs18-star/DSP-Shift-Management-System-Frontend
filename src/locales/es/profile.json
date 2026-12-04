@@ -1,0 +1,153 @@
+{
+  "language": {
+    "title": "Idioma",
+    "description": "Elija su idioma preferido para el portal.",
+    "english": "Inglés",
+    "spanish": "Español",
+    "russian": "Ruso",
+    "saved": "Preferencia de idioma actualizada."
+  },
+  "welcome": {
+    "title": "¡Bienvenido a Unity!",
+    "description": "Elija su idioma y el tamaño de visualización para personalizar su experiencia.",
+    "languageSection": "Idioma",
+    "continue": "Continuar",
+    "saving": "Guardando...",
+    "saveError": "No se pudo guardar. Compruebe su conexión e inténtelo de nuevo."
+  },
+  "communication": {
+    "cardTitle": "Método de comunicación preferido",
+    "title": "Método de comunicación preferido",
+    "description": "Elija cómo prefiere que se comuniquen con usted. Esta preferencia se guarda en su perfil.",
+    "methods": {
+      "email": "Correo electrónico",
+      "text": "Mensaje de texto",
+      "phoneCall": "Llamadas telefónicas"
+    },
+    "emailLabel": "Correo electrónico",
+    "emailPlaceholder": "nombre@ejemplo.com",
+    "phoneLabel": "Número de teléfono",
+    "phonePlaceholder": "+1 (555) 123-4567",
+    "save": "Guardar cambios",
+    "saving": "Guardando...",
+    "saved": "Preferencia de comunicación actualizada.",
+    "saveError": "No se pudo guardar. Compruebe su conexión e inténtelo de nuevo."
+  },
+  "display": {
+    "cardTitle": "Visualización y zona horaria",
+    "title": "Tamaño de visualización",
+    "description": "Ajuste el tamaño del texto y los elementos de la interfaz para facilitar el uso del portal.",
+    "scaleLabels": {
+      "default": "Predeterminado",
+      "medium": "Mediano",
+      "large": "Grande",
+      "extraLarge": "Extra grande",
+      "veryLarge": "Muy grande",
+      "maximum": "Máximo"
+    },
+    "continue": "Continuar",
+    "saving": "Guardando...",
+    "preview": "Vista previa",
+    "previewText": "Así aparecerá el contenido",
+    "activeOnThisDevice": "Activo en este dispositivo",
+    "desktop": "Escritorio",
+    "mobile": "Móvil",
+    "timezoneTitle": "Zona horaria",
+    "timezoneDescription": "Elija la zona horaria utilizada para mostrar fechas y horas.",
+    "detectDevice": "Detectar desde el dispositivo",
+    "timezones": {
+      "eastern": "Hora del este",
+      "central": "Hora central",
+      "mountain": "Hora de la montaña",
+      "mountainArizona": "Hora de la montaña (Arizona)",
+      "pacific": "Hora del Pacífico",
+      "alaska": "Hora de Alaska",
+      "hawaiiAleutian": "Hora de Hawái-Aleutianas"
+    },
+    "saved": "Preferencias de visualización actualizadas.",
+    "saveError": "No se pudo guardar. Revise su conexión e inténtelo de nuevo."
+  },
+  "profileInfo": {
+    "title": "Información del perfil",
+    "edit": "Editar",
+    "loading": "Cargando perfil...",
+    "role": "Rol",
+    "joined": "Se unió",
+    "notProvided": "No proporcionado",
+    "notAvailable": "No disponible",
+    "userFallback": "Usuario",
+    "modalSubtitle": "Actualice su información personal y datos de contacto.",
+    "fullName": "Nombre completo",
+    "fullNamePlaceholder": "Jane Cooper",
+    "email": "Correo electrónico",
+    "phone": "Número de teléfono",
+    "phonePlaceholder": "+1 (555) 123-4567",
+    "aboutMe": "Sobre mí (opcional)",
+    "aboutMePlaceholder": "Sobre mí aún no está disponible.",
+    "changePhotoAria": "Cambiar foto de perfil",
+    "removingPhoto": "Eliminando foto...",
+    "removePhoto": "Eliminar foto de perfil",
+    "nameRequired": "Ingrese su nombre y apellido completos.",
+    "saveChanges": "Guardar cambios",
+    "saving": "Guardando..."
+  },
+  "security": {
+    "title": "Seguridad",
+    "changePassword": "Cambiar contraseña",
+    "changePasswordDescription": "Actualice su contraseña con regularidad.",
+    "twoFactor": "Autenticación de dos factores",
+    "twoFactorDescription": "Envíe un código de verificación por correo al iniciar sesión.",
+    "modalTitle": "Cambiar contraseña",
+    "currentPassword": "Contraseña actual",
+    "currentPasswordPlaceholder": "Ingrese la contraseña actual",
+    "newPassword": "Nueva contraseña",
+    "newPasswordPlaceholder": "Ingrese la nueva contraseña",
+    "confirmPassword": "Confirmar contraseña",
+    "confirmPasswordPlaceholder": "Vuelva a ingresar la nueva contraseña",
+    "updatePassword": "Actualizar contraseña"
+  },
+  "appSettings": {
+    "title": "Configuración de la aplicación",
+    "installApp": "Instalar aplicación",
+    "installDescription": "Instale Rever Grand como aplicación en su dispositivo para acceso rápido.",
+    "installAria": "Instalar aplicación Rever Grand",
+    "installTitle": "Instalar aplicación",
+    "installUnavailable": "La instalación de la aplicación no está disponible",
+    "doNotRemind": "No recordarme instalar",
+    "doNotRemindDescription": "Si está activado, el aviso de instalación no aparecerá al iniciar sesión. Desmárquelo para reanudar los recordatorios en móvil."
+  },
+  "notifications": {
+    "title": "Preferencias de notificaciones",
+    "shiftReminders": {
+      "title": "Recordatorios de turnos",
+      "description": "Reciba notificaciones sobre turnos próximos y cambios de horario."
+    },
+    "messages": {
+      "title": "Mensajes",
+      "description": "Reciba notificaciones de nuevos mensajes del administrador."
+    },
+    "actionCenter": {
+      "title": "Actualizaciones del centro de acciones",
+      "description": "Reciba alertas de nuevas tareas, anuncios y actualizaciones."
+    },
+    "forms": {
+      "title": "Formularios y documentos",
+      "description": "Notificarme sobre nuevos formularios o documentos por completar."
+    }
+  },
+  "account": {
+    "title": "Cuenta",
+    "logout": "Cerrar sesión",
+    "deleteAccount": "Eliminar cuenta",
+    "deleteDescription": "Pida a su organización que elimine su cuenta.",
+    "deletionRequestedOn": "Eliminación solicitada el {{date}}",
+    "confirmationTitle": "¿Solicitar la eliminación de la cuenta?",
+    "confirmationMessage": "El administrador de su organización revisará esta solicitud y es posible que se comunique con usted. Se conservan los registros que su organización está obligada por ley a mantener, como los registros de visitas y turnos.",
+    "reasonLabel": "Motivo (opcional)",
+    "reasonPlaceholder": "Cuéntenos por qué se va (opcional)",
+    "requestDeletion": "Solicitar eliminación",
+    "requesting": "Enviando...",
+    "afterSending": "Se envió su solicitud de eliminación.",
+    "privacyPolicyDescription": "Lea cómo UnityDSP recopila, usa y protege su información."
+  }
+}

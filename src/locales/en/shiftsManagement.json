@@ -1,0 +1,112 @@
+{
+  "pageTitle": "DSP Shift Management",
+  "empty": "No shifts found.",
+  "tabs": {
+    "all": "All",
+    "completed": "Completed",
+    "approved": "Approved",
+    "inProgress": "In progress",
+    "rejected": "Rejected"
+  },
+  "columns": {
+    "dsp": "DSP Name",
+    "client": "Client Name",
+    "start": "Start Date & Time",
+    "end": "End Date & Time",
+    "totalHours": "Total Hours Used",
+    "classification": "Default Classification",
+    "status": "Status",
+    "action": "Action"
+  },
+  "status": {
+    "escalated": "Escalated",
+    "running": "In progress",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "completed": "Completed"
+  },
+  "actions": {
+    "view": "View shift",
+    "uploadShiftForms": "Upload Shift Forms",
+    "selectAll": "Select all",
+    "selectDspForUpload": "Select DSP",
+    "selectDspForUploadDescription": "Choose the DSP these shift forms belong to.",
+    "continueUpload": "Continue"
+  },
+  "filters": {
+    "filter": "Filter",
+    "dsp": "DSP",
+    "client": "Client",
+    "classification": "Classification",
+    "status": "Status",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "selectDsp": "Select DSP",
+    "selectClient": "Select Client",
+    "selectClassification": "Select classification",
+    "selectStatus": "Select status",
+    "selectDate": "Select date",
+    "applyFilter": "Apply Filter",
+    "clearFilter": "Clear Filter",
+    "statusInProgress": "In progress",
+    "statusCompleted": "Completed",
+    "statusApproved": "Approved",
+    "statusRejected": "Rejected (kick-back)"
+  },
+  "bulk": {
+    "approve": "Approve",
+    "kickBack": "Kick-Back",
+    "approveTitle": "Approve selected shifts",
+    "approveDescription": "{{eligible}} of {{selected}} selected shift(s) can be approved (completed only).",
+    "approveDescriptionSingle": "This completed shift will be approved for billing.",
+    "kickBackTitle": "Kick back selected shifts",
+    "kickBackDescription": "{{eligible}} of {{selected}} selected shift(s) can be kicked back (completed only).",
+    "kickBackDescriptionSingle": "This completed shift will be kicked back for correction.",
+    "selectionHint": "Approve and Kick-Back only apply to completed shifts. {{skipped}} selected shift(s) will be skipped.",
+    "classificationLabel": "Service classification",
+    "classificationPlaceholder": "Select classification",
+    "rejectReasonLabel": "Rejection reason",
+    "rejectReasonPlaceholder": "Enter reason for kick-back",
+    "approveResult": "Approved {{count}} of {{total}} shift(s).",
+    "rejectResult": "Kicked back {{count}} of {{total}} shift(s)."
+  },
+  "dateOfService": {
+    "label": "Date of Service",
+    "editHint": "Edit date of service"
+  },
+  "offlineClock": {
+    "badge": "Offline · Pending review",
+    "badgeTitle": "OFFLINE_PENDING_REVIEW — captured offline on the DSP's device. Unofficial until reviewed.",
+    "sectionTitle": "Offline clock evidence",
+    "unofficialNotice": "These clock actions were captured while the device was offline. They are unofficial and do not count as official time until they are reviewed.",
+    "deviceTime": "Device time",
+    "syncedAt": "Synced to server",
+    "location": "Device location",
+    "locationCapturedAt": "Location captured",
+    "locationUnavailable": "Location unavailable",
+    "accuracy": "Accuracy ±{{value}} m",
+    "source": "Source: {{value}}",
+    "viewOnMap": "View on map",
+    "reviewFlags": "Review flags",
+    "reviewNote": "Review note: {{note}}",
+    "actions": {
+      "clockIn": "Offline clock-in",
+      "clockOut": "Offline clock-out"
+    },
+    "status": {
+      "validated": "Validated",
+      "rejected": "Rejected"
+    },
+    "flags": {
+      "LOCATION_UNAVAILABLE": "No location",
+      "DEVICE_TIME_IN_FUTURE": "Device time in the future",
+      "NO_LINKED_SHIFT": "No linked shift",
+      "SHIFT_CANCELLED": "Shift cancelled",
+      "SHIFT_ALREADY_CLOCKED_IN": "Shift already clocked in",
+      "SHIFT_ALREADY_CLOCKED_OUT": "Shift already clocked out",
+      "DUPLICATE_ACTION": "Duplicate action",
+      "CLOCK_OUT_WITHOUT_CLOCK_IN": "Clock-out without clock-in",
+      "CLOCK_OUT_BEFORE_CLOCK_IN": "Clock-out before clock-in"
+    }
+  }
+}

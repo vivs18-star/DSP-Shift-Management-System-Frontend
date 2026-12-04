@@ -1,0 +1,273 @@
+{
+  "rolesTitle": "Roles",
+  "addRole": "+ Agregar rol",
+  "roleNamePlaceholder": "Nombre del rol",
+  "categories": {
+    "employee": "Empleado",
+    "employeeHint": "Personal interno",
+    "nonEmployee": "No empleado",
+    "nonEmployeeHint": "Usuarios externos",
+    "systemRoles": "Roles del sistema",
+    "employeeRoles": "Roles de empleados",
+    "nonEmployeeRoles": "Roles de no empleados"
+  },
+  "noRolesYet": "Aún no hay roles",
+  "permissionsTitle": "Permisos de {{name}}",
+  "changeCategory": "Cambiar categoría",
+  "editRoleNameAria": "Editar nombre del rol",
+  "moduleColumn": "Módulo",
+  "roleTagsLabel": "Etiquetas de rol (opcional)",
+  "roleTagsHint": "Los usuarios con este rol heredan estas etiquetas hasta que expire la asignación.",
+  "selectRolePrompt": "Seleccione un rol para ver y configurar permisos",
+  "saveChanges": "✓ Guardar cambios",
+  "saving": "Guardando...",
+  "deleteRoleAria": "Eliminar {{name}}",
+  "deleteTitle": "Eliminar rol",
+  "deleteDescription": "¿Está seguro de que desea eliminar el rol \"{{name}}\"? Esta acción no se puede deshacer.",
+  "actions": {
+    "canAccess": "Acceso",
+    "canView": "Ver",
+    "canCreate": "Crear",
+    "canEdit": "Editar",
+    "canDelete": "Eliminar"
+  },
+  "permissionTooltips": {
+    "title": "{{module}}: {{action}}",
+    "accessRequiredTitle": "Active el acceso primero",
+    "accessRequiredBody": "Active el acceso para {{module}} antes de seleccionar {{action}} u otros permisos de este módulo.",
+    "accessRequiredAria": "{{module}} {{action}} — active el acceso primero",
+    "descriptions": {
+      "canAccess": "Otorgar acceso a {{module}}. Los permisos anidados solo se pueden seleccionar cuando Acceso está habilitado. {{moduleDescription}}",
+      "canView": "Ver y acceder a {{module}}. {{moduleDescription}}",
+      "canCreate": "Crear nuevos registros en {{module}}. {{moduleDescription}}",
+      "canEdit": "Actualizar registros existentes en {{module}}. {{moduleDescription}}",
+      "canDelete": "Eliminar o desactivar registros en {{module}}. {{moduleDescription}}",
+      "notApplicable": "Este permiso no se utiliza en {{module}}."
+    },
+    "labels": {
+      "CLIENT_HOURS": {
+        "canView": "Ver saldo e historial",
+        "canCreate": "Agregar horas",
+        "canEdit": "Establecer horas y fecha de servicio",
+        "canDelete": "Eliminar / restablecer horas"
+      },
+      "AUDIT_LOGS": {
+        "canView": "Ver registros",
+        "canCreate": "No aplicable",
+        "canEdit": "No aplicable",
+        "canDelete": "No aplicable"
+      },
+      "DASHBOARD": {
+        "canView": "Ver panel",
+        "canCreate": "No aplicable",
+        "canEdit": "No aplicable",
+        "canDelete": "No aplicable"
+      },
+      "FORMS": {
+        "canView": "Ver formularios asignados",
+        "canCreate": "Enviar formularios",
+        "canEdit": "Guardar borradores y actualizar formularios en curso",
+        "canDelete": "No aplicable"
+      },
+      "FORM_BUILDER": {
+        "canView": "Ver plantillas y carpetas",
+        "canCreate": "Crear plantillas y carpetas",
+        "canEdit": "Editar / publicar plantillas",
+        "canDelete": "Eliminar plantillas y carpetas"
+      },
+      "BILLING": {
+        "canView": "Ver hojas de tiempo y exportaciones de facturación",
+        "canCreate": "Crear exportaciones de facturación",
+        "canEdit": "Aprobar visitas completadas",
+        "canDelete": "No aplicable"
+      },
+      "ACTION_CENTER": {
+        "canView": "Ver excepciones",
+        "canCreate": "No aplicable",
+        "canEdit": "Reconocer / resolver excepciones",
+        "canDelete": "No aplicable"
+      },
+      "AI_ASSIST": {
+        "canView": "Ver el panel de IA, la cola de revisión y los resúmenes de notas",
+        "canCreate": "No aplicable",
+        "canEdit": "Revisar y gestionar sugerencias de IA",
+        "canDelete": "No aplicable"
+      },
+      "AI_ANALYTICS": {
+        "canView": "Abrir Análisis de IA y hacer preguntas operativas",
+        "canCreate": "No aplicable",
+        "canEdit": "No aplicable",
+        "canDelete": "No aplicable"
+      },
+      "SUPPORT_TICKETS": {
+        "canView": "Ver tickets de soporte técnico",
+        "canCreate": "Crear tickets y subir archivos adjuntos",
+        "canEdit": "Asignar, responder y actualizar tickets",
+        "canDelete": "No aplicable"
+      },
+      "CERTIFICATIONS_LICENSES": {
+        "canView": "Ver certificados y licencias",
+        "canCreate": "Agregar certificados y licencias",
+        "canEdit": "Actualizar certificados y licencias",
+        "canDelete": "Eliminar certificados y licencias"
+      },
+      "CONTINUING_EDUCATION": {
+        "canView": "Ver progreso y registros de capacitación",
+        "canCreate": "Registrar unidades / horas de capacitación",
+        "canEdit": "Actualizar detalles de capacitación",
+        "canDelete": "Eliminar registros de capacitación"
+      }
+    }
+  },
+  "messages": {
+    "loadFailed": "No se pudieron cargar los roles",
+    "saveSuccess": "Permisos y etiquetas de rol guardados correctamente",
+    "saveFailed": "No se pudieron guardar los cambios",
+    "roleNameRequired": "Proporcione un nombre de rol",
+    "roleCreated": "Rol creado correctamente",
+    "roleCreateFailed": "No se pudo crear el rol",
+    "systemRoleDeleteBlocked": "Los roles del sistema no se pueden eliminar",
+    "roleDeleted": "Rol eliminado correctamente",
+    "roleDeleteFailed": "No se pudo eliminar el rol",
+    "categoryUpdated": "Categoría actualizada correctamente",
+    "categoryUpdateFailed": "No se pudo actualizar la categoría",
+    "roleNameUpdated": "Nombre del rol actualizado correctamente",
+    "roleNameUpdateFailed": "No se pudo actualizar el nombre del rol",
+    "roleNameDuplicate": "El nombre del rol ya está en uso",
+    "superAdminImmutable": "SuperAdmin tiene acceso completo a todos los módulos. Los permisos no se pueden cambiar.",
+    "systemRoleImmutable": "{{name}} es un rol del sistema con acceso completo. Los permisos no se pueden cambiar.",
+    "noEditPermission": "No tiene permiso para modificar los permisos de {{name}}.",
+    "cannotEditOwnRole": "No puede cambiar los permisos de su propio rol. Pida ayuda a un SuperAdmin si necesita actualizaciones.",
+    "configurePermissions": "Configure los permisos de acceso para el rol {{name}}. Nota: cambiar el rol de un usuario siempre es exclusivo de SuperAdmin (Todos los usuarios → Editar usuario), independientemente de la configuración del módulo Usuarios aquí."
+  },
+  "modules": {
+    "DASHBOARD": {
+      "label": "Panel",
+      "description": "Resumen de estadísticas, métricas e indicadores clave de rendimiento de la agencia."
+    },
+    "CLIENTS": {
+      "label": "Clientes",
+      "description": "Administre perfiles de clientes, información de contacto y detalles de admisión."
+    },
+    "CLIENT_HOURS": {
+      "label": "Horas disponibles del cliente",
+      "description": "Rastree, asigne y supervise las horas de cuidado de los clientes."
+    },
+    "CARE_COORDINATORS": {
+      "label": "Coordinadores de cuidados",
+      "description": "Administre perfiles, detalles y permisos del personal coordinador de cuidados."
+    },
+    "DSP_MANAGEMENT": {
+      "label": "DSP",
+      "description": "Administre la lista, detalles y asignaciones de profesionales de apoyo directo."
+    },
+    "CERTIFICATIONS_LICENSES": {
+      "label": "Certificaciones y licencias",
+      "description": "Rastree, verifique y supervise las credenciales profesionales del personal de la agencia."
+    },
+    "CONTINUING_EDUCATION": {
+      "label": "Educación continua",
+      "description": "Supervise el progreso de capacitación, horas y registros de educación continua del personal."
+    },
+    "USERS": {
+      "label": "Usuarios",
+      "description": "Administre cuentas de usuario del sistema, credenciales de acceso y estado del usuario."
+    },
+    "GROUPS": {
+      "label": "Grupos",
+      "description": "Organice DSP y clientes en equipos de servicio y grupos colaborativos."
+    },
+    "WORK": {
+      "label": "Trabajo",
+      "description": "Administre turnos, visitas, programación y verificación electrónica de visitas."
+    },
+    "SHIFT_SCHEDULING": {
+      "label": "Programación de turnos",
+      "description": "Cree horarios de turnos recurrentes, visibilidad del calendario y espacios DSP 2-a-1 ordenados."
+    },
+    "DSP_AVAILABILITY": {
+      "label": "Disponibilidad del DSP",
+      "description": "Configure ventanas semanales de disponibilidad del DSP y reglas de rango de fechas personalizadas para la programación."
+    },
+    "BLACKOUT_TIMES": {
+      "label": "Horarios de blackout",
+      "description": "Cree ventanas de blackout para clock-in por cliente, condado, ciudad o escuela, y revise solicitudes de excepción."
+    },
+    "ACTION_CENTER": {
+      "label": "Centro de acciones",
+      "description": "Revise, resuelva y administre excepciones de turnos y alertas generadas por el sistema."
+    },
+    "AI_ASSIST": {
+      "label": "Asistencia de IA",
+      "description": "Revise resúmenes de turnos, sugerencias y la cola de revisión administrativa generados por IA."
+    },
+    "AI_ANALYTICS": {
+      "label": "Análisis de IA",
+      "description": "Haga preguntas en lenguaje natural sobre operaciones, personal y métricas de cumplimiento."
+    },
+    "SUPPORT_TICKETS": {
+      "label": "Soporte técnico",
+      "description": "Cree, asigne y resuelva solicitudes de soporte técnico desde el portal de administración."
+    },
+    "MESSAGES": {
+      "label": "Chat",
+      "description": "Envíe y reciba mensajes de chat internos del equipo."
+    },
+    "ALERTS": {
+      "label": "Alertas",
+      "description": "Supervise y gestione notificaciones, alertas y recordatorios del sistema."
+    },
+    "EMAIL_ALERTS": {
+      "label": "Sistema de alertas por correo",
+      "description": "Configure envíos automatizados de plantillas de correo y horarios."
+    },
+    "FILES": {
+      "label": "Archivos",
+      "description": "Cargue, organice y administre documentos y archivos multimedia."
+    },
+    "WORKFLOWS": {
+      "label": "Flujos de trabajo",
+      "description": "Cree, automatice y active flujos de trabajo operativos de la agencia."
+    },
+    "FORMS": {
+      "label": "Formularios",
+      "description": "Vea formularios asignados, guarde borradores y envíe formularios completados."
+    },
+    "FORM_BUILDER": {
+      "label": "Constructor de formularios",
+      "description": "Diseñe, versione y administre plantillas y carpetas de formularios personalizados."
+    },
+    "REPORTS": {
+      "label": "Informes",
+      "description": "Genere y exporte informes financieros, de programación y de cumplimiento."
+    },
+    "BILLING": {
+      "label": "Facturación",
+      "description": "Administre registros de facturación, exporte hojas de tiempo y apruebe visitas completadas."
+    },
+    "AUDIT_LOGS": {
+      "label": "Registros de auditoría",
+      "description": "Revise registros de acceso al sistema, historial de cambios y rastros de actividad."
+    },
+    "ANNOUNCEMENTS": {
+      "label": "Anuncios",
+      "description": "Cree y gestione anuncios de la organización para usuarios, roles y grupos."
+    },
+    "EVENTS": {
+      "label": "Eventos",
+      "description": "Cree y gestione eventos de calendario para usted o usuarios, roles y grupos seleccionados."
+    },
+    "RELEASE_UPDATES": {
+      "label": "Lanzamientos",
+      "description": "Publique y gestione notas de versión y anuncios de actualización del producto."
+    },
+    "TRAINING_HUB": {
+      "label": "Centro de capacitación",
+      "description": "Cree, publique y archive videos, SOPs y capacitación autoguiada."
+    },
+    "SETTINGS": {
+      "label": "Configuración",
+      "description": "Configure preferencias globales de la agencia y ajustes del sistema."
+    }
+  }
+}

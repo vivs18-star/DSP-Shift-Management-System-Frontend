@@ -1,0 +1,478 @@
+/**
+ * SINGLE SOURCE OF TRUTH FOR ALL COLORS.
+ * To change any brand or surface color (light or dark mode), edit ONLY this file.
+ * `:root` = light mode values, `.dark` = dark mode overrides.
+ * All components should use Tailwind semantic utilities (bg-background, text-foreground,
+ * bg-card, border-border, etc.) so they automatically pick up changes from here.
+ * DO NOT add raw hex values to tailwind.config.js or component className strings.
+ */
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  color-scheme: light;
+  --font-size: clamp(14px, 0.729vw + 0.15rem, 16px);
+
+  /* Base element font sizes (named to avoid clashing with Tailwind `text-*` theme keys) */
+  --rg-text-base: 1rem;
+  --rg-text-lg: 1.125rem;
+  --rg-text-xl: 1.25rem;
+  --rg-text-2xl: 1.5rem;
+
+  /* Peach brand ramp — the only place peach hex values are declared.
+     Components must use the semantic tokens or `peach-*` utilities below. */
+  --peach-50: #fff4ee;
+  --peach-100: #ffe6d8;
+  --peach-200: #ffd0b8;
+  --peach-300: #ffb088;
+  --peach-500: #ff9966;
+  --peach-600: #e8784a;
+  --peach-700: #c45c3a;
+  --peach-800: #8f3f28;
+  --peach-900: #3d2a22;
+
+  /* Healthcare Color Palette — peach brand (--peach-500) */
+  --primary: var(--peach-500);
+  --primary-light: var(--peach-600);
+  --primary-foreground: #ffffff;
+  --primarybtn: var(--primary);
+  --dsp-cta: var(--peach-500);
+  --dsp-link: var(--peach-700);
+  --dsp-brand: var(--peach-500);
+  /* Ink for content sitting on peach/amber fills and hero imagery. Constant in
+     both themes because the fill underneath does not change with the theme. */
+  --on-brand: var(--peach-900);
+  --dsp-card-surface: #ffffff;
+  --dsp-stat-blue: #4da3ff;
+  --dsp-stat-blue-surface: #e8f4ff;
+  --dsp-stat-trend-surface: rgba(255, 153, 102, 0.18);
+  --dsp-qa-shift-icon: #12c16f;
+  --dsp-qa-shift-circle: #e4f4ec;
+  --dsp-qa-shift-tile: #f6f9f8;
+  --dsp-qa-action-icon: #0983dd;
+  --dsp-qa-action-circle: #e6f1fe;
+  --dsp-qa-action-tile: #f4f8fe;
+  --dsp-qa-messages-icon: #8c5edf;
+  --dsp-qa-messages-circle: #f0eafb;
+  --dsp-qa-messages-tile: #f8f6fc;
+  --dsp-qa-forms-icon: #e17a19;
+  --dsp-qa-forms-circle: #feeee7;
+  --dsp-qa-forms-tile: #fef7f2;
+  --dsp-shift-yellow: #eab308;
+  --dsp-shift-yellow-surface: rgba(234, 179, 8, 0.14);
+  /* DSP My Shift Hub: shell wraps the panels, panels wrap the cards. Light mode
+     keeps all three white and separates the panels with a hairline, dark mode
+     separates them by surface instead. */
+  --dsp-hub-shell: #ffffff;
+  --dsp-hub-panel: #ffffff;
+  --dsp-hub-panel-border: #f0f0f0;
+  --dsp-hub-accent-surface: var(--peach-50);
+  --dsp-hub-accent: var(--peach-700);
+  --dsp-hub-link: var(--peach-700);
+  --secondary: var(--peach-700);
+  --secondary-foreground: #ffffff;
+  --accent: var(--peach-500);
+  --accent-foreground: var(--peach-900);
+  --accent-warm: var(--peach-500);
+  --accent-warm-foreground: var(--peach-900);
+
+  /* Background & Surface */
+  --background: #fdf7f3;
+  --foreground: var(--peach-900);
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: var(--peach-900);
+  --popover: #ffffff;
+  --popover-foreground: var(--peach-900);
+
+  /* Text Colors — warm ink so body copy matches the peach surfaces */
+  --text-primary: var(--peach-900);
+  --text-secondary: #7a675d;
+
+  /* UI States */
+  --muted: #f5eae3;
+  --muted-foreground: #7a675d;
+  --destructive: #d4536f;
+  --destructive-foreground: #ffffff;
+  --success: #7fb77e;
+  --success-foreground: #ffffff;
+  --warning: #f2a65a;
+  --warning-foreground: var(--peach-900);
+  --info: var(--peach-600);
+  --info-foreground: var(--peach-900);
+
+  /* Borders & Inputs */
+  --border: #ecdcd1;
+  --input: transparent;
+  --input-background: #ffffff;
+  --checkbox-background: #ffffff;
+  --checkbox-border: var(--peach-700);
+  --checkbox-checked-background: var(--peach-500);
+  --checkbox-checkmark: #ffffff;
+  --switch-background: #e5d5ca;
+  --ring: var(--peach-500);
+
+  /* Typography */
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+
+  /* Chart Colors */
+  --chart-1: var(--peach-500);
+  --chart-2: #7fb77e;
+  --chart-3: var(--peach-600);
+  --chart-4: #f2a65a;
+  --chart-5: #c4a484;
+
+  /* Border Radius - Softer for healthcare */
+  --radius: 0.5rem;
+
+  /* Sidebar — light mode is a warm off-white panel, peach marks the active item */
+  --sidebar: #fffaf7;
+  --sidebar-foreground: #4a3a32;
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ffeee4;
+  --sidebar-accent-foreground: var(--peach-800);
+  --sidebar-border: #f2e0d5;
+  --sidebar-ring: var(--primary);
+  --sidebar-active: var(--peach-500);
+  /* Dark ink on peach: white on --peach-500 is ~2.1:1 and fails WCAG for nav text. */
+  --sidebar-active-foreground: var(--peach-900);
+  --sidebar-plateau-top: #fffaf7;
+  --sidebar-plateau-bottom: #fdf1e9;
+  --sidebar-ridge-highlight: rgba(255, 255, 255, 0.65);
+  --sidebar-ridge-mid: rgba(196, 92, 58, 0.14);
+  --sidebar-ridge-shadow: rgba(196, 92, 58, 0.06);
+  --sidebar-ridge-glow: 3px 0 12px -2px rgba(196, 92, 58, 0.12);
+
+  /* AI Analytics screen — warm peach leadership report palette (light) */
+  --aa-feed: #f5ede6;
+  --aa-card: #ffffff;
+  --aa-card-border: #ecdcd1;
+  --aa-card-shadow: 0 1px 2px rgba(61, 42, 34, 0.06);
+  --aa-inquiry-bg: var(--peach-50);
+  --aa-inquiry-border: var(--peach-200);
+  --aa-inquiry-label: var(--peach-700);
+  --aa-summary-header-bg: var(--peach-50);
+  --aa-summary-header-border: var(--peach-200);
+  --aa-summary-header-text: var(--peach-800);
+  --aa-section-label: #9a8578;
+  --aa-insight-bg: #fff7ed;
+  --aa-insight-border: #ffd0b8;
+  --aa-insight-title: var(--peach-700);
+  --aa-remediation-bg: #f0faf0;
+  --aa-remediation-border: #b8ddb8;
+  --aa-remediation-title: #3d6b3d;
+  --aa-risk-bg: #fef2f2;
+  --aa-risk-border: #f4b4b4;
+  --aa-risk-text: #b42318;
+  --aa-metric-icon-healthy: var(--success);
+  --aa-metric-icon-warning: var(--warning);
+  --aa-metric-icon-critical: var(--destructive);
+  --aa-metric-icon-info: #7a675d;
+  --aa-chart-grid: #f0e4dc;
+  --aa-table-head: #faf3ee;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #161110;
+  --foreground: #ffffff;
+  --surface: #1e1815;
+  --card: #241c19;
+  --card-foreground: #ffffff;
+  --popover: #241c19;
+  --popover-foreground: #ffffff;
+
+  --primary: var(--peach-500);
+  --primary-light: var(--peach-600);
+  --primary-foreground: #ffffff;
+  --primarybtn: var(--primary);
+  --dsp-cta: var(--peach-500);
+  --dsp-link: var(--peach-300);
+  --dsp-brand: var(--peach-500);
+  --on-brand: var(--peach-900);
+  --dsp-stat-blue: #4da3ff;
+  --dsp-stat-blue-surface: #172331;
+  --dsp-stat-trend-surface: rgba(255, 153, 102, 0.22);
+  --dsp-qa-shift-icon: #06b967;
+  --dsp-qa-shift-circle: #0a3a2e;
+  --dsp-qa-shift-tile: #0c2a2a;
+  --dsp-qa-action-icon: #3483b8;
+  --dsp-qa-action-circle: #0d2b3d;
+  --dsp-qa-action-tile: #0e2631;
+  --dsp-qa-messages-icon: #8c5edf;
+  --dsp-qa-messages-circle: #232345;
+  --dsp-qa-messages-tile: #172331;
+  --dsp-qa-forms-icon: #e17a19;
+  --dsp-qa-forms-circle: #282c24;
+  --dsp-qa-forms-tile: #182525;
+  --dsp-shift-yellow: #eab308;
+  --dsp-shift-yellow-surface: rgba(234, 179, 8, 0.18);
+  --dsp-hub-shell: #2a1f1c;
+  --dsp-hub-panel: #241c19;
+  --dsp-hub-panel-border: transparent;
+  --dsp-hub-accent-surface: #3a241c;
+  --dsp-hub-accent: var(--peach-300);
+  --dsp-hub-link: var(--peach-300);
+  --secondary: var(--peach-700);
+  --secondary-foreground: #ffffff;
+  --accent: var(--peach-500);
+  --accent-foreground: #1c1815;
+  --accent-warm: var(--peach-300);
+  --accent-warm-foreground: #1c1815;
+
+  --text-primary: #f2e9e3;
+  --text-secondary: #b5a49a;
+
+  --muted: #2a221e;
+  --muted-foreground: #b0a099;
+  --destructive: #e67188;
+  --destructive-foreground: #ffffff;
+  --success: #06cb6f;
+  --success-foreground: #ffffff;
+  --warning: #f5b876;
+  --warning-foreground: #1c1815;
+  --info: var(--peach-300);
+  --info-foreground: #1c1815;
+
+  --border: #3d322c;
+  --input: transparent;
+  --input-background: var(--background);
+  --checkbox-background: #1c1815;
+  --checkbox-border: var(--peach-300);
+  --checkbox-checked-background: var(--peach-500);
+  --checkbox-checkmark: #ffffff;
+  --switch-background: #3a322e;
+  --ring: var(--peach-500);
+
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+
+  --chart-1: var(--peach-500);
+  --chart-2: #7fb77e;
+  --chart-3: var(--peach-600);
+  --chart-4: #f5b876;
+  --chart-5: #c4a484;
+
+  --sidebar: #1e1815;
+  --sidebar-foreground: #ece2dc;
+  --sidebar-primary: var(--peach-500);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #2f2521;
+  --sidebar-accent-foreground: var(--peach-300);
+  --sidebar-border: #332a25;
+  --sidebar-ring: var(--peach-500);
+  --sidebar-active: var(--peach-500);
+  --sidebar-active-foreground: #2a1a12;
+  --sidebar-plateau-top: #1e1815;
+  --sidebar-plateau-bottom: #161110;
+  --sidebar-ridge-highlight: rgba(255, 255, 255, 0.1);
+  --sidebar-ridge-mid: rgba(0, 0, 0, 0.28);
+  --sidebar-ridge-shadow: rgba(0, 0, 0, 0.4);
+  --sidebar-ridge-glow: 4px 0 16px -2px rgba(0, 0, 0, 0.45);
+
+  /* AI Analytics screen — dark mode */
+  --aa-feed: #141110;
+  --aa-card: var(--card);
+  --aa-card-border: var(--border);
+  --aa-card-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --aa-inquiry-bg: #2a1f1c;
+  --aa-inquiry-border: #4a3830;
+  --aa-inquiry-label: var(--peach-300);
+  --aa-summary-header-bg: #2a1f1c;
+  --aa-summary-header-border: #4a3830;
+  --aa-summary-header-text: var(--peach-200);
+  --aa-section-label: #b0a099;
+  --aa-insight-bg: #2a2018;
+  --aa-insight-border: #5c4030;
+  --aa-insight-title: var(--peach-300);
+  --aa-remediation-bg: #152018;
+  --aa-remediation-border: #2a4a32;
+  --aa-remediation-title: #7fb77e;
+  --aa-risk-bg: #2a1518;
+  --aa-risk-border: #6b3038;
+  --aa-risk-text: #f4a0a8;
+  --aa-metric-icon-healthy: var(--success);
+  --aa-metric-icon-warning: var(--warning);
+  --aa-metric-icon-critical: var(--destructive);
+  --aa-metric-icon-info: #8a7a72;
+  --aa-chart-grid: #3d322c;
+  --aa-table-head: #1e1815;
+}
+
+@theme inline {
+  --color-peach-50: var(--peach-50);
+  --color-peach-100: var(--peach-100);
+  --color-peach-200: var(--peach-200);
+  --color-peach-300: var(--peach-300);
+  --color-peach-500: var(--peach-500);
+  --color-peach-600: var(--peach-600);
+  --color-peach-700: var(--peach-700);
+  --color-peach-800: var(--peach-800);
+  --color-peach-900: var(--peach-900);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primarylight: var(--primary-light);
+  --color-dsp-cta: var(--dsp-cta);
+  --color-dsp-link: var(--dsp-link);
+  --color-on-brand: var(--on-brand);
+  --color-dsp-brand: var(--dsp-brand);
+  --color-dsp-card-surface: var(--dsp-card-surface);
+  --color-dsp-stat-blue: var(--dsp-stat-blue);
+  --color-dsp-stat-blue-surface: var(--dsp-stat-blue-surface);
+  --color-dsp-stat-trend-surface: var(--dsp-stat-trend-surface);
+  --color-dsp-qa-shift-icon: var(--dsp-qa-shift-icon);
+  --color-dsp-qa-shift-circle: var(--dsp-qa-shift-circle);
+  --color-dsp-qa-shift-tile: var(--dsp-qa-shift-tile);
+  --color-dsp-qa-action-icon: var(--dsp-qa-action-icon);
+  --color-dsp-qa-action-circle: var(--dsp-qa-action-circle);
+  --color-dsp-qa-action-tile: var(--dsp-qa-action-tile);
+  --color-dsp-qa-messages-icon: var(--dsp-qa-messages-icon);
+  --color-dsp-qa-messages-circle: var(--dsp-qa-messages-circle);
+  --color-dsp-qa-messages-tile: var(--dsp-qa-messages-tile);
+  --color-dsp-qa-forms-icon: var(--dsp-qa-forms-icon);
+  --color-dsp-qa-forms-circle: var(--dsp-qa-forms-circle);
+  --color-dsp-qa-forms-tile: var(--dsp-qa-forms-tile);
+  --color-dsp-shift-yellow: var(--dsp-shift-yellow);
+  --color-dsp-shift-yellow-surface: var(--dsp-shift-yellow-surface);
+  --color-dsp-hub-shell: var(--dsp-hub-shell);
+  --color-dsp-hub-panel: var(--dsp-hub-panel);
+  --color-dsp-hub-panel-border: var(--dsp-hub-panel-border);
+  --color-dsp-hub-accent-surface: var(--dsp-hub-accent-surface);
+  --color-dsp-hub-accent: var(--dsp-hub-accent);
+  --color-dsp-hub-link: var(--dsp-hub-link);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-warm: var(--accent-warm);
+  --color-accent-warm-foreground: var(--accent-warm-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-active: var(--sidebar-active);
+  --color-sidebar-active-foreground: var(--sidebar-active-foreground);
+  --color-aa-feed: var(--aa-feed);
+  --color-aa-card: var(--aa-card);
+  --color-aa-card-border: var(--aa-card-border);
+  --color-aa-inquiry-bg: var(--aa-inquiry-bg);
+  --color-aa-inquiry-border: var(--aa-inquiry-border);
+  --color-aa-inquiry-label: var(--aa-inquiry-label);
+  --color-aa-summary-header-bg: var(--aa-summary-header-bg);
+  --color-aa-summary-header-border: var(--aa-summary-header-border);
+  --color-aa-summary-header-text: var(--aa-summary-header-text);
+  --color-aa-section-label: var(--aa-section-label);
+  --color-aa-insight-bg: var(--aa-insight-bg);
+  --color-aa-insight-border: var(--aa-insight-border);
+  --color-aa-insight-title: var(--aa-insight-title);
+  --color-aa-remediation-bg: var(--aa-remediation-bg);
+  --color-aa-remediation-border: var(--aa-remediation-border);
+  --color-aa-remediation-title: var(--aa-remediation-title);
+  --color-aa-risk-bg: var(--aa-risk-bg);
+  --color-aa-risk-border: var(--aa-risk-border);
+  --color-aa-risk-text: var(--aa-risk-text);
+  --color-aa-table-head: var(--aa-table-head);
+}
+
+/* DSP dashboard cards sit on the warm page background */
+:root:not(.dark) .dsp-dashboard {
+  --card: var(--dsp-card-surface);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply text-foreground;
+  }
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  select option {
+    background-color: var(--card);
+    color: var(--foreground);
+  }
+
+  h1 {
+    font-size: var(--rg-text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--rg-text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--rg-text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--rg-text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--rg-text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--rg-text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--rg-text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}

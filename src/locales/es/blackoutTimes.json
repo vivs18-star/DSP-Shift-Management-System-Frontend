@@ -1,0 +1,134 @@
+{
+  "title": "Horarios bloqueados",
+  "descriptions": {
+    "rules": "Bloquee los registros de entrada según el intervalo de fechas, los días, las horas y los filtros de clientes.",
+    "exceptions": "Revise las solicitudes de excepción de registro de entrada de DSP pendientes de aprobación."
+  },
+  "tabs": {
+    "rules": "Reglas de bloqueo",
+    "exceptions": "Excepciones pendientes"
+  },
+  "actions": {
+    "add": "Añadir bloqueo",
+    "approve": "Aprobar",
+    "deny": "Denegar",
+    "edit": "Editar bloqueo",
+    "delete": "Eliminar bloqueo",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "goBack": "Volver"
+  },
+  "status": {
+    "all": "Todos",
+    "active": "Activo",
+    "inactive": "Inactivo"
+  },
+  "filters": {
+    "title": "Filtros",
+    "client": "Cliente",
+    "county": "Condado",
+    "city": "Ciudad",
+    "school": "Escuela",
+    "allClients": "Todos los clientes",
+    "allCounties": "Todos los condados",
+    "allCities": "Todas las ciudades",
+    "allSchools": "Todas las escuelas",
+    "activity": "Estado",
+    "clear": "Borrar filtros",
+    "showing": "Mostrando {{shown}} de {{total}}"
+  },
+  "empty": {
+    "exceptions": "No hay solicitudes de excepción pendientes.",
+    "exceptionsFiltered": "Ninguna excepción pendiente coincide con estos filtros.",
+    "rules": "Aún no hay horarios bloqueados.",
+    "rulesFiltered": "Ningún horario bloqueado coincide con estos filtros."
+  },
+  "loading": "Cargando…",
+  "labels": {
+    "blackout": "Bloqueo",
+    "days": "Días",
+    "reason": "Motivo",
+    "startDate": "Fecha de inicio",
+    "endDate": "Fecha de finalización",
+    "startTime": "Hora de inicio",
+    "endTime": "Hora de finalización",
+    "daysOfWeek": "Días de la semana",
+    "clients": "Clientes",
+    "counties": "Condados",
+    "cities": "Ciudades",
+    "schools": "Escuelas",
+    "denialReason": "Motivo de la denegación",
+    "requestedBy": "Solicitado por",
+    "client": "Cliente",
+    "explanation": "Explicación",
+    "linkExpires": "El enlace caduca"
+  },
+  "days": {
+    "mon": "Lun",
+    "tue": "Mar",
+    "wed": "Mié",
+    "thu": "Jue",
+    "fri": "Vie",
+    "sat": "Sáb",
+    "sun": "Dom"
+  },
+  "summary": {
+    "allClients": "Todos los clientes",
+    "clientCount": "{{count}} cliente(s)",
+    "counties": "Condados: {{value}}",
+    "cities": "Ciudades: {{value}}",
+    "schools": "Escuelas: {{value}}"
+  },
+  "form": {
+    "editTitle": "Editar bloqueo",
+    "addTitle": "Añadir bloqueo",
+    "reasonPlaceholder": "Horario escolar — sin apoyo comunitario",
+    "reasonHint": "Se muestra a los DSP cuando se bloquea el registro de entrada (p. ej., «Horario escolar»).",
+    "startDateHint": "Primer día en que este bloqueo está activo.",
+    "endDateHint": "Último día en que este bloqueo está activo.",
+    "startTimeHint": "Inicio diario del intervalo bloqueado.",
+    "endTimeHint": "Fin diario del intervalo bloqueado.",
+    "daysHint": "Días de la semana en que se aplica el intervalo horario diario.",
+    "applyAll": "Aplicar a todos los clientes",
+    "applyAllHint": "Al marcar esta opción, se aplica a todos los clientes (con los filtros de condado, ciudad o escuela establecidos).",
+    "clientsPlaceholder": "Seleccionar clientes",
+    "clientsHint": "Solo se bloquean estos clientes cuando «todos los clientes» está desactivado.",
+    "countiesHint": "Opcional. Coincide con el condado guardado en el perfil del cliente.",
+    "citiesHint": "Opcional. Coincide con la ciudad de la dirección del cliente.",
+    "schoolsPlaceholder": "Seleccionar escuelas",
+    "schoolsHint": "Opcional. Bloquea a los clientes asignados a estas escuelas (administradas en Configuración del sistema).",
+    "activeHint": "Los bloqueos inactivos no impiden el registro de entrada."
+  },
+  "deleteModal": {
+    "title": "Eliminar bloqueo",
+    "descriptionNamed": "¿Seguro que desea eliminar «{{reason}}»? Esta acción no se puede deshacer.",
+    "description": "¿Seguro que desea eliminar este bloqueo?"
+  },
+  "denyModal": {
+    "title": "Denegar excepción",
+    "placeholder": "Introduzca el motivo de la denegación",
+    "resolvePlaceholder": "Explique por qué se deniega este registro de entrada"
+  },
+  "toasts": {
+    "updated": "Bloqueo actualizado",
+    "created": "Bloqueo creado",
+    "noLongerPending": "Esta excepción de bloqueo ya no está pendiente.",
+    "deleted": "Bloqueo eliminado",
+    "approved": "Aprobada",
+    "denialRequired": "El motivo de la denegación es obligatorio",
+    "denied": "Excepción denegada",
+    "resolveApproved": "Excepción aprobada. El DSP puede registrar la entrada una vez.",
+    "approveFailed": "No se pudo aprobar la solicitud",
+    "resolveDenialRequired": "Se requiere un motivo de denegación",
+    "resolveDenied": "Excepción denegada. Se ha notificado al DSP.",
+    "denyFailed": "No se pudo denegar la solicitud"
+  },
+  "resolve": {
+    "unavailableTitle": "Solicitud no disponible",
+    "unavailableDescription": "No se pudo cargar esta excepción de bloqueo.",
+    "resolvedTitle": "Solicitud resuelta",
+    "resolvedDescription": "Esta excepción de bloqueo ya se ha resuelto.",
+    "title": "Excepción de registro de entrada durante un bloqueo",
+    "description": "Apruebe para permitir un único registro de entrada o deniegue indicando un motivo."
+  }
+}

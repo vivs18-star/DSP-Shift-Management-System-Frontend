@@ -1,0 +1,78 @@
+{
+  "title": "Mis aplicaciones",
+  "subtitle": "Aplicaciones que su organización usa para llamar a la API de RiverGrand. Las credenciales Sandbox solo funcionan en el entorno Sandbox.",
+  "createApplication": "Crear aplicación",
+  "empty": "Aún no hay aplicaciones. Cree una para emitir credenciales Sandbox.",
+  "loadError": "No se pudieron cargar las aplicaciones.",
+  "notFound": "No se encontró esta aplicación.",
+  "backToList": "Volver a Mis aplicaciones",
+  "viewDetails": "Ver detalles",
+  "columns": {
+    "name": "Nombre",
+    "status": "Estado",
+    "sandboxCredential": "Credencial Sandbox",
+    "created": "Creada"
+  },
+  "statuses": {
+    "ACTIVE": "Activa",
+    "DISABLED": "Deshabilitada"
+  },
+  "credentialStatuses": {
+    "active": "Activa",
+    "rotated": "Rotada",
+    "revoked": "Revocada",
+    "none": "No emitida"
+  },
+  "form": {
+    "title": "Crear aplicación",
+    "name": "Nombre de la aplicación",
+    "namePlaceholder": "p. ej. Integración de horarios",
+    "description": "Descripción",
+    "descriptionPlaceholder": "Qué hace esta aplicación (opcional)",
+    "submit": "Crear aplicación",
+    "nameRequired": "El nombre de la aplicación es obligatorio",
+    "nameTooLong": "El nombre de la aplicación no debe superar los 120 caracteres",
+    "descriptionTooLong": "La descripción no debe superar los 500 caracteres"
+  },
+  "detail": {
+    "overview": "Resumen",
+    "product": "Producto",
+    "description": "Descripción",
+    "noDescription": "Sin descripción",
+    "created": "Creada",
+    "sandboxTitle": "Credencial Sandbox",
+    "sandboxHint": "Cada aplicación puede tener una credencial Sandbox activa. La clave de API se muestra solo una vez, al emitirla o rotarla.",
+    "noActiveCredential": "No hay una credencial Sandbox activa.",
+    "keyPrefix": "Clave",
+    "issuedAt": "Emitida",
+    "lastUsed": "Último uso",
+    "neverUsed": "Nunca",
+    "issue": "Emitir credencial Sandbox",
+    "rotate": "Rotar",
+    "revoke": "Revocar",
+    "applicationDisabled": "Esta aplicación está deshabilitada. No se pueden emitir ni rotar credenciales.",
+    "historyTitle": "Historial de credenciales",
+    "historyEmpty": "Aún no se han emitido credenciales.",
+    "revokedAt": "Finalizada"
+  },
+  "rotateConfirm": {
+    "title": "¿Rotar la credencial Sandbox?",
+    "description": "La clave de API actual deja de funcionar de inmediato, sin período de gracia. La nueva clave se mostrará una sola vez.",
+    "confirm": "Rotar clave"
+  },
+  "revokeConfirm": {
+    "title": "¿Revocar la credencial Sandbox?",
+    "description": "La clave de API y los tokens de acceso generados con ella dejan de funcionar de inmediato. Esta acción no se puede deshacer.",
+    "confirm": "Revocar clave"
+  },
+  "secret": {
+    "title": "Guarde su clave de API Sandbox",
+    "warning": "Esta es la única vez que se muestra la clave de API. Cópiela ahora y guárdela en un lugar seguro; no se puede recuperar después.",
+    "label": "Clave de API Sandbox",
+    "copy": "Copiar",
+    "copied": "Clave de API copiada al portapapeles",
+    "copyFailed": "No se pudo copiar. Seleccione la clave y cópiela manualmente.",
+    "acknowledge": "Ya guardé esta clave de API",
+    "done": "Listo"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "title": "Schedule Shifts",
+  "subtitle": "Build assigned shifts for {{clientName}}.",
+  "subtitleFallback": "Client",
+  "backToClients": "Back to Clients",
+  "loadingCalendar": "Loading calendar…",
+  "pastShift": {
+    "cancelTooltip": "Cannot cancel shift on a past date.",
+    "editMessage": "Past shifts cannot be edited."
+  },
+  "toast": {
+    "cancelMissingSchedule": "Unable to cancel this shift. Schedule reference is missing.",
+    "shiftCancelled": "Shift cancelled",
+    "shiftsCancelled": "{{count}} shifts cancelled",
+    "shiftUpdated": "Shift updated",
+    "scheduleUpdated": "Schedule updated"
+  },
+  "common": {
+    "unassigned": "Unassigned",
+    "loading": "Loading…",
+    "emDash": "—",
+    "standardVisit": "Standard visit",
+    "twoToOneCare": "2-to-1 care",
+    "scheduled": "Scheduled",
+    "nextDaySuffix": "(next day)"
+  },
+  "comingSoon": {
+    "title": "Coming soon",
+    "message": "Creating schedule shifts is coming soon."
+  },
+  "drawer": {
+    "title": "New Schedule",
+    "client": "Client",
+    "selectedClient": "Selected client",
+    "loadingClients": "Loading clients…",
+    "selectClient": "Select client",
+    "assignedDsps": "Assigned DSPs",
+    "assignedDsp": "Assigned DSP",
+    "selectClientHint": "Select a client above to choose which DSP will work these scheduled visits.",
+    "loadingDsps": "Loading DSPs…",
+    "noDsps": "No DSPs are assigned to this client. Assign DSPs in Client Management, then return here.",
+    "twoToOneHint": "2-to-1 care is enabled — pick primary (1st clock-in) and secondary DSP.",
+    "singleDspHint": "Scheduled visits will be created for the DSP you select below.",
+    "startTime": "Start time",
+    "endTime": "End time",
+    "notes": "Notes",
+    "notesPlaceholder": "Optional schedule notes",
+    "cancel": "Cancel",
+    "createSchedule": "Create schedule",
+    "toastSelectClient": "Select a client",
+    "toastSelectBothDsps": "Select primary and secondary DSPs",
+    "toastDspsDifferent": "Primary and secondary DSP must be different people",
+    "toastSelectDsp": "Select a DSP",
+    "toastSameStartEnd": "End time must differ from start time",
+    "endsNextDay": "Ends the next day (overnight shift)"
+  },
+  "modals": {
+    "shiftDetails": {
+      "title": "Shift Details",
+      "editShift": "Edit shift",
+      "cancelShift": "Cancel shift",
+      "client": "Client",
+      "date": "Date",
+      "time": "Time",
+      "service": "Service",
+      "notes": "Notes",
+      "dspAssignment": "DSP assignment"
+    },
+    "dailyShifts": {
+      "title": "Shifts for {{date}}",
+      "selectHint": "Select a shift to view details:",
+      "selectAll": "Select All",
+      "cancel": "Cancel"
+    },
+    "cancelConfirm": {
+      "title": "Cancel scheduled shift?",
+      "description": "This will cancel the shift for this date. The time slot will become available for scheduling again.",
+      "descriptionMultiple": "This will cancel {{count}} selected shifts. Their time slots will become available for scheduling again.",
+      "confirm": "Cancel shift",
+      "keep": "Keep shift"
+    }
+  },
+  "dspSlotPicker": {
+    "primaryDsp": "Primary DSP (1st)",
+    "secondaryDsp": "Secondary DSP (2nd)",
+    "selectDsp": "Select DSP",
+    "swapOrder": "Swap primary / secondary order"
+  },
+  "formPanel": {
+    "saveChanges": "Save changes",
+    "cancelEdit": "Cancel edit",
+    "editSchedule": "Edit Schedule",
+    "editScope": "Edit scope",
+    "thisShiftOnly": "This shift only",
+    "allShiftsInSeries": "All shifts in series",
+    "shiftDate": "Shift date",
+    "seriesChangesHint": "Changes apply to this recurring schedule and future shifts.",
+    "loadingScheduleDetails": "Loading schedule details…"
+  },
+  "daySidebar": {
+    "viewDetails": "View details",
+    "openClientCalendar": "Open client calendar",
+    "selectScope": "Select a client or DSP to load scheduled shifts on the calendar.",
+    "selectDay": "Select a day to view shift details.",
+    "pastDateViewOnly": "Past date — view only. New schedules cannot be created for this day.",
+    "dailySummary": "Daily Summary",
+    "visits": "Visits",
+    "totalHours": "Total hours",
+    "noShifts": "No shifts this day.",
+    "shifts": "Shifts"
+  },
+  "calendarToolbar": {
+    "today": "Today",
+    "month": "Month",
+    "year": "Year",
+    "previous": "Previous",
+    "next": "Next",
+    "moreCount": "+{{count}} more",
+    "noShiftsInRange": "No scheduled shifts in this range.",
+    "views": {
+      "month": "Month",
+      "week": "Week",
+      "list": "List"
+    },
+    "months": {
+      "0": "January",
+      "1": "February",
+      "2": "March",
+      "3": "April",
+      "4": "May",
+      "5": "June",
+      "6": "July",
+      "7": "August",
+      "8": "September",
+      "9": "October",
+      "10": "November",
+      "11": "December"
+    },
+    "weekdays": {
+      "sun": "Sun",
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat"
+    }
+  }
+}

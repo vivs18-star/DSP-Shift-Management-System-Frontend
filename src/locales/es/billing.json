@@ -1,0 +1,87 @@
+{
+  "title": "Facturación",
+  "reportTitle": "Informe listo para facturar",
+  "filters": {
+    "dspOptional": "DSP (opcional)",
+    "clientOptional": "Cliente (opcional)",
+    "select": "Seleccionar",
+    "allDsp": "Todos los DSP",
+    "allClients": "Todos los clientes",
+    "startDatePlaceholder": "Fecha de inicio (MM/DD/AAAA)",
+    "endDatePlaceholder": "Fecha de fin (MM/DD/AAAA)",
+    "resetTooltip": "Restablecer filtros"
+  },
+  "buttons": {
+    "running": "Ejecutando...",
+    "runReport": "Ejecutar informe",
+    "exporting": "Exportando...",
+    "exportCsv": "Exportar CSV de revisión",
+    "exportReviewCsv": "Exportar CSV de revisión",
+    "exportIntegrationCsv": "Exportar CSV de {{name}}",
+    "confirmExport": "Confirmar exportación"
+  },
+  "columns": {
+    "dspName": "Nombre del DSP",
+    "clientName": "Nombre del cliente",
+    "shiftStartDate": "Fecha de inicio del turno",
+    "geoIn": "Entrada geográfica",
+    "geoOut": "Salida geográfica",
+    "clockInTime": "Hora de entrada",
+    "clockOutTime": "Hora de salida",
+    "totalTime": "Tiempo total",
+    "notes": "Notas",
+    "billingStatus": "Estado de facturación"
+  },
+  "status": {
+    "exported": "Exportado",
+    "exportedCount": "({{count}}x)",
+    "readyToBill": "Listo para facturar",
+    "notReady": "No listo"
+  },
+  "excludeFlagged": {
+    "label": "Exportar todo excepto lo marcado"
+  },
+  "feedback": {
+    "excludedCount": "Se excluyeron {{count}} hoja(s) de tiempo marcada(s) de la exportación."
+  },
+  "notReadyModal": {
+    "title": "Hojas de tiempo no listas para facturar",
+    "description": "{{count}} hoja(s) de tiempo seleccionada(s) no están listas para facturar y {{valid}} sí lo están. Corrija las hojas marcadas o exporte solo las válidas.",
+    "exportValid": "Exportar {{count}} hoja(s) válida(s)"
+  },
+  "notAvailable": "N/D",
+  "errors": {
+    "noViewPermission": "No tiene permiso para ver informes de facturación",
+    "startDateRequired": "La fecha de inicio es obligatoria",
+    "endDateRequired": "La fecha de fin es obligatoria",
+    "noExportPermission": "No tiene permiso para exportar informes de facturación",
+    "noTimesheetsSelected": "Seleccione al menos una hoja de tiempo para exportar",
+    "noExportableRows": "No se encontraron filas exportables.",
+    "exportFailed": "No se pudo exportar el informe de facturación",
+    "integrationExportFailed": "No se pudo exportar el CSV de integración"
+  },
+  "toast": {
+    "exportSuccess": "Informe de facturación exportado correctamente",
+    "integrationExportSuccess": "Se exportaron {{count}} registro(s) de {{name}}.",
+    "integrationExportPartial": "Se exportaron {{count}} registro(s) de {{name}}. Se omitieron {{omitted}} porque falta la clasificación."
+  },
+  "reExportModal": {
+    "title": "Confirmar reexportación",
+    "description": "Las hojas de tiempo a continuación ya se exportaron; confirme que desea exportarlas de nuevo.",
+    "lastExported": "Última: {{date}}",
+    "previouslyExported": "Exportado previamente"
+  },
+  "exportColumns": {
+    "dspName": "Nombre del DSP",
+    "clientName": "Nombre del cliente",
+    "shiftStartDate": "Fecha de inicio del turno",
+    "geoIn": "Entrada geográfica",
+    "geoOut": "Salida geográfica",
+    "clockInTime": "Hora de entrada",
+    "clockOutTime": "Hora de salida",
+    "totalTime": "Tiempo total",
+    "notes": "Notas"
+  },
+  "selectedCount_one": "{{count}} hoja de tiempo seleccionada",
+  "selectedCount_other": "{{count}} hojas de tiempo seleccionadas"
+}

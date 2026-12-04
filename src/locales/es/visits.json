@@ -1,0 +1,15 @@
+{
+  "search": "Buscar",
+  "columns": {
+    "patient": "Paciente",
+    "careGiver": "Cuidador",
+    "startTime": "Hora de inicio",
+    "endTime": "Hora de fin",
+    "submittedAt": "Enviado el",
+    "address": "Dirección",
+    "status": "Estado",
+    "docs": "Documentos"
+  },
+  "docsIncomplete": "Incompleto",
+  "docsComplete": "Completo"
+}

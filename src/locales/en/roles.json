@@ -1,0 +1,273 @@
+{
+  "rolesTitle": "Roles",
+  "addRole": "+ Add Role",
+  "roleNamePlaceholder": "Role Name",
+  "categories": {
+    "employee": "Employee",
+    "employeeHint": "Internal staff",
+    "nonEmployee": "Non-Employee",
+    "nonEmployeeHint": "External users",
+    "systemRoles": "System Roles",
+    "employeeRoles": "Employee Roles",
+    "nonEmployeeRoles": "Non Employee Roles"
+  },
+  "noRolesYet": "No roles yet",
+  "permissionsTitle": "{{name}} Permissions",
+  "changeCategory": "Change Category",
+  "editRoleNameAria": "Edit role name",
+  "moduleColumn": "Module",
+  "roleTagsLabel": "Role tags (optional)",
+  "roleTagsHint": "Users with this role inherit these tags until an assignment expires.",
+  "selectRolePrompt": "Select a role to view and configure permissions",
+  "saveChanges": "✓ Save Changes",
+  "saving": "Saving...",
+  "deleteRoleAria": "Delete {{name}}",
+  "deleteTitle": "Delete Role",
+  "deleteDescription": "Are you sure you want to delete the role \"{{name}}\"? This action cannot be undone.",
+  "actions": {
+    "canAccess": "Access",
+    "canView": "View",
+    "canCreate": "Create",
+    "canEdit": "Edit",
+    "canDelete": "Delete"
+  },
+  "permissionTooltips": {
+    "title": "{{module}}: {{action}}",
+    "accessRequiredTitle": "Enable Access first",
+    "accessRequiredBody": "Turn on Access for {{module}} before you can select {{action}} or other permissions for this module.",
+    "accessRequiredAria": "{{module}} {{action}} — enable Access first",
+    "descriptions": {
+      "canAccess": "Grant access to {{module}}. Nested permissions can only be selected when Access is enabled. {{moduleDescription}}",
+      "canView": "View and access {{module}}. {{moduleDescription}}",
+      "canCreate": "Create new records in {{module}}. {{moduleDescription}}",
+      "canEdit": "Update existing records in {{module}}. {{moduleDescription}}",
+      "canDelete": "Remove or deactivate records in {{module}}. {{moduleDescription}}",
+      "notApplicable": "This permission is not used in {{module}}."
+    },
+    "labels": {
+      "CLIENT_HOURS": {
+        "canView": "View balance & history",
+        "canCreate": "Add hours",
+        "canEdit": "Set hours & date of service",
+        "canDelete": "Remove / reset hours"
+      },
+      "AUDIT_LOGS": {
+        "canView": "View logs",
+        "canCreate": "Not applicable",
+        "canEdit": "Not applicable",
+        "canDelete": "Not applicable"
+      },
+      "DASHBOARD": {
+        "canView": "View dashboard",
+        "canCreate": "Not applicable",
+        "canEdit": "Not applicable",
+        "canDelete": "Not applicable"
+      },
+      "FORMS": {
+        "canView": "View assigned forms",
+        "canCreate": "Submit forms",
+        "canEdit": "Save drafts & update in-progress forms",
+        "canDelete": "Not applicable"
+      },
+      "FORM_BUILDER": {
+        "canView": "View templates & folders",
+        "canCreate": "Create templates & folders",
+        "canEdit": "Edit / publish templates",
+        "canDelete": "Delete templates & folders"
+      },
+      "BILLING": {
+        "canView": "View timesheets & billing exports",
+        "canCreate": "Create billing exports",
+        "canEdit": "Approve completed visits",
+        "canDelete": "Not applicable"
+      },
+      "ACTION_CENTER": {
+        "canView": "View exceptions",
+        "canCreate": "Not applicable",
+        "canEdit": "Acknowledge / resolve exceptions",
+        "canDelete": "Not applicable"
+      },
+      "AI_ASSIST": {
+        "canView": "View AI Assist dashboard, review queue, and client-note summaries",
+        "canCreate": "Not applicable",
+        "canEdit": "Review & action AI suggestions",
+        "canDelete": "Not applicable"
+      },
+      "AI_ANALYTICS": {
+        "canView": "Open AI Analytics and ask operational questions",
+        "canCreate": "Not applicable",
+        "canEdit": "Not applicable",
+        "canDelete": "Not applicable"
+      },
+      "SUPPORT_TICKETS": {
+        "canView": "View technical support tickets",
+        "canCreate": "Create tickets & upload attachments",
+        "canEdit": "Assign, reply, and update tickets",
+        "canDelete": "Not applicable"
+      },
+      "CERTIFICATIONS_LICENSES": {
+        "canView": "View certificates & licenses",
+        "canCreate": "Add certificates & licenses",
+        "canEdit": "Update certificates & licenses",
+        "canDelete": "Delete certificates & licenses"
+      },
+      "CONTINUING_EDUCATION": {
+        "canView": "View training progress & logs",
+        "canCreate": "Log training units / hours",
+        "canEdit": "Update training details",
+        "canDelete": "Delete training logs"
+      }
+    }
+  },
+  "messages": {
+    "loadFailed": "Failed to load roles",
+    "saveSuccess": "Permissions and role tags saved successfully",
+    "saveFailed": "Failed to save changes",
+    "roleNameRequired": "Please provide a role name",
+    "roleCreated": "Role created successfully",
+    "roleCreateFailed": "Failed to create role",
+    "systemRoleDeleteBlocked": "System roles cannot be deleted",
+    "roleDeleted": "Role deleted successfully",
+    "roleDeleteFailed": "Failed to delete role",
+    "categoryUpdated": "Category updated successfully",
+    "categoryUpdateFailed": "Failed to update category",
+    "roleNameUpdated": "Role name updated successfully",
+    "roleNameUpdateFailed": "Failed to update role name",
+    "roleNameDuplicate": "Role name already in use",
+    "superAdminImmutable": "SuperAdmin has full access to all modules. Permissions cannot be changed.",
+    "systemRoleImmutable": "{{name}} is a system role with full access. Permissions cannot be changed.",
+    "noEditPermission": "You do not have permission to modify {{name}} permissions.",
+    "cannotEditOwnRole": "You cannot change permissions for your own role. Ask a SuperAdmin if updates are needed.",
+    "configurePermissions": "Configure access permissions for the {{name}} role. Note: changing which role a user has is always SuperAdmin-only (All Users → Edit User), regardless of Users module settings here."
+  },
+  "modules": {
+    "DASHBOARD": {
+      "label": "Dashboard",
+      "description": "Overview of agency statistics, metrics, and key performance indicators."
+    },
+    "CLIENTS": {
+      "label": "Clients",
+      "description": "Manage client profiles, contact info, and intake details."
+    },
+    "CLIENT_HOURS": {
+      "label": "Client Available Hours",
+      "description": "Track, allocate, and monitor care hours for clients."
+    },
+    "CARE_COORDINATORS": {
+      "label": "Care Coordinators",
+      "description": "Manage Care Coordinator staff profiles, details, and permissions."
+    },
+    "DSP_MANAGEMENT": {
+      "label": "DSPs",
+      "description": "Manage Direct Support Professionals roster, details, and assignments."
+    },
+    "CERTIFICATIONS_LICENSES": {
+      "label": "Certifications & Licenses",
+      "description": "Track, verify, and monitor professional credentials of the agency staff."
+    },
+    "CONTINUING_EDUCATION": {
+      "label": "Continuing Education",
+      "description": "Monitor staff training progress, hours, and continuing education logs."
+    },
+    "USERS": {
+      "label": "Users",
+      "description": "Manage system user accounts, login credentials, and user status."
+    },
+    "GROUPS": {
+      "label": "Groups",
+      "description": "Organize DSPs and Clients into collaborative service teams and groups."
+    },
+    "WORK": {
+      "label": "Work",
+      "description": "Manage shifts, visits, scheduling, and electronic visit verification."
+    },
+    "SHIFT_SCHEDULING": {
+      "label": "Shift Scheduling",
+      "description": "Create recurring shift schedules, calendar visibility, and ordered 2-to-1 DSP slots."
+    },
+    "DSP_AVAILABILITY": {
+      "label": "DSP Availability",
+      "description": "Configure weekly DSP availability windows and custom date-range rules for scheduling."
+    },
+    "BLACKOUT_TIMES": {
+      "label": "Blackout Times",
+      "description": "Create clock-in blackout windows by client, county, city, or school, and review exception requests."
+    },
+    "ACTION_CENTER": {
+      "label": "Action Center",
+      "description": "Review, resolve, and manage system-generated shift exceptions and alerts."
+    },
+    "AI_ASSIST": {
+      "label": "AI Assist",
+      "description": "Review AI-generated shift summaries, suggestions, and the admin review queue."
+    },
+    "AI_ANALYTICS": {
+      "label": "AI Analytics",
+      "description": "Ask natural-language questions about agency operations, staffing, and compliance metrics."
+    },
+    "SUPPORT_TICKETS": {
+      "label": "Technical Support",
+      "description": "Create, assign, and resolve technical support requests from the admin portal."
+    },
+    "MESSAGES": {
+      "label": "Chat",
+      "description": "Send and receive internal team chat messages."
+    },
+    "ALERTS": {
+      "label": "Alerts",
+      "description": "Monitor and action system notifications, alerts, and reminders."
+    },
+    "EMAIL_ALERTS": {
+      "label": "Email Alert System",
+      "description": "Configure automated email template dispatches and schedules."
+    },
+    "FILES": {
+      "label": "Files",
+      "description": "Upload, organize, and manage documents and media files."
+    },
+    "WORKFLOWS": {
+      "label": "Workflows",
+      "description": "Build, automate, and trigger agency operations workflows."
+    },
+    "FORMS": {
+      "label": "Forms",
+      "description": "View assigned forms, save drafts, and submit completed forms."
+    },
+    "FORM_BUILDER": {
+      "label": "Forms Builder",
+      "description": "Design, version, and manage custom form templates and folders."
+    },
+    "REPORTS": {
+      "label": "Reports",
+      "description": "Generate and export financial, scheduling, and compliance reports."
+    },
+    "BILLING": {
+      "label": "Billing",
+      "description": "Manage billing records, export timesheets, and approve completed visits."
+    },
+    "AUDIT_LOGS": {
+      "label": "Audit Logs",
+      "description": "Review system access logs, change history, and activity trails."
+    },
+    "ANNOUNCEMENTS": {
+      "label": "Announcements",
+      "description": "Create and manage organization announcements for users, roles, and groups."
+    },
+    "EVENTS": {
+      "label": "Events",
+      "description": "Create and manage calendar events for yourself or targeted users, roles, and groups."
+    },
+    "RELEASE_UPDATES": {
+      "label": "Releases",
+      "description": "Publish and manage product release notes and update announcements."
+    },
+    "TRAINING_HUB": {
+      "label": "Training Hub",
+      "description": "Create, publish, and archive training videos, SOPs, and self-guided learning content."
+    },
+    "SETTINGS": {
+      "label": "Settings",
+      "description": "Configure global agency preferences and system-wide settings."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "search": "Поиск",
+  "columns": {
+    "patient": "Клиент",
+    "careGiver": "Специалист по уходу",
+    "startTime": "Время начала",
+    "endTime": "Время окончания",
+    "submittedAt": "Отправлено",
+    "address": "Адрес",
+    "status": "Статус",
+    "docs": "Документы"
+  },
+  "docsIncomplete": "Не заполнены",
+  "docsComplete": "Заполнены"
+}

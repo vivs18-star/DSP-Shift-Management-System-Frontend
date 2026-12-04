@@ -1,0 +1,79 @@
+{
+  "title": "Review Queue",
+  "subtitle": "Items waiting for a human decision. Approve, reject or assign each one.",
+  "filters": {
+    "search": "Search by title or summary...",
+    "statusPlaceholder": "Status",
+    "allStatuses": "All statuses",
+    "assigneePlaceholder": "Assignee",
+    "allAssignees": "All assignees",
+    "itemType": "Item type",
+    "dateFrom": "From",
+    "dateTo": "To",
+    "clear": "Clear filters"
+  },
+  "status": {
+    "PENDING": "Pending",
+    "IN_REVIEW": "In review",
+    "APPROVED": "Approved",
+    "REJECTED": "Rejected"
+  },
+  "columns": {
+    "item": "Item",
+    "type": "Type",
+    "status": "Status",
+    "assignee": "Assignee",
+    "created": "Created",
+    "actions": "Actions"
+  },
+  "unassigned": "Unassigned",
+  "untitled": "Untitled item",
+  "view": "View",
+  "empty": "No review items match these filters.",
+  "loadError": "Could not load the review queue.",
+  "retry": "Retry",
+  "detail": {
+    "back": "Back to Review Queue",
+    "notFound": "This review item could not be found.",
+    "overview": "Overview",
+    "payload": "Item payload",
+    "noPayload": "No payload was submitted with this item.",
+    "history": "Decision history",
+    "noHistory": "No decisions recorded yet.",
+    "type": "Type",
+    "status": "Status",
+    "priority": "Priority",
+    "assignee": "Assignee",
+    "submittedBy": "Submitted by",
+    "createdAt": "Created",
+    "updatedAt": "Updated",
+    "decidedBy": "Decided by",
+    "decidedAt": "Decided",
+    "decisionNotes": "Decision notes",
+    "finalNotice": "A final decision has been recorded for this item."
+  },
+  "actions": {
+    "title": "Reviewer actions",
+    "approve": "Approve",
+    "reject": "Reject",
+    "assign": "Assign"
+  },
+  "decision": {
+    "approveTitle": "Approve item",
+    "rejectTitle": "Reject item",
+    "assignTitle": "Assign reviewer",
+    "notesLabel": "Decision notes",
+    "notesPlaceholder": "Explain your decision...",
+    "notesRequiredHint": "Notes are required when rejecting.",
+    "assigneeLabel": "Reviewer",
+    "assigneePlaceholder": "Choose a reviewer",
+    "loadingAssignees": "Loading reviewers...",
+    "assigneesError": "Could not load reviewers.",
+    "cancel": "Cancel",
+    "submit": "Confirm",
+    "approved": "Item approved.",
+    "rejected": "Item rejected.",
+    "assigned": "Item assigned.",
+    "failed": "Could not save the decision. Please try again."
+  }
+}

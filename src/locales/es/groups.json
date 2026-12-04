@@ -1,0 +1,41 @@
+{
+  "createGroup": "Crear grupo",
+  "editGroup": "Editar grupo",
+  "createNewGroup": "Crear nuevo grupo",
+  "updateGroup": "Actualizar grupo",
+  "searchGroups": "Buscar grupos...",
+  "allStatus": "Todos los estados",
+  "statusActive": "Activo",
+  "statusInactive": "Inactivo",
+  "deleteTitle": "Eliminar grupo",
+  "deleteDescription": "¿Está seguro de que desea eliminar este grupo? Esta acción no se puede deshacer.",
+  "columns": {
+    "groupName": "Nombre del grupo",
+    "description": "Descripción",
+    "members": "Miembros",
+    "status": "Estado"
+  },
+  "tooltips": {
+    "edit": "Editar grupo",
+    "delete": "Eliminar grupo"
+  },
+  "form": {
+    "groupName": "Nombre del grupo",
+    "groupNamePlaceholder": "ej., RRHH, Cuidado, Programación, Cumplimiento",
+    "description": "Descripción",
+    "descriptionPlaceholder": "Describa el propósito de este grupo",
+    "status": "Estado",
+    "searchMembers": "Buscar usuarios por nombre o correo",
+    "membersCountLabel": "Miembros ({{count}})",
+    "membersMin": "Se requieren al menos dos miembros",
+    "loadingUsers": "Cargando usuarios...",
+    "noUsersFound": "No se encontraron usuarios"
+  },
+  "grid": {
+    "emptyTitle": "No se encontraron grupos",
+    "emptyDescription": "Intente ajustar sus filtros o cree un nuevo grupo",
+    "moreMembers": "+{{count}} más",
+    "membersCount_one": "{{count}} miembro",
+    "membersCount_other": "{{count}} miembros"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "intro": "Elija notas de turno, comentarios de metas, subchats del Action Center etiquetados o cualquier combinación. La IA combina su selección en un resumen por periodo.",
+  "filters": {
+    "include": "Incluir en el resumen",
+    "includeShifts": "Resumir turnos",
+    "includeGoals": "Resumir metas",
+    "includeChats": "Resumir chats",
+    "includeHint": "Seleccione uno o más. Los subchats deben estar etiquetados con el cliente; si elige DSP específicos, solo se incluyen subchats también etiquetados con esos DSP.",
+    "client": "Cliente",
+    "selectClient": "Seleccione un cliente",
+    "dsp": "DSP",
+    "selectDsp": "Todos los DSP",
+    "allDsp": "Todos los DSP",
+    "dateRange": "Rango de fechas",
+    "datePlaceholder": "MM/DD/AAAA",
+    "sinceLastCall": "Desde la última llamada al cliente",
+    "sinceLastCallHint": "Establece las fechas desde la última llamada de relaciones con el cliente hasta hoy.",
+    "noLastCall": "Este cliente no tiene una llamada de relaciones registrada.",
+    "selectClientForLastCall": "Seleccione un cliente primero.",
+    "period": "Agrupación del resumen",
+    "detail": "Tipo de resumen",
+    "entireRange": "Resumir todo el rango seleccionado",
+    "entireRangeHint": "Ignora la agrupación y genera un solo resumen para todas las fechas seleccionadas, siguiendo el tipo de resumen.",
+    "select": "Seleccionar"
+  },
+  "period": {
+    "weekly": "Resumen semanal",
+    "monthly": "Resumen mensual",
+    "daily": "Resumen diario",
+    "shift": "Resumen por turno"
+  },
+  "detail": {
+    "quick": "Rápido (2–3 oraciones)",
+    "detailed": "Detallado (3–5 oraciones)",
+    "full": "Completo (combinar todas las notas)"
+  },
+  "buttons": {
+    "summarize": "Resumir todas las notas",
+    "summarizing": "Resumiendo…",
+    "copy": "Copiar",
+    "copied": "Copiado"
+  },
+  "errors": {
+    "clientRequired": "Seleccione un cliente.",
+    "startDateRequired": "Seleccione una fecha de inicio.",
+    "endDateRequired": "Seleccione una fecha de fin.",
+    "endBeforeStart": "La fecha de fin debe ser igual o posterior a la de inicio.",
+    "rangeTooLong": "El rango de fechas no puede superar 90 días.",
+    "sourceRequired": "Seleccione al menos Resumir turnos, Resumir metas o Resumir chats.",
+    "generic": "No se pudo generar el resumen. Inténtelo de nuevo."
+  },
+  "empty": "No se encontraron notas con estos filtros.",
+  "permissionDenied": "No tiene permiso para resumir notas de clientes.",
+  "shiftsCount_one": "{{count}} turno",
+  "shiftsCount_other": "{{count}} turnos"
+}

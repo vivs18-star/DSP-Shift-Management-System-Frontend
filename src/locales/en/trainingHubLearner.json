@@ -1,0 +1,86 @@
+{
+  "title": "Training Hub",
+  "subtitle": "Find videos, self-guided practice, SOPs, and quick resources in one place.",
+  "searchPlaceholder": "Search trainings, guides, videos…",
+  "filters": {
+    "all": "All",
+    "allCategories": "All categories",
+    "category": "Category",
+    "type": "Content type",
+    "VIDEO": "Videos",
+    "SELF_GUIDED": "Self-Guided",
+    "SOP_GUIDE": "SOPs & Guides",
+    "QUICK_RESOURCE": "Quick Resources"
+  },
+  "categoryCards": {
+    "VIDEO": "Watch training videos on key topics and platform features.",
+    "SELF_GUIDED": "Access interactive learning modules at your own pace.",
+    "SOP_GUIDE": "View step-by-step documents, checklists, and guides.",
+    "QUICK_RESOURCE": "Find helpful quick links, templates, and tools."
+  },
+  "welcome": {
+    "eyebrow": "Welcome back, {{name}}!",
+    "headline": "Your Growth, Our Support",
+    "body": "Explore trainings, guides, and resources designed to help you deliver the best care.",
+    "nameFallback": "there"
+  },
+  "sections": {
+    "videos": "Videos",
+    "selfGuided": "Self-Guided Training",
+    "sops": "SOPs & Guides",
+    "quickResources": "Quick Resources",
+    "continueLearning": "Continue Learning",
+    "continueWatching": "Continue Watching",
+    "recentlyViewed": "Recently Viewed",
+    "recent": "Recently Updated",
+    "support": "FAQ / Support"
+  },
+  "continueLearning": {
+    "percentCompleted": "{{percent}}% Completed",
+    "empty": "No self-guided training to continue yet."
+  },
+  "continueWatching": {
+    "title": "Continue watching"
+  },
+  "recentlyViewed": {
+    "empty": "No recently viewed training yet."
+  },
+  "meta": {
+    "category": "Category",
+    "duration": "Duration",
+    "audience": "Audience",
+    "owner": "Owner",
+    "updated": "Updated",
+    "format": "Format"
+  },
+  "actions": {
+    "watch": "Watch",
+    "open": "Open",
+    "download": "Download",
+    "start": "Start",
+    "continue": "Continue",
+    "continueWatching": "Continue watching",
+    "viewAll": "View All",
+    "showLess": "Show Less",
+    "backToHub": "Back to Training Hub",
+    "openSupport": "Open Help Chat",
+    "viewFaq": "View FAQ",
+    "contactSupport": "Contact Support",
+    "myTickets": "My Tickets",
+    "retry": "Try again"
+  },
+  "support": {
+    "title": "Still have questions?",
+    "body": "If training content does not solve your issue, reach support from here.",
+    "bannerBody": "Find answers in our FAQ or reach out directly to the support team.",
+    "unavailableTitle": "Content unavailable",
+    "unavailableBody": "This training item is not available. Contact support if you still need help."
+  },
+  "loadError": {
+    "title": "Training Hub could not load",
+    "body": "Something went wrong while showing your training. Try again, or contact support if it keeps happening.",
+    "catalog": "Training content could not be loaded right now."
+  },
+  "empty": "No published training content matches your filters.",
+  "minutes": "{{count}} min"
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Certificaciones y licencias",
+  "description": "Agregue registros de certificaciones y licencias por DSP con seguimiento de vencimiento.",
+  "addNew": "Agregar nuevo",
+  "search": "Buscar por DSP o descripción",
+  "loading": "Cargando...",
+  "download": "Descargar",
+  "notUploaded": "No cargado",
+  "noRecords": "No se encontraron registros.",
+  "certificationCount_one": "{{count}} certificación",
+  "certificationCount_other": "{{count}} certificaciones",
+  "expandDsp": "Expandir certificaciones",
+  "collapseDsp": "Contraer certificaciones",
+  "columns": {
+    "dsp": "DSP",
+    "certifications": "Certificaciones",
+    "submissionDate": "Fecha de envío",
+    "description": "Descripción",
+    "expirationDate": "Fecha de vencimiento",
+    "document": "Documento",
+    "action": "Acción"
+  },
+  "addTitle": "Agregar certificación/licencia",
+  "editTitle": "Editar certificación/licencia",
+  "deleteTitle": "Eliminar certificación/licencia",
+  "deleteDescription": "¿Está seguro de que desea eliminar esta fila?",
+  "form": {
+    "dsp": "DSP",
+    "selectDsp": "Seleccionar DSP",
+    "submissionDate": "Fecha de envío",
+    "description": "Descripción",
+    "descriptionPlaceholder": "Ingrese detalles...",
+    "expirationDate": "Fecha de vencimiento",
+    "datePlaceholder": "MM/DD/AAAA",
+    "remove": "Eliminar",
+    "unnamedDsp": "DSP sin nombre",
+    "supportingDocument": "Documento de respaldo",
+    "dragDrop": "Arrastre y suelte un archivo aquí, o",
+    "chooseFile": "elija un archivo",
+    "acceptedFormats": "Aceptados: PDF, DOC/DOCX, imágenes",
+    "downloadExisting": "Descargar archivo existente",
+    "uploadToReplace": "Cargue un archivo para reemplazarlo."
+  },
+  "tooltips": {
+    "edit": "Editar",
+    "delete": "Eliminar"
+  }
+}

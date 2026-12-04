@@ -1,0 +1,671 @@
+{
+  "loading": "Loading…",
+  "loadingBuilder": "Loading workflow builder...",
+  "createFlow": "Create Flow",
+  "empty": {
+    "title": "No workflows yet",
+    "description": "Automate your processes by creating your first workflow."
+  },
+  "deleteTitle": "Delete workflow",
+  "deleteDescription": "Are you sure you want to delete this workflow? This cannot be undone.",
+  "deleteFailed": "Failed to delete workflow. Please try again.",
+  "badge": {
+    "informationLeavingOrg": "Information Leaving Org"
+  },
+  "columns": {
+    "workflowName": "Workflow Name",
+    "targetObject": "Target Object",
+    "triggerType": "Trigger Type",
+    "status": "Status",
+    "lastModified": "Last Modified",
+    "actions": "Actions"
+  },
+  "status": {
+    "ACTIVE": "Active",
+    "DRAFT": "Draft",
+    "INACTIVE": "Inactive"
+  },
+  "tooltips": {
+    "editWorkflow": "Edit Workflow",
+    "executionHistory": "Execution History",
+    "deleteWorkflow": "Delete Workflow"
+  },
+  "filters": {
+    "searchPlaceholder": "Search workflows...",
+    "allStatuses": "All Statuses",
+    "allObjects": "All Objects",
+    "allTriggers": "All Triggers",
+    "statusDraft": "Draft",
+    "statusActive": "Active",
+    "statusInactive": "Inactive"
+  },
+  "targets": {
+    "VISIT": "Shift",
+    "USER": "DSP",
+    "PATIENT": "Client",
+    "CARE_COORDINATOR": "Care Coordinator",
+    "GROUP": "Group",
+    "FORM_TEMPLATE": "Form Template",
+    "FORM_SUBMISSION": "Form Submission",
+    "CARE_PLAN": "Care Supports",
+    "SHIFT": "Shift Event",
+    "SHIFT_DOCUMENTATION": "Shift Documentation",
+    "AI_SUGGESTION": "AI Suggestion",
+    "TASK": "Task",
+    "ALERT": "Alert"
+  },
+  "triggers": {
+    "CREATION": "On Creation",
+    "UPDATE": "On Update",
+    "DELETION": "On Deletion",
+    "STATUS_CHANGE": "On Status Change",
+    "FIELD_UPDATE": "On Any Field Updated",
+    "DRAFT": "On Draft",
+    "PUBLISHED": "On Published",
+    "SUBMITTED": "On Submitted",
+    "ACTIVATED": "On Activated",
+    "STARTED": "On Started",
+    "ENDED": "On Ended",
+    "INCOMPLETE": "On Incomplete",
+    "COMPLETED": "On Completed",
+    "GENERATED": "On Generated",
+    "UNRESOLVED": "On Unresolved",
+    "APPROVED": "On Approved",
+    "REJECTED": "On Rejected"
+  },
+  "recipients": {
+    "label": "Recipients",
+    "selectAtLeastOne": "Select at least one recipient.",
+    "hintAllUsers": "All Users sends to everyone unless you pick specific users below.",
+    "hintRoles": "Select one or more roles. Optional: pick specific users per role.",
+    "placeholder": "Select recipients…",
+    "dspUsersOptional": "DSP users (optional)",
+    "adminUsersOptional": "Admin users (optional)",
+    "selectDspUsers": "Select DSP users…",
+    "selectAdminUsers": "Select Admin users…",
+    "allUsersMessage": "All active organization users in chat-eligible roles will receive this message.",
+    "roles": {
+      "ALL_USERS": "All Users",
+      "DSP": "DSP",
+      "ADMIN": "Admin",
+      "CARE_COORDINATOR": "Care Coordinator"
+    }
+  },
+  "assignForms": {
+    "assignToUserTypes": "Assign to user types",
+    "assignToUserTypesHint": "Select which user types should receive this form.",
+    "selectUserTypes": "Select user types…",
+    "assignToDsp": "Assign to DSP",
+    "assignToAdmin": "Assign to Admin",
+    "assignToCareCoordinator": "Assign to Care Coordinator",
+    "dspHint": "All DSP selects every DSP associated with the created client. Pick specific DSPs to override.",
+    "selectRole": "Select {{role}}…",
+    "allLabels": {
+      "DSP": "All DSP",
+      "ADMIN": "All Admin",
+      "CARE_COORDINATOR": "All Care Coordinators"
+    },
+    "roles": {
+      "DSP": "DSP",
+      "ADMIN": "Admin",
+      "CARE_COORDINATOR": "Care Coordinator"
+    }
+  },
+  "logs": {
+    "executionHistory": "Execution history",
+    "retryTitle": "Retry workflow run",
+    "retrySkipSteps": "This will skip {{count}} step(s) that already completed successfully and re-run from the failure point. Continue?",
+    "retryFullRun": "This will re-run the full workflow with the same trigger context as the failed run. Continue?",
+    "retry": "Retry",
+    "tabs": {
+      "all": "All",
+      "SUCCESS": "Success",
+      "FAILED": "Failed",
+      "SKIPPED": "Skipped",
+      "SCHEDULED": "Scheduled",
+      "WAITING": "Waiting",
+      "HALTED": "Halted"
+    },
+    "columns": {
+      "triggeredAt": "Triggered at",
+      "status": "Status",
+      "duration": "Duration",
+      "error": "Error"
+    },
+    "empty": "No execution logs yet for this workflow.",
+    "detail": {
+      "triggerContext": "Trigger context",
+      "stepTrace": "Step trace",
+      "rawJson": "Raw JSON",
+      "backToList": "Back to execution list",
+      "duration": "Duration",
+      "steps": "Steps",
+      "error": "Error",
+      "noStepResults": "No step results recorded.",
+      "triggerFallback": "Trigger",
+      "type": "Type",
+      "stepId": "Step ID",
+      "stepProperties": "Step properties",
+      "noMatchingStep": "No saved workflow step matches this run row (type {{type}}). Builder properties are not shown so values are not misleading. Use Output / detail when available.",
+      "outputDetail": "Output / detail",
+      "skippedPrevious": "Skipped (previous run)",
+      "scheduledFor": "Scheduled for {{when}}. The following steps will run when this job is due.",
+      "laterExecution": "later execution",
+      "branchStopped": "Branch stopped (condition)",
+      "template": "Template",
+      "resolvedOutput": "Resolved Output",
+      "retryFromHere": "Retry from here",
+      "retryFromHereTitle": "Retry from this step — resume workflow after completed steps are skipped",
+      "noTriggerContext": "No trigger context for this run.",
+      "copied": "Copied!",
+      "copy": "Copy",
+      "unknownUser": "Unknown user",
+      "unknownRole": "Unknown role",
+      "role": "Role",
+      "assign": "Assign",
+      "remove": "Remove",
+      "user": "User",
+      "changedFields": "Changed Fields",
+      "field": "Field",
+      "oldValue": "Old Value",
+      "newValue": "New Value",
+      "noData": "No data."
+    }
+  },
+  "builder": {
+    "loading": "Loading workflow…",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saving": "Saving…",
+    "saveAsDraft": "Save as Draft",
+    "saveChanges": "Save Changes",
+    "updating": "Updating…",
+    "deactivate": "Deactivate",
+    "activateFlow": "Activate Flow",
+    "executionHistory": "Execution History",
+    "closePanel": "Close panel",
+    "closeProperties": "Close properties",
+    "flowElements": "Flow Elements",
+    "properties": "Properties",
+    "selectStepHint": "Select a step on the canvas to view and edit its properties.",
+    "canvasMobileHint": "Tap a bottom port, then tap another port to connect. Drag a step card to move it.",
+    "releaseOnCanvas": "Release on canvas to place",
+    "removeStep": "Remove step",
+    "removeConnection": "Remove Connection",
+    "removeConnectionDescription": "Are you sure you want to remove this connection?",
+    "yesRemove": "Yes, Remove",
+    "noCancel": "No, Cancel",
+    "unsavedChanges": "Unsaved changes",
+    "unsavedDraftDescription": "You have unsaved changes. Save as draft to continue later, or discard to lose your edits.",
+    "unsavedDescription": "You have unsaved changes. Save to keep your edits, or discard to lose them.",
+    "continueEditing": "Continue Editing",
+    "discardChanges": "Discard Changes",
+    "outsideOrgTitle": "Outside Organization Alert",
+    "outsideOrgDescription": "You are about to send information outside of RG, are you sure?",
+    "yesProceed": "Yes, Proceed",
+    "defaultWorkflowName": "{{timestamp}} Workflow",
+    "variables": "Variables",
+    "noVariables": "No variables available for this target object.",
+    "noVariablesInline": "(No variables)",
+    "copyVariable": "Copy {{tag}}",
+    "nodes": {
+      "trigger": "Event Trigger",
+      "condition": "Field Condition",
+      "updateRecord": "Update Record",
+      "createNotification": "Create Alert",
+      "createActionItem": "Create Task",
+      "assignForms": "Assign Forms",
+      "sendMessage": "Send Message",
+      "assignGroup": "Assign to Group",
+      "schedule": "Scheduled Action"
+    },
+    "palette": {
+      "condition": "Evaluate a field condition",
+      "updateRecord": "Modify a record field",
+      "createNotification": "Send an alert to the assignee role",
+      "createActionItem": "Create Action Center task for user or group",
+      "assignForms": "Assign published forms on Client Creation",
+      "sendMessage": "Start a chat conversation with selected recipients",
+      "assignGroup": "Assign user to a group",
+      "schedule": "Delay or wait before next step",
+      "unavailableDeletion": "Unavailable for deletion workflows.",
+      "noUpdatableFields": "This object has no updatable fields.",
+      "assignFormsClientOnly": "Assign Forms is available only for Client Creation workflows."
+    },
+    "fields": {
+      "stepName": "Step Name",
+      "elementType": "Element Type",
+      "targetObject": "Target Object",
+      "triggerType": "Trigger Type",
+      "description": "Description",
+      "field": "Field",
+      "operator": "Operator",
+      "value": "Value",
+      "fieldToUpdate": "Field to Update",
+      "assignRelatedRecord": "Assign Related Record",
+      "newValue": "New Value",
+      "priority": "Priority",
+      "assignee": "Assignee",
+      "notifyUsers": "Notify users",
+      "notificationTemplate": "Notification Template",
+      "alertTitle": "Alert Title",
+      "alertMessage": "Alert Message",
+      "taskAction": "Task Action",
+      "group": "Group",
+      "assignUsers": "Assign users",
+      "taskType": "Task Type",
+      "requiresAdminVerification": "Requires Admin Verification",
+      "sendLifecycleNotifications": "Send Automatic Lifecycle Notifications",
+      "taskTitle": "Task Title",
+      "taskDetails": "Task Details",
+      "form": "Form",
+      "assignToAllDsps": "Assign to all associated DSPs",
+      "conversationName": "Conversation Name (Optional)",
+      "message": "Message",
+      "timing": "Timing",
+      "delayDuration": "Delay Duration",
+      "executeAt": "Execute At",
+      "repeatEveryMinutes": "Repeat every minutes",
+      "maxAttempts": "Max attempts",
+      "quietHoursStart": "Quiet hours start",
+      "quietHoursEnd": "Quiet hours end",
+      "repeatUntilResolved": "Repeat until resolved"
+    },
+    "placeholders": {
+      "enterStepName": "Enter step name…",
+      "selectObject": "Select object…",
+      "selectTrigger": "Select trigger…",
+      "addNotes": "Add notes or description…",
+      "selectField": "Select field…",
+      "selectOperator": "Select operator…",
+      "enterValue": "Enter value…",
+      "selectRelatedRecord": "Select related record…",
+      "selectValue": "Select value…",
+      "select": "Select…",
+      "enterNumber": "Enter number",
+      "enterNewValue": "Enter new value…",
+      "selectPriority": "Select priority…",
+      "selectAssignee": "Select assignee…",
+      "selectUsers": "Select one or more users…",
+      "optionalTemplate": "Optional: select a template",
+      "alertTitle": "Alert title",
+      "alertMessage": "Alert message body…",
+      "selectTaskAction": "Select task action…",
+      "selectTaskType": "Select task type…",
+      "taskTitle": "Task title",
+      "taskDetails": "Task description / details…",
+      "clientCreationOnly": "Available only for Client Creation",
+      "loadingForms": "Loading published forms...",
+      "selectForm": "Select form...",
+      "enterConversationName": "Enter conversation name…",
+      "enterMessage": "Enter message…",
+      "loadingGroups": "Loading groups...",
+      "selectGroup": "Select group...",
+      "selectTiming": "Select timing…",
+      "delayExample": "e.g. 30 minutes, 2 hours",
+      "noLimit": "No limit",
+      "selectDateTime": "Select date and time"
+    },
+    "hints": {
+      "notifyUsersEmpty": "Leave empty to notify everyone in this role (or the visit's DSP when applicable).",
+      "assignUsersEmpty": "Leave empty to assign to everyone in this role.",
+      "templateFilteredByCondition": "Templates are filtered by the upstream condition field assignment.",
+      "templateFilteredByTarget": "Templates are filtered by {{target}} assignments.",
+      "conversationNameEmpty": "Leave empty to use the workflow name as the conversation title.",
+      "assignFormsAllDsps": "Generic Form only. By default, all DSPs associated with the created client receive the form.",
+      "assignFormsUserTypes": "Generic Form only. Choose user types, then All or specific users for each type.",
+      "assignGroupDownstream": "A downstream Create Alert step will notify this group's members. DSP workflows can also add or remove the context user from the group.",
+      "executeAtTooSoon": "This execution time is now too soon. Choose a time at least {{minutes}} minutes after activation.",
+      "recurringReminders": "Recurring reminders reuse this schedule as a repeat loop with max attempts, quiet hours, and duplicate prevention."
+    },
+    "reminderStop": {
+      "stopCondition": "Stop reminders",
+      "stopField": "Stop when this field is filled out",
+      "stopAfterCount": "Stop after this many reminders",
+      "stopAt": "Stop at date/time",
+      "conditions": {
+        "NONE": "When resolved (default)",
+        "UNTIL_FIELD_FILLED": "Until a field is filled out",
+        "AFTER_N_TIMES": "After N times",
+        "AT_DATETIME": "At a date/time"
+      }
+    },
+    "tagOverrides": {
+      "templateTitle": "Tag template overrides",
+      "templateHint": "Recipients with a listed tag get that template instead. The first matching tag wins.",
+      "intervalTitle": "Tag frequency overrides",
+      "intervalHint": "Records with a listed tag repeat on that frequency instead. The first matching tag wins.",
+      "selectTag": "Select tag…",
+      "selectTemplate": "Select template…",
+      "repeatEveryMinutes": "Repeat every minutes",
+      "add": "+ Add tag override",
+      "remove": "Remove"
+    },
+    "priority": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "urgent": "Urgent"
+    },
+    "taskAction": {
+      "none": "None",
+      "approveRejectShift": "Approve / Reject Shift"
+    },
+    "assignee": {
+      "admin": "Admin",
+      "superadmin": "Superadmin",
+      "assignedGroup": "Assigned Group ({{group}})"
+    },
+    "timing": {
+      "delay": "Delay",
+      "specificTime": "Specific Time"
+    },
+    "boolean": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "schedule": {
+      "previousMonth": "Previous month",
+      "nextMonth": "Next month",
+      "clear": "Clear",
+      "ok": "OK",
+      "weekdaysShort": {
+        "mon": "M",
+        "tue": "T",
+        "wed": "W",
+        "thu": "T",
+        "fri": "F",
+        "sat": "S",
+        "sun": "S"
+      }
+    },
+    "operators": {
+      "equals": "Equals",
+      "not_equals": "Not Equals",
+      "contains": "Contains",
+      "greater_than": "Greater Than",
+      "less_than": "Less Than",
+      "is_empty": "Is Empty",
+      "is_not_empty": "Is Not Empty"
+    },
+    "fieldLabels": {
+      "VISIT": {
+        "status": "Shift Status",
+        "clientId": "Client",
+        "dspId": "Assigned DSP",
+        "scheduledStartAt": "Scheduled Start",
+        "scheduledEndAt": "Scheduled End",
+        "startedAt": "Start Time",
+        "endedAt": "End Time",
+        "submittedAt": "Submitted At",
+        "serviceType": "Service Type",
+        "notes": "Notes",
+        "runningAlertCount": "Running Alert Count",
+        "attestation": "Attestation Completed",
+        "clientPresent": "Client Present",
+        "followUp": "Follow Up Required",
+        "medicationReviewed": "Medication Reviewed",
+        "safetyCheck": "Safety Check Complete"
+      },
+      "USER": {
+        "status": "Status",
+        "email": "Email",
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "assignedClientId": "Assigned Client",
+        "tagId": "Tag"
+      },
+      "PATIENT": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "status": "Client Status",
+        "notes": "Notes",
+        "carePlanLabels": "Care Supports Checklist",
+        "evvException": "EVV Exception",
+        "phone": "Phone",
+        "address": "Address",
+        "assignedDspId": "Assigned DSP",
+        "assignedCareCoordinatorId": "Assigned Care Coordinator",
+        "tagId": "Tag"
+      },
+      "CARE_COORDINATOR": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "type": "Type",
+        "email": "Email",
+        "phone": "Phone",
+        "assignedClientId": "Assigned Client",
+        "tagId": "Tag"
+      },
+      "GROUP": {
+        "status": "Status",
+        "name": "Name"
+      },
+      "FORM_TEMPLATE": {
+        "templateType": "Template Type",
+        "targetAudience": "Target Audience",
+        "userRoleSlugs": "Role Selection"
+      },
+      "FORM_SUBMISSION": {
+        "templateType": "Template Type",
+        "status": "Submission Status"
+      },
+      "CARE_PLAN": {
+        "status": "Status"
+      },
+      "SHIFT": {
+        "status": "Shift Status",
+        "dspId": "DSP",
+        "clientId": "Client"
+      },
+      "SHIFT_DOCUMENTATION": {
+        "documentationStatus": "Documentation Status",
+        "daysIncomplete": "Days Incomplete",
+        "clientId": "Client"
+      },
+      "AI_SUGGESTION": {
+        "suggestionType": "Suggestion Type",
+        "status": "Status"
+      }
+    },
+    "variableLabels": {
+      "visit": {
+        "status": "Shift Status",
+        "scheduledStartAt": "Scheduled Start Time",
+        "scheduledEndAt": "Scheduled End Time",
+        "startedAt": "Actual Start Time",
+        "endedAt": "Actual End Time",
+        "notes": "Shift Notes"
+      },
+      "user": {
+        "firstName": "User First Name",
+        "lastName": "User Last Name",
+        "email": "User Email",
+        "status": "User Status"
+      },
+      "dsp": {
+        "firstName": "DSP First Name",
+        "lastName": "DSP Last Name",
+        "email": "DSP Email",
+        "status": "DSP Status"
+      },
+      "client": {
+        "firstName": "Client First Name",
+        "lastName": "Client Last Name",
+        "email": "Client Email",
+        "phone": "Client Phone",
+        "status": "Client Status",
+        "assignedDSP": "Assigned DSP"
+      },
+      "careCoordinator": {
+        "firstName": "Care Coordinator First Name",
+        "lastName": "Care Coordinator Last Name",
+        "email": "Care Coordinator Email",
+        "phone": "Care Coordinator Phone"
+      },
+      "group": {
+        "name": "Group Name",
+        "status": "Group Status"
+      },
+      "template": {
+        "templateName": "Template Name",
+        "templateType": "Template Type",
+        "publishedAt": "Published At"
+      },
+      "submission": {
+        "formName": "Form Name",
+        "submittedAt": "Submitted At",
+        "status": "Submission Status"
+      },
+      "carePlan": {
+        "sourceCarePlanVersion": "Source Care Supports Version"
+      },
+      "shift": {
+        "startTime": "Shift Start Time",
+        "endTime": "Shift End Time",
+        "status": "Shift Status"
+      },
+      "documentation": {
+        "documentationStatus": "Documentation Status",
+        "daysIncomplete": "Days Incomplete"
+      },
+      "suggestion": {
+        "suggestionType": "Suggestion Type",
+        "status": "Suggestion Status"
+      }
+    },
+    "preview": {
+      "removeStep": "Remove step",
+      "assignedGroup": "Assigned Group",
+      "group": "Group",
+      "groupLoading": "Group: Loading...",
+      "loading": "Loading…",
+      "unknownUser": "Unknown user",
+      "allAssociatedDsps": "All associated DSPs",
+      "assignee": "Assignee",
+      "notify": "Notify",
+      "conversation": "Conversation",
+      "recipients": "Recipients",
+      "usersCount": "(+{{count}} users)",
+      "userCount_one": "(+{{count}} user)",
+      "userCount_other": "(+{{count}} users)"
+    },
+    "taskTypes": {
+      "SHIFT": "Shift",
+      "DOCUMENTATION": "Documentation",
+      "CARE_PLAN": "Care Supports",
+      "FORM": "Form",
+      "FOLLOW_UP": "Follow Up"
+    },
+    "errors": {
+      "deletionUpdateRecord": "Update Record is unavailable for deletion workflows because the record is already deleted.",
+      "noUpdatableFields": "This object currently has no updatable fields.",
+      "loopConnections": "Loop connections are not allowed.",
+      "singleNextStep": "This step can connect to only one next step.",
+      "conditionTwoBranches": "Condition step supports only two branches: TRUE and FALSE.",
+      "conditionBranchesUsed": "Condition branches already include TRUE and FALSE.",
+      "copyVariableFailed": "Could not copy variable. Please try again.",
+      "messageRequired": "Message is required.",
+      "saveFailed": "Failed to save workflow. Please try again.",
+      "deactivateFailed": "Failed to deactivate workflow.",
+      "activateFailed": "Failed to activate workflow. Ensure the trigger is linked to an action step.",
+      "createdNoId": "Workflow created but failed to retrieve ID. Please refresh."
+    },
+    "toast": {
+      "saved": "Workflow saved.",
+      "deactivated": "Workflow deactivated.",
+      "activated": "Workflow activated.",
+      "copied": "Copied {{tag}}",
+      "copiedWithDisplay": "Copied {{tag}} (shown as {{displayTag}})",
+      "copiedPasteHint": "{{message}}. Paste it into any text field."
+    },
+    "validation": {
+      "nameRequired": "Workflow name is required.",
+      "unsupportedTrigger": "{{target}} does not support {{trigger}} workflows.",
+      "requiresTrigger": "Workflow requires a trigger.",
+      "addActionStep": "Add at least one action step besides the trigger.",
+      "addActionBesidesConditions": "Add at least one action step besides conditions or schedules.",
+      "connectTrigger": "Connect the trigger to at least one action step.",
+      "stepMustConnect": "Step \"{{label}}\" must be connected from the trigger.",
+      "scheduleMustConnect": "Schedule step \"{{label}}\" must be connected to a next action step.",
+      "stepSingleConnection": "Step \"{{label}}\" can connect to only one next step.",
+      "conditionNeedsBranch": "Condition step \"{{label}}\" must connect to at least one branch.",
+      "conditionMaxBranches": "Condition step \"{{label}}\" supports only TRUE/FALSE branches.",
+      "conditionNeedsLabels": "Condition step \"{{label}}\" requires TRUE/FALSE labels when two branches are connected.",
+      "conditionDuplicateLabels": "Condition step \"{{label}}\" cannot have duplicate branch labels.",
+      "assignGroupNeedsDownstream": "Assign Group step \"{{label}}\" must be connected to a Create Alert or Create Task step.",
+      "actionFromTrigger": "Workflow requires at least one action step connected from the trigger.",
+      "selfBlockingCondition": "Condition step \"{{conditionLabel}}\" already requires this {{fieldLabel}} to be assigned, so \"{{updateLabel}}\" would not add anything new. Remove that condition or change it to Not Equals.",
+      "conditionIncomplete": "Condition step \"{{label}}\" is incomplete (field and operator are required).",
+      "conditionFieldUnavailable": "Condition step \"{{label}}\" uses a field that is not available for {{target}}.",
+      "conditionInvalidOperator": "Condition step \"{{label}}\" uses an operator that is not valid for {{field}}.",
+      "conditionValueRequired": "Condition step \"{{label}}\" is incomplete (value is required).",
+      "conditionInvalidValue": "Condition step \"{{label}}\" has a value that is not valid for {{field}}.",
+      "conditionNeedsSelection": "Condition step \"{{label}}\" needs a selected {{field}} from the list.",
+      "sendMessageNeedsMessage": "Send Message step \"{{label}}\" requires a message.",
+      "sendMessageNeedsRecipient": "Send Message step \"{{label}}\" requires at least one recipient.",
+      "alertNeedsAssignee": "Create Alert step \"{{label}}\" requires an assignee.",
+      "alertAssignedGroupUpstream": "Create Alert step \"{{label}}\" can use Assigned Group only after an Assign Group step.",
+      "alertNeedsTitle": "Create Alert step \"{{label}}\" requires an alert title.",
+      "alertNeedsMessage": "Create Alert step \"{{label}}\" requires an alert message.",
+      "templateAvailabilityLoading": "Notification template availability is still loading. Please try again.",
+      "alertTemplateMismatch": "Create Alert step \"{{label}}\" uses a template that is not assigned to the upstream condition field.",
+      "alertDspScope": "Create Alert step \"{{label}}\" can notify DSP only for DSP or Shift workflows unless specific users are selected.",
+      "alertCareCoordinatorUsers": "Create Alert step \"{{label}}\" requires one or more login-enabled Care Coordinator users.",
+      "taskNeedsAssignee": "Create Task step \"{{label}}\" requires an assignee.",
+      "taskAssignedGroupUpstream": "Create Task step \"{{label}}\" can use Assigned Group only after an Assign Group step.",
+      "taskNoUsersWithGroup": "Create Task step \"{{label}}\" cannot set specific users when assignee is a group.",
+      "taskNeedsGroup": "Create Task step \"{{label}}\" requires selecting a group.",
+      "taskNeedsTitle": "Create Task step \"{{label}}\" requires a task title.",
+      "taskInvalidPriority": "Create Task step \"{{label}}\" uses an unsupported priority.",
+      "assignFormsClientOnly": "Assign Forms step \"{{label}}\" is available only for Client Creation workflows.",
+      "assignFormsNeedsForm": "Assign Forms step \"{{label}}\" requires selecting a form.",
+      "assignFormsGenericOnly": "Assign Forms step \"{{label}}\" supports only Generic Form templates.",
+      "assignFormsNeedsUserType": "Assign Forms step \"{{label}}\" requires at least one assignee user type.",
+      "assignFormsNeedsSelections": "Assign Forms step \"{{label}}\" requires assignee selections for {{role}}.",
+      "assignGroupNeedsGroup": "Assign Group step \"{{label}}\" requires a group to be selected.",
+      "updateRecordNoFields": "Update Record step \"{{label}}\" cannot be used because this object has no updatable fields.",
+      "updateRecordNeedsField": "Update Record step \"{{label}}\" requires a field to update.",
+      "updateRecordInvalidField": "Update Record step \"{{label}}\" uses a field that cannot be updated for {{target}} workflows.",
+      "updateRecordNeedsRecord": "Update Record step \"{{label}}\" needs a selected record to assign.",
+      "updateRecordNeedsFromList": "Update Record step \"{{label}}\" needs a selected record from the list.",
+      "updateRecordNeedsValue": "Update Record step \"{{label}}\" requires a new value.",
+      "scheduleInvalidTiming": "Schedule step \"{{label}}\" supports only delay or specific time.",
+      "scheduleNeedsDelay": "Schedule step \"{{label}}\" requires a delay duration.",
+      "scheduleMinDelay": "Schedule step \"{{label}}\" delay must be at least {{minutes}} minutes.",
+      "scheduleNeedsTime": "Schedule step \"{{label}}\" requires a valid execution time.",
+      "scheduleMinLeadTime": "Schedule step \"{{label}}\" execution time must be at least {{minutes}} minutes after activation.",
+      "scheduleMinInterval": "Schedule step \"{{label}}\" recurring reminders need an interval of at least 1 minute.",
+      "scheduleMinAttempts": "Schedule step \"{{label}}\" max attempts must be at least 1.",
+      "reminderStop": {
+        "unsupported": "Schedule step \"{{label}}\" uses an unsupported stop condition.",
+        "needsField": "Schedule step \"{{label}}\" needs a field for \"until filled out\".",
+        "needsDateTime": "Schedule step \"{{label}}\" needs a valid stop date/time.",
+        "needsCount": "Schedule step \"{{label}}\" needs a positive number of reminders for \"after N times\".",
+        "fieldNotAllowed": "Schedule step \"{{label}}\" stop field is not available for this workflow target."
+      },
+      "tagOverride": {
+        "notList": "Step \"{{label}}\" has invalid tag overrides.",
+        "needsTag": "Step \"{{label}}\" has a tag override without a tag.",
+        "invalidTemplate": "Step \"{{label}}\" has a tag override with an invalid template.",
+        "invalidInterval": "Step \"{{label}}\" tag override frequency must be a positive number of minutes.",
+        "duplicateTag": "Step \"{{label}}\" uses the same tag in more than one override.",
+        "needsTemplate": "Step \"{{label}}\" has a tag override without a template.",
+        "needsInterval": "Step \"{{label}}\" has a tag override without a frequency."
+      },
+      "untitled": "Untitled",
+      "step": "Step",
+      "condition": "Condition",
+      "assignGroup": "Assign Group",
+      "scheduledAction": "Scheduled Action",
+      "updateRecord": "Update Record"
+    },
+    "edges": {
+      "removeConnection": "Remove connection"
+    },
+    "stepCount_one": "{{count}} step",
+    "stepCount_other": "{{count}} steps",
+    "connectionCount_one": "{{count}} connection",
+    "connectionCount_other": "{{count}} connections"
+  }
+}

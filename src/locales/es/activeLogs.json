@@ -1,0 +1,20 @@
+{
+  "search": "Buscar por usuario/acción/detalles...",
+  "datePlaceholder": "MM/DD/AAAA",
+  "allRoles": "Todos los roles",
+  "allStatus": "Todos los estados",
+  "roleDsp": "DSP",
+  "roleAdmin": "Administrador",
+  "roleSystem": "Sistema",
+  "statusSuccess": "Éxito",
+  "statusFailed": "Fallido",
+  "columns": {
+    "timestamp": "Marca de tiempo",
+    "user": "Usuario",
+    "role": "Rol",
+    "action": "Acción",
+    "entity": "Entidad",
+    "details": "Detalles",
+    "status": "Estado"
+  }
+}

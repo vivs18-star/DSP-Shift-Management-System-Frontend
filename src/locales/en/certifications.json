@@ -1,0 +1,48 @@
+{
+  "title": "Certifications and Licenses",
+  "description": "Add certification and license records per DSP with expiration tracking.",
+  "addNew": "Add New",
+  "search": "Search by DSP or description",
+  "loading": "Loading...",
+  "download": "Download",
+  "notUploaded": "Not uploaded",
+  "noRecords": "No records found.",
+  "certificationCount_one": "{{count}} certification",
+  "certificationCount_other": "{{count}} certifications",
+  "expandDsp": "Expand certifications",
+  "collapseDsp": "Collapse certifications",
+  "columns": {
+    "dsp": "DSP",
+    "certifications": "Certifications",
+    "submissionDate": "Submission Date",
+    "description": "Description",
+    "expirationDate": "Expiration Date",
+    "document": "Document",
+    "action": "Action"
+  },
+  "addTitle": "Add Certification/License",
+  "editTitle": "Edit Certification/License",
+  "deleteTitle": "Delete Certification/License",
+  "deleteDescription": "Are you sure you want to delete this row?",
+  "form": {
+    "dsp": "DSP",
+    "selectDsp": "Select DSP",
+    "submissionDate": "Date of Submission",
+    "description": "Description",
+    "descriptionPlaceholder": "Enter details...",
+    "expirationDate": "Expiration Date",
+    "datePlaceholder": "MM/DD/YYYY",
+    "remove": "Remove",
+    "unnamedDsp": "Unnamed DSP",
+    "supportingDocument": "Supporting Document",
+    "dragDrop": "Drag and drop a file here, or",
+    "chooseFile": "choose a file",
+    "acceptedFormats": "Accepted: PDF, DOC/DOCX, images",
+    "downloadExisting": "Download existing file",
+    "uploadToReplace": "Upload a file to replace it."
+  },
+  "tooltips": {
+    "edit": "Edit",
+    "delete": "Delete"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "search": "Search by user/action/details...",
+  "datePlaceholder": "MM/DD/YYYY",
+  "allRoles": "All Roles",
+  "allStatus": "All Status",
+  "roleDsp": "DSP",
+  "roleAdmin": "Admin",
+  "roleSystem": "System",
+  "statusSuccess": "Success",
+  "statusFailed": "Failed",
+  "columns": {
+    "timestamp": "Timestamp",
+    "user": "User",
+    "role": "Role",
+    "action": "Action",
+    "entity": "Entity",
+    "details": "Details",
+    "status": "Status"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "searchByName": "Search by name...",
+  "allTypes": "All Types",
+  "addCoordinator": "Add Care Coordinator",
+  "editCoordinator": "Edit Care Coordinator",
+  "removeTitle": "Remove Care Coordinator",
+  "removeDescription": "This will remove the care coordinator from active use. You can restore them later if needed.",
+  "columns": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "type": "Type",
+    "clients": "Clients",
+    "actions": "Actions"
+  },
+  "types": {
+    "CARE_SUPPORT": "Care Support",
+    "CUSTODIAL": "Custodial",
+    "CLINICAL": "Clinical",
+    "ADMINISTRATIVE": "Administrative",
+    "SUPER_DSP": "Super DSP"
+  },
+  "tooltips": {
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "formSections": {
+    "personalInformation": "Personal Information",
+    "address": "Address",
+    "careCoordinatorFiles": "Care Coordinator Files"
+  },
+  "viewModal": {
+    "title": "View Care Coordinator",
+    "notFound": "Care coordinator details could not be loaded.",
+    "viewOnlyBadge": "View only",
+    "viewOnlyFooter": "View only — information cannot be edited.",
+    "notProvided": "Not provided",
+    "filesTitle": "Care Coordinator Files",
+    "filesDescription": "Documents and files related to this Care Coordinator.",
+    "noFiles": "No files uploaded yet.",
+    "updating": "updating…",
+    "downloadError": "Could not download file.",
+    "downloadFile": "Download {{name}}"
+  },
+  "form": {
+    "firstName": "First Name",
+    "firstNamePlaceholder": "Enter First Name",
+    "lastName": "Last Name",
+    "lastNamePlaceholder": "Enter Last Name",
+    "email": "Email",
+    "emailPlaceholder": "Enter Email Address",
+    "phone": "Phone Number",
+    "phonePlaceholder": "Enter Phone Number",
+    "type": "Type",
+    "selectType": "Select Type",
+    "address": "Street Address",
+    "addressPlaceholder": "123 Main St",
+    "city": "City",
+    "cityPlaceholder": "City",
+    "zipCode": "Zip Code",
+    "zipCodePlaceholder": "Zip",
+    "state": "State",
+    "county": "County",
+    "assignClients": "Assign Clients",
+    "tagsOptional": "Tags (Optional)",
+    "selectClient": "Select Client",
+    "filesSectionDescription": "Documents and files related to this Care Coordinator. You can select multiple files at once (Ctrl/Cmd + click).",
+    "filesUploadHint": "Selected files are uploaded when you click Save.",
+    "noFilesUploadedYet": "No files uploaded yet.",
+    "selectedFilesCount": "Selected files ({{count}})",
+    "uploadFiles": "Upload Files",
+    "removeFile": "Remove file",
+    "selectFilesUpload": "Select files to upload",
+    "uploadedFiles": "Uploaded files",
+    "filesSelectedUpload": "Files selected for upload"
+  }
+}

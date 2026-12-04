@@ -1,0 +1,79 @@
+{
+  "title": "Cola de revisión",
+  "subtitle": "Elementos que esperan una decisión humana. Apruebe, rechace o asigne cada uno.",
+  "filters": {
+    "search": "Buscar por título o resumen...",
+    "statusPlaceholder": "Estado",
+    "allStatuses": "Todos los estados",
+    "assigneePlaceholder": "Asignado",
+    "allAssignees": "Todos los asignados",
+    "itemType": "Tipo de elemento",
+    "dateFrom": "Desde",
+    "dateTo": "Hasta",
+    "clear": "Borrar filtros"
+  },
+  "status": {
+    "PENDING": "Pendiente",
+    "IN_REVIEW": "En revisión",
+    "APPROVED": "Aprobado",
+    "REJECTED": "Rechazado"
+  },
+  "columns": {
+    "item": "Elemento",
+    "type": "Tipo",
+    "status": "Estado",
+    "assignee": "Asignado",
+    "created": "Creado",
+    "actions": "Acciones"
+  },
+  "unassigned": "Sin asignar",
+  "untitled": "Elemento sin título",
+  "view": "Ver",
+  "empty": "Ningún elemento de revisión coincide con estos filtros.",
+  "loadError": "No se pudo cargar la cola de revisión.",
+  "retry": "Reintentar",
+  "detail": {
+    "back": "Volver a la cola de revisión",
+    "notFound": "No se encontró este elemento de revisión.",
+    "overview": "Resumen",
+    "payload": "Contenido del elemento",
+    "noPayload": "No se envió contenido con este elemento.",
+    "history": "Historial de decisiones",
+    "noHistory": "Aún no hay decisiones registradas.",
+    "type": "Tipo",
+    "status": "Estado",
+    "priority": "Prioridad",
+    "assignee": "Asignado",
+    "submittedBy": "Enviado por",
+    "createdAt": "Creado",
+    "updatedAt": "Actualizado",
+    "decidedBy": "Decidido por",
+    "decidedAt": "Decidido",
+    "decisionNotes": "Notas de la decisión",
+    "finalNotice": "Ya se registró una decisión final para este elemento."
+  },
+  "actions": {
+    "title": "Acciones del revisor",
+    "approve": "Aprobar",
+    "reject": "Rechazar",
+    "assign": "Asignar"
+  },
+  "decision": {
+    "approveTitle": "Aprobar elemento",
+    "rejectTitle": "Rechazar elemento",
+    "assignTitle": "Asignar revisor",
+    "notesLabel": "Notas de la decisión",
+    "notesPlaceholder": "Explique su decisión...",
+    "notesRequiredHint": "Las notas son obligatorias al rechazar.",
+    "assigneeLabel": "Revisor",
+    "assigneePlaceholder": "Elija un revisor",
+    "loadingAssignees": "Cargando revisores...",
+    "assigneesError": "No se pudieron cargar los revisores.",
+    "cancel": "Cancelar",
+    "submit": "Confirmar",
+    "approved": "Elemento aprobado.",
+    "rejected": "Elemento rechazado.",
+    "assigned": "Elemento asignado.",
+    "failed": "No se pudo guardar la decisión. Inténtelo de nuevo."
+  }
+}

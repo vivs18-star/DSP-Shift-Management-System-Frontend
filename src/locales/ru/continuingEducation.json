@@ -1,0 +1,52 @@
+{
+  "title": "Непрерывное обучение",
+  "description": "Добавляйте записи о непрерывном обучении по каждому DSP с отслеживанием срока действия.",
+  "addNew": "Добавить",
+  "search": "Поиск по DSP или описанию",
+  "loading": "Загрузка...",
+  "download": "Скачать",
+  "notUploaded": "Не загружено",
+  "noRecords": "Записи не найдены.",
+  "recordCount_one": "{{count}} запись",
+  "recordCount_few": "{{count}} записи",
+  "recordCount_many": "{{count}} записей",
+  "recordCount_other": "{{count}} записи",
+  "expandDsp": "Развернуть непрерывное обучение",
+  "collapseDsp": "Свернуть непрерывное обучение",
+  "columns": {
+    "dsp": "DSP",
+    "records": "Записи",
+    "submissionDate": "Дата подачи",
+    "description": "Описание",
+    "hours": "Часы",
+    "expirationDate": "Срок действия",
+    "document": "Документ",
+    "action": "Действие"
+  },
+  "addTitle": "Добавить непрерывное обучение",
+  "editTitle": "Редактировать непрерывное обучение",
+  "deleteTitle": "Удалить непрерывное обучение",
+  "deleteDescription": "Вы уверены, что хотите удалить эту строку?",
+  "form": {
+    "dsp": "DSP",
+    "selectDsp": "Выберите DSP",
+    "submissionDate": "Дата подачи",
+    "description": "Описание",
+    "descriptionPlaceholder": "Введите сведения...",
+    "hours": "Часы",
+    "expirationDate": "Срок действия",
+    "datePlaceholder": "MM/DD/YYYY",
+    "remove": "Удалить",
+    "unnamedDsp": "DSP без имени",
+    "supportingDocument": "Сопроводительный документ",
+    "dragDrop": "Перетащите файл сюда или",
+    "chooseFile": "выберите файл",
+    "acceptedFormats": "Допустимые форматы: PDF, DOC/DOCX, изображения",
+    "downloadExisting": "Скачать существующий файл",
+    "uploadToReplace": "Загрузите файл, чтобы заменить его."
+  },
+  "tooltips": {
+    "edit": "Изменить",
+    "delete": "Удалить"
+  }
+}

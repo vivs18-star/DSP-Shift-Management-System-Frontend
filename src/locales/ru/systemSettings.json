@@ -1,0 +1,895 @@
+{
+  "title": "Системные настройки",
+  "section": "Раздел",
+  "previousTab": "Предыдущая вкладка",
+  "nextTab": "Следующая вкладка",
+  "groupsLabel": "Группы настроек",
+  "searchSettings": "Поиск настроек",
+  "searchEmpty": "Нет настроек с таким названием.",
+  "groups": {
+    "people": "Люди",
+    "care": "Уход",
+    "records": "Записи",
+    "operations": "Операции"
+  },
+  "tabs": {
+    "UPDATE_CARE_AVAILABILITY": {
+      "label": "Update Care Availability",
+      "description": "Manage every choice list used by Update Care Availability."
+    },
+    "DSP_TYPE": {
+      "label": "Типы DSP",
+      "description": "Управление классификациями типов DSP.",
+      "inputPlaceholder": "Добавить новый тип DSP..."
+    },
+    "CARE_EMPLOYMENT_TYPE": {
+      "label": "Full Time or Part Time",
+      "description": "Manage the employment type options available for DSP availability.",
+      "inputPlaceholder": "Add new employment type..."
+    },
+    "CARE_MILES": {
+      "label": "Miles willing to travel",
+      "description": "Manage the travel distance options available for DSP availability.",
+      "inputPlaceholder": "Add new mileage option..."
+    },
+    "CARE_EMERGENCY_DISTANCE": {
+      "label": "Emergency Shift Distance",
+      "description": "Manage the emergency shift distance options available for DSP availability.",
+      "inputPlaceholder": "Add new emergency distance..."
+    },
+    "CARE_TIME_RANGE": {
+      "label": "Availability time ranges",
+      "description": "Manage the time range options available for DSP availability.",
+      "inputPlaceholder": "Add new time range..."
+    },
+    "CARE_NOT_WILLING": {
+      "label": "Not willing to perform",
+      "description": "Manage the tasks a DSP can mark as not willing to perform.",
+      "inputPlaceholder": "Add new task..."
+    },
+    "CARE_NURSE_SKILL": {
+      "label": "Nurse Delegated Skills",
+      "description": "Manage the nurse delegated skills options.",
+      "inputPlaceholder": "Add new nurse delegated skill..."
+    },
+    "CARE_OIS_LEVEL": {
+      "label": "OIS levels",
+      "description": "Manage the OIS level options.",
+      "inputPlaceholder": "Add new OIS level..."
+    },
+    "CARE_LANGUAGE": {
+      "label": "Languages",
+      "description": "Manage the language options available for DSP availability.",
+      "inputPlaceholder": "Add new language..."
+    },
+    "CARE_SPECIALIZATION": {
+      "label": "Specializations",
+      "description": "Manage the specialization options available for DSP availability.",
+      "inputPlaceholder": "Add new specialization..."
+    },
+    "CARE_PLAN_OPTION": {
+      "label": "Пункты поддержки по уходу",
+      "description": "Управляйте пунктами чек-листа поддержки по уходу для клиентов и назначайте каждому пункту категорию.",
+      "inputPlaceholder": "Добавить новый пункт поддержки по уходу..."
+    },
+    "CARE_PLAN_CATEGORY": {
+      "label": "Категории поддержки по уходу",
+      "description": "Глобальные категории чек-листа (Цели, Чек-лист, Потребности в поддержке и пользовательские названия) и их цвета. «Другое» — встроенный пункт чек-листа (не категория) для свободных записей по клиенту.",
+      "inputPlaceholder": "Добавить новую категорию (например, терапия)..."
+    },
+    "CC_TYPE": {
+      "label": "Типы координаторов ухода",
+      "description": "Управление классификациями типов координаторов ухода.",
+      "inputPlaceholder": "Добавить новый тип координатора ухода..."
+    },
+    "CLIENT_STATUS": {
+      "label": "Статусы клиентов",
+      "description": "Управление доступными статусами клиентов.",
+      "inputPlaceholder": "Добавить новый статус клиента..."
+    },
+    "DSP_STATUS": {
+      "label": "Статусы DSP",
+      "description": "Управление доступными статусами DSP. Системные значения по умолчанию (Активен, Неактивен, Приглашён) нельзя удалить.",
+      "inputPlaceholder": "Добавить новый статус DSP..."
+    },
+    "SCHOOL": {
+      "label": "Школы",
+      "description": "Управление школами в профилях клиентов и фильтрах недоступности.",
+      "inputPlaceholder": "Добавить новую школу..."
+    },
+    "INCIDENT_KEYWORD": {
+      "label": "Ключевые слова инцидентов",
+      "description": "Слова или фразы, которые автоматически помечают смену для проверки администратором, если они встречаются в заметках смены, комментариях чек-листа или сводке смены (без учёта регистра, точное совпадение фразы).",
+      "inputPlaceholder": "Добавить ключевое слово или фразу (например, падение, синяк, полиция)..."
+    },
+    "NOTIFICATIONS": {
+      "label": "Уведомления",
+      "description": "Управление шаблонами уведомлений рабочих процессов для всех каналов."
+    },
+    "TAG": {
+      "label": "Теги",
+      "description": "Задайте теги с необязательным сроком действия в днях. Прикрепляйте теги к пользователям, ролям, клиентам, координаторам ухода и DSP на соответствующих экранах."
+    },
+    "FORM_FOLDER": {
+      "label": "Папки форм",
+      "description": "Управляйте папками конструктора форм и выбирайте, каким ролям видна каждая папка."
+    },
+    "CLIENT_FILE_TYPES": {
+      "label": "Типы файлов клиента",
+      "description": "Управление категориями при загрузке документов клиента, включая правила обязательных файлов и периоды действия."
+    },
+    "REMINDERS": {
+      "label": "Напоминания",
+      "description": "Управление напоминаниями, которые показываются DSP во время смен клиента."
+    },
+    "COMPLETED_SHIFTS_LOCK_TIMER": {
+      "label": "Таймер блокировки завершённых смен"
+    },
+    "NOTIFICATION_EMAILS": {
+      "label": "Адреса уведомлений",
+      "description": "Управление административными адресами электронной почты, которые получают уведомления при изменении прав ролей."
+    },
+    "EXPIRATION_ALERTS": {
+      "label": "Оповещения об истечении срока",
+      "description": "Настройка шаблонов оповещений об истечении сертификатов/лицензий и непрерывного образования."
+    },
+    "CARE_PLAN_RENEWAL": {
+      "label": "Продление поддержки по уходу",
+      "description": "Настройте, когда администраторы получают уведомление о продлении версий шаблонов поддержки по уходу."
+    },
+    "ORGANIZATION_RULES": {
+      "label": "Правила организации",
+      "description": "Настройка допуска геозоны и правил хранения данных."
+    },
+    "DSP_VIEW_EDITOR": {
+      "label": "Редактор вида DSP",
+      "description": "Измените порядок блоков документации сверху вниз на каждом текущем смене DSP. Заголовок, клиент и «Завершить смену» остаются фиксированными."
+    },
+    "FAMILY_PORTAL": {
+      "label": "Семейный портал",
+      "description": "Управление тем, какая информация из заметок смены видна пользователям семьи."
+    },
+    "HOURS_POOL": {
+      "label": "Пулы часов",
+      "description": "Настраиваемые пулы по соотношению обслуживания (1:1, 2:1, 3:1, 1:2), используемые для распределения часов по клиентам и экспорта расчётов в eXPRES."
+    },
+    "EMERGENCY_PLAN": {
+      "label": "Планы экстренных действий",
+      "description": "Создавайте глобальные или клиентские планы как форму или PDF."
+    },
+    "HOURS_POOL": {
+      "label": "Пулы часов",
+      "description": "Настраиваемые пулы по соотношению обслуживания (1:1, 2:1, 3:1, 1:2) для распределения часов по клиентам и экспорта счетов eXPRES."
+    }
+  },
+  "tags": {
+    "title": "Теги",
+    "addTag": "Добавить тег",
+    "editTag": "Изменить тег",
+    "searchTags": "Поиск тегов",
+    "columns": {
+      "name": "Название",
+      "roles": "Роли",
+      "expiration": "Срок действия",
+      "action": "Действие"
+    },
+    "permanent": "Постоянный",
+    "days_one": "{{count}} день",
+    "days_few": "{{count}} дня",
+    "days_many": "{{count}} дней",
+    "days_other": "{{count}} дня",
+    "loading": "Загрузка тегов...",
+    "empty": "Теги не найдены.",
+    "edit": "Изменить",
+    "delete": "Удалить",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "tagName": "Название тега",
+    "tagNamePlaceholder": "например, Тренер",
+    "expirationDays": "Срок действия (дни)",
+    "expirationPlaceholder": "Оставьте пустым для постоянного тега",
+    "roles": "Роли",
+    "selectRoles": "Выберите роли",
+    "rolesHint": "Выбранные роли получают этот тег по умолчанию. Пользователи с этими ролями наследуют тег, пока его не снимут в профиле.",
+    "confirmExpirationTitle": "Подтвердите изменение срока",
+    "confirmExpirationDescription": "Сокращение срока действия может привести к потере этого тега у текущих пользователей. Подтвердите.",
+    "confirm": "Подтвердить",
+    "deleteTitle": "Удалить тег",
+    "deleteDescription": "Удалить «{{label}}»? Это действие нельзя отменить.",
+    "deleteDescriptionGeneric": "Удалить этот тег? Это действие нельзя отменить."
+  },
+  "notifications": {
+    "title": "Уведомления",
+    "subtitle": "Управляйте шаблонами уведомлений рабочих процессов для приложения, почты, SMS и телефонных звонков.",
+    "sectionTabs": {
+      "templates": "Шаблоны",
+      "emailTemplates": "New DSP Invitation",
+      "geofence": "Уведомления геозоны",
+      "remainingHours": "Оповещения об остатке часов"
+    },
+    "dspInviteEmail": {
+      "subtitle": "Редактируйте шаблоны исходящих писем, используемые вне автоматических рабочих процессов.",
+      "title": "Приглашение нового DSP",
+      "description": "Отправляется из раздела «Управление DSP», когда вы приглашаете потенциальных специалистов по уходу с помощью CSV-файла с адресами электронной почты. Вставьте {{applicationUrl}} там, где должна быть ссылка на заявку.",
+      "placeholderHint": "Поддерживаемая подстановка: {{applicationUrl}}",
+      "loadFailed": "Не удалось загрузить шаблон письма-приглашения.",
+      "errors": {
+        "required": "Тема и текст письма обязательны."
+      },
+      "toast": {
+        "saved": "Шаблон письма-приглашения сохранён.",
+        "saveFailed": "Не удалось сохранить шаблон письма-приглашения."
+      }
+    },
+    "addTemplate": "Добавить шаблон",
+    "searchTemplates": "Поиск шаблонов уведомлений",
+    "columns": {
+      "name": "Название",
+      "channel": "Канал",
+      "subject": "Тема",
+      "moduleFields": "Поля модуля",
+      "status": "Статус",
+      "action": "Действие"
+    },
+    "channels": {
+      "IN_APP": "В приложении",
+      "EMAIL": "Электронная почта",
+      "TEXT": "SMS",
+      "PHONE_CALL": "Телефонный звонок"
+    },
+    "loading": "Загрузка шаблонов...",
+    "empty": "Шаблоны уведомлений не найдены.",
+    "notAssigned": "Не назначено",
+    "fields": "Поля",
+    "edit": "Изменить",
+    "delete": "Удалить",
+    "editTemplate": "Изменить шаблон уведомления",
+    "addNotificationTemplate": "Добавить шаблон уведомления",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "name": "Название",
+    "channel": "Канал",
+    "addModuleField": "Добавить поле модуля",
+    "removeModuleFieldTitle": "Удалить поле модуля",
+    "removeModuleFieldDescription": "Удалить это поле модуля из шаблона?",
+    "remove": "Удалить",
+    "deleteTemplateTitle": "Удалить шаблон уведомления",
+    "deleteTemplateDescription": "Удалить «{{name}}»? Это действие нельзя отменить.",
+    "deleteTemplateDescriptionGeneric": "Удалить этот шаблон уведомления? Это действие нельзя отменить.",
+    "selectChannelsHint": "Выберите хотя бы один канал, чтобы настроить содержимое шаблона.",
+    "subject": "Тема",
+    "emailSubjectPreview": "Предпросмотр темы письма",
+    "smsCharHint": "Рекомендуется {{count}}/160 символов на один сегмент SMS.",
+    "placeholderHint": "Поддерживаются подстановки, например {{ name }}, {{ email }} и поля рабочего процесса, если они доступны.",
+    "moduleFieldsLabel": "Поля: {{module}}",
+    "channelContent": {
+      "IN_APP": {
+        "heading": "Уведомление в приложении",
+        "helper": "Создайте сообщение, которое пользователи увидят в приложении.",
+        "bodyLabel": "Сообщение",
+        "bodyPlaceholder": "Пример: Заполните недостающие заметки смены.",
+        "previewLabel": "Предпросмотр в приложении"
+      },
+      "EMAIL": {
+        "heading": "Шаблон письма",
+        "helper": "Укажите тему и текст письма для отправки из рабочего процесса.",
+        "bodyLabel": "Текст письма",
+        "bodyPlaceholder": "Пример: Здравствуйте, {{ name }}, заполните заметки смены.",
+        "previewLabel": "Предпросмотр письма"
+      },
+      "TEXT": {
+        "heading": "Шаблон SMS",
+        "helper": "Пишите кратко. Twilio отправит это сообщение.",
+        "bodyLabel": "Сообщение SMS",
+        "bodyPlaceholder": "Пример: Напоминание: заполните заметки смены.",
+        "previewLabel": "Предпросмотр SMS"
+      },
+      "PHONE_CALL": {
+        "heading": "Шаблон задачи звонка",
+        "helper": "Напишите инструкции для задачи ручного контрольного звонка.",
+        "bodyLabel": "Инструкции к звонку",
+        "bodyPlaceholder": "Пример: Позвоните DSP и напомните заполнить недостающие заметки.",
+        "previewLabel": "Предпросмотр задачи звонка"
+      }
+    },
+    "errors": {
+      "templateNameRequired": "Укажите название шаблона",
+      "selectAtLeastOneChannel": "Выберите хотя бы один канал",
+      "channelBodyRequired": "Для канала «{{channel}}» требуется текст",
+      "emailSubjectRequired": "Для канала электронной почты требуется тема",
+      "templateRequired": "Требуется шаблон",
+      "selectAtLeastOneModuleField": "Выберите хотя бы одно поле модуля",
+      "assignModuleFieldBeforeActivate": "Перед активацией шаблона назначьте хотя бы одно поле модуля"
+    },
+    "toast": {
+      "availabilitySaved": "Доступность уведомлений сохранена",
+      "availabilitySaveFailed": "Не удалось сохранить доступность уведомлений",
+      "removeModuleFieldFailed": "Не удалось снять назначение поля модуля"
+    },
+    "availability": {
+      "template": "Шаблон",
+      "assignedModuleFields": "Назначенные поля модуля",
+      "noModuleFieldsAssigned": "Поля модуля ещё не назначены.",
+      "selectModuleFields": "Выбрать поля модуля",
+      "selectModuleFieldsHint": "Выберите один или несколько модулей, затем одно или несколько полей в каждом выбранном модуле.",
+      "modules": "Модули",
+      "selectModules": "Выберите модули",
+      "selectFields": "Выберите поля: {{module}}"
+    }
+  },
+  "geofenceNotifications": {
+    "description": "Настройте, кто получает уведомления в приложении или по почте, когда DSP отмечает приход вне заданной компанией или пользователем геозоны.",
+    "subtitle": "Настройте получателей и частоту оповещений о нарушении геозоны для DSP.",
+    "addRule": "Добавить DSP",
+    "editRule": "Изменить DSP",
+    "removeRule": "Удалить DSP",
+    "ruleHeading": "Правило {{index}}",
+    "loading": "Загрузка настроек уведомлений геозоны...",
+    "empty": "Настройки уведомлений геозоны ещё не созданы.",
+    "edit": "Изменить",
+    "delete": "Удалить",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "deleteTitle": "Удалить DSP",
+    "deleteDescription": "Удалить настройки уведомлений для «{{dsp}}»? Это действие нельзя отменить.",
+    "deleteDescriptionGeneric": "Удалить эту настройку уведомлений DSP? Это действие нельзя отменить.",
+    "columns": {
+      "dsp": "DSP",
+      "notificationType": "Тип уведомления",
+      "users": "Пользователи",
+      "groups": "Группы пользователей",
+      "frequency": "Частота",
+      "action": "Действие"
+    },
+    "active": "Активно",
+    "inactive": "Неактивно",
+    "editTooltip": "Изменить настройку",
+    "deleteTooltip": "Удалить настройку",
+    "channels": {
+      "IN_APP": "В приложении",
+      "EMAIL": "Электронная почта"
+    },
+    "frequency": {
+      "ONCE_PER_SHIFT": "Один раз за смену",
+      "DAILY": "Ежедневно",
+      "WEEKLY": "Еженедельно",
+      "EVERY_N_HOURS": "Каждые N часов",
+      "N_TIMES_PER_DAY": "N раз в день"
+    },
+    "fields": {
+      "name": {
+        "label": "Название",
+        "placeholder": "Введите название настройки"
+      },
+      "dsp": {
+        "label": "DSP",
+        "placeholder": "Выберите DSP"
+      },
+      "users": {
+        "label": "Пользователи",
+        "placeholder": "Выберите пользователей"
+      },
+      "groups": {
+        "label": "Группы пользователей",
+        "placeholder": "Выберите группы пользователей",
+        "hint": "Уведомление получат все участники выбранных групп."
+      },
+      "notificationType": {
+        "label": "Тип уведомления"
+      },
+      "frequency": {
+        "label": "Частота"
+      },
+      "intervalHours": {
+        "label": "Интервал (часы)",
+        "placeholder": "Введите интервал между уведомлениями в часах"
+      },
+      "timesPerDay": {
+        "label": "Раз в день",
+        "placeholder": "Введите максимум уведомлений в день"
+      }
+    },
+    "summary": {
+      "allDsps": "Применяется ко всем DSP",
+      "dspSelected": "Выбрано DSP: {{count}}",
+      "recipientCount": "пользователей: {{users}}, групп: {{groups}}",
+      "channels": "Каналы: {{channels}}",
+      "frequency": "Частота: {{frequency}}"
+    },
+    "errors": {
+      "dspRequired": "Для каждого правила требуется DSP.",
+      "recipientsRequired": "Для каждого правила выберите хотя бы одного пользователя или группу.",
+      "channelRequired": "Выберите хотя бы один канал уведомлений.",
+      "intervalRequired": "Укажите интервал в часах.",
+      "timesPerDayRequired": "Укажите число раз в день."
+    }
+  },
+  "remainingHoursAlerts": {
+    "subtitle": "Настройте, когда DSP получают оповещения, если оставшиеся часы RG клиента достигают порогов предупреждения.",
+    "description": "Оповещения используют выделенный баланс RG клиента. DSP получают уведомления в приложении, когда оставшиеся часы достигают заданного порога — при начале смены, если часов уже мало, или после завершения смены, когда часы списываются. Используется только самый срочный подходящий порог (например, при остатке 2,3 ч и порогах 5 и 3 отправляется только оповещение для 3 часов).",
+    "loading": "Загрузка настроек оповещений об остатке часов...",
+    "save": "Сохранить",
+    "addThreshold": "Добавить порог",
+    "removeThreshold": "Удалить порог",
+    "noThresholds": "Пороги предупреждения не настроены.",
+    "hoursUnit": "ч",
+    "channels": {
+      "IN_APP": "В приложении",
+      "EMAIL": "Электронная почта"
+    },
+    "frequency": {
+      "ONCE_PER_SHIFT": "Один раз за смену",
+      "DAILY": "Ежедневно",
+      "WEEKLY": "Еженедельно",
+      "EVERY_N_HOURS": "Каждые N часов",
+      "N_TIMES_PER_DAY": "N раз в день"
+    },
+    "fields": {
+      "thresholds": {
+        "label": "Пороги предупреждения (оставшиеся часы)",
+        "hint": "Добавьте до двух значений (например, 5 часов для раннего предупреждения и 2 часа для последнего). При снижении баланса срабатывает только наименьший подходящий порог."
+      },
+      "thresholdInput": {
+        "label": "Значение порога",
+        "placeholder": "например, 5"
+      },
+      "notificationType": {
+        "label": "Каналы уведомлений"
+      },
+      "frequency": {
+        "label": "Частота уведомлений"
+      },
+      "intervalHours": {
+        "label": "Интервал (часы)",
+        "placeholder": "Введите интервал между уведомлениями в часах"
+      },
+      "timesPerDay": {
+        "label": "Раз в день",
+        "placeholder": "Введите максимум уведомлений в день"
+      }
+    },
+    "errors": {
+      "thresholdRequired": "Добавьте хотя бы один порог предупреждения.",
+      "maxThresholds": "Можно настроить не более двух порогов предупреждения.",
+      "invalidThreshold": "Введите корректное неотрицательное число часов.",
+      "channelRequired": "Выберите хотя бы один канал уведомлений.",
+      "intervalRequired": "Укажите интервал в часах.",
+      "timesPerDayRequired": "Укажите число раз в день."
+    }
+  },
+  "shared": {
+    "loading": "Загрузка...",
+    "saving": "Сохранение...",
+    "yes": "Да",
+    "no": "Нет",
+    "none": "Нет",
+    "active": "Активно",
+    "inactive": "Неактивно",
+    "required": "Обязательно",
+    "optional": "Необязательно",
+    "action": "Действие",
+    "status": "Статус",
+    "name": "Название",
+    "root": "Корень"
+  },
+  "reminders": {
+    "description": "Создавайте напоминания, которые можно назначать клиентам и показывать во время смен DSP.",
+    "addReminder": "Добавить напоминание",
+    "editReminder": "Изменить напоминание",
+    "saveReminder": "Сохранить напоминание",
+    "createReminder": "Создать напоминание",
+    "loading": "Загрузка...",
+    "empty": "Напоминания ещё не созданы.",
+    "required": "Обязательно",
+    "optional": "Необязательно",
+    "editTooltip": "Изменить напоминание",
+    "deleteTooltip": "Удалить напоминание",
+    "reminderTitle": "Заголовок напоминания",
+    "reminderTitlePlaceholder": "Введите заголовок напоминания",
+    "reminderBody": "Текст напоминания",
+    "reminderBodyPlaceholder": "Введите текст напоминания",
+    "requiredReminder": "Обязательное напоминание",
+    "titleAndBodyRequired": "Требуются заголовок и текст напоминания.",
+    "removed": "«{{title}}» удалено"
+  },
+  "organizationRules": {
+    "settingsTabs": {
+      "ORGANIZATIONAL": "Уровень организации",
+      "DSP": "Уровень DSP"
+    },
+    "geofenceToleranceLabel": "Допуск геозоны",
+    "geofenceTolerancePlaceholder": "Введите расстояние",
+    "geofenceToleranceUnitLabel": "Единица расстояния",
+    "geofenceToleranceUnitPlaceholder": "Выберите единицу",
+    "geofenceToleranceHint": "Разрешает отправку визита в пределах этого расстояния от ожидаемого места.",
+    "geofenceSuggestionClockInCountLabel": "Число отметок для предложения геозоны",
+    "geofenceSuggestionClockInCountPlaceholder": "Введите число",
+    "geofenceSuggestionClockInCountHint": "После стольких отметок прихода в радиусе геозоны одной и той же области администраторы получат уведомление добавить там геозону.",
+    "mileageLowBalanceThresholdLabel": "Порог низкого остатка миль",
+    "mileageLowBalanceThresholdPlaceholder": "Введите мили",
+    "mileageLowBalanceThresholdHint": "DSP должны подтвердить, если оставшиеся месячные мили клиента не выше этого значения, перед завершением смены.",
+    "dataRetentionLabel": "Хранение данных (годы)",
+    "dataRetentionPlaceholder": "Выберите срок хранения",
+    "saveRules": "Сохранить правила",
+    "dataRetentionOptions": {
+      "7": "7 лет (по умолчанию)",
+      "5": "5 лет",
+      "3": "3 года",
+      "1": "1 год"
+    },
+    "clockOutReminder": {
+      "sectionDescription": "Настройки компании по умолчанию для напоминания «Вы забыли завершить смену?». Переопределения для DSP задаются при редактировании пользователя.",
+      "distanceValueLabel": "Расстояние геозоны",
+      "distanceValuePlaceholder": "Введите расстояние",
+      "distanceUnitLabel": "Единица расстояния",
+      "distanceUnitPlaceholder": "Выберите единицу",
+      "distanceHint": "Напоминание срабатывает, когда DSP удаляется на это расстояние от места начала смены.",
+      "hoursLabel": "Порог часов",
+      "hoursPlaceholder": "Введите часы",
+      "hoursHint": "Напоминание срабатывает, если DSP остаётся в смене дольше указанного числа часов.",
+      "distanceUnits": {
+        "MILES": "Мили",
+        "FEET": "Футы"
+      }
+    }
+  },
+  "clientFileTypes": {
+    "description": "Управление глобальными категориями файлов клиента и правилами обязательных документов.",
+    "addType": "Добавить тип файла клиента",
+    "editType": "Изменить тип файла клиента",
+    "loading": "Загрузка...",
+    "empty": "Типы файлов клиента ещё не созданы.",
+    "columns": {
+      "name": "Название",
+      "effective": "Действует с",
+      "expiration": "Истекает",
+      "required": "Обязательно",
+      "status": "Статус",
+      "action": "Действие"
+    },
+    "saveChanges": "Сохранить изменения",
+    "createType": "Создать тип",
+    "searchPlaceholder": "Поиск типов файлов клиента",
+    "namePlaceholder": "Введите название типа файла",
+    "effectiveDate": "Дата начала действия",
+    "enableExpirationDate": "Включить дату истечения",
+    "expirationDate": "Дата истечения",
+    "requiredForClientSave": "Обязательно для сохранения клиента",
+    "datePlaceholder": "ДД/ММ/ГГГГ",
+    "editTooltip": "Изменить тип файла клиента",
+    "deleteTooltip": "Удалить тип файла клиента",
+    "editAriaLabel": "Изменить {{name}}",
+    "deleteAriaLabel": "Удалить {{name}}",
+    "deleteTitle": "Удалить тип файла клиента",
+    "deleteDescription": "Удалить «{{name}}»?",
+    "errors": {
+      "nameRequired": "Укажите название типа файла.",
+      "effectiveDateRequired": "Укажите дату начала действия.",
+      "expirationBeforeEffective": "Дата истечения должна быть не раньше даты начала действия."
+    }
+  },
+  "expirationAlerts": {
+    "loading": "Загрузка оповещений об истечении срока...",
+    "certLicenseLabel": "Оповещения об истечении сертификатов и лицензий",
+    "continuingEdLabel": "Оповещения об истечении непрерывного образования",
+    "templatePlaceholder": "Введите шаблон оповещения...",
+    "errors": {
+      "bothRequired": "Требуются оба шаблона оповещений об истечении срока."
+    },
+    "toast": {
+      "saved": "Настройки оповещений об истечении срока сохранены."
+    }
+  },
+  "formFolders": {
+    "roleAccessHint": "Доступ по ролям управляет только видимостью папки. Доступ к формам по-прежнему задаётся целевой аудиторией каждой формы.",
+    "loading": "Загрузка папок...",
+    "folders": "Папки",
+    "total": "Всего: {{count}}",
+    "noFoldersYet": "Папок пока нет",
+    "newFolder": "Новая папка",
+    "folderNamePlaceholder": "Название папки...",
+    "parentFolderPlaceholder": "Родительская папка (необязательно)",
+    "rootNoParent": "Корень (без родителя)",
+    "visibleToRoles": "Видно ролям",
+    "addFolder": "Добавить папку",
+    "untitledFolder": "Папка без названия",
+    "system": "Система",
+    "formsInFolder_one": "{{count}} форма в этой папке",
+    "formsInFolder_few": "{{count}} формы в этой папке",
+    "formsInFolder_many": "{{count}} форм в этой папке",
+    "formsInFolder_other": "{{count}} формы в этой папке",
+    "removeFolderTooltip": "Удалить {{name}}",
+    "folderNameLabel": "Название папки",
+    "visibleToRolesLabel": "Видно ролям",
+    "selectRolesPlaceholder": "Выберите роли, которым видна эта папка",
+    "parentFolder": "Родительская папка",
+    "visibilityHint": "Папки управляют навигацией и видимостью в конструкторе форм. Они не дают доступ к формам; целевая аудитория по-прежнему определяет, кто может отправлять каждую форму.",
+    "childFolders": "Дочерние папки",
+    "childFoldersHint": "Только просмотр — управляйте вложенными папками в дереве или создайте новые папки ниже.",
+    "formCount_one": "{{count}} форма",
+    "formCount_few": "{{count}} формы",
+    "formCount_many": "{{count}} форм",
+    "formCount_other": "{{count}} формы",
+    "roleCount_one": "{{count}} роль",
+    "roleCount_few": "{{count}} роли",
+    "roleCount_many": "{{count}} ролей",
+    "roleCount_other": "{{count}} роли",
+    "formsInThisFolder": "Формы в этой папке",
+    "formsVisibilityHint": "Формы показаны здесь только для обзора. Перемещайте формы в редакторе конструктора форм.",
+    "loadingForms": "Загрузка форм...",
+    "noFormsInFolder": "В этой папке пока нет форм",
+    "updated": "Обновлено {{date}}",
+    "version": "v{{version}}",
+    "draft": "Черновик",
+    "statusPublished": "Опубликовано",
+    "statusDraft": "Черновик",
+    "statusRetired": "Снято",
+    "saveChanges": "Сохранить изменения",
+    "selectFolder": "Выберите папку",
+    "selectFolderHint": "Выберите папку слева или создайте новую.",
+    "deleteTitle": "Удалить папку",
+    "deleteDescription": "Удалить «{{name}}»? Это нельзя отменить.",
+    "deleteConfirm": "Удалить папку",
+    "roleCategorySystem": "СИСТЕМА",
+    "roleCategoryOther": "Прочее",
+    "errors": {
+      "folderNameRequired": "Укажите название папки",
+      "selectAtLeastOneRole": "Выберите хотя бы одну роль для этой папки",
+      "addFailed": "Не удалось добавить папку",
+      "updateFailed": "Не удалось обновить папку",
+      "removeFailed": "Не удалось удалить папку"
+    },
+    "toast": {
+      "folderAdded": "Папка «{{name}}» добавлена",
+      "folderUpdated": "Папка «{{name}}» обновлена",
+      "folderRemoved": "Папка «{{name}}» удалена"
+    }
+  },
+  "notificationEmails": {
+    "loading": "Загрузка…",
+    "empty": "Адресов уведомлений пока нет.",
+    "columns": {
+      "fullName": "Полное имя",
+      "emailAddress": "Адрес электронной почты",
+      "status": "Статус"
+    },
+    "fullNamePlaceholder": "Полное имя",
+    "emailPlaceholder": "Адрес электронной почты",
+    "deleteTitle": "Удалить адрес уведомлений",
+    "deleteDescription": "Удалить «{{email}}»? На этот адрес больше не будут отправляться уведомления безопасности.",
+    "deleteDescriptionGeneric": "Удалить этот адрес уведомлений? Это действие нельзя отменить.",
+    "errors": {
+      "fullNameRequired": "Укажите полное имя",
+      "emailRequired": "Укажите адрес электронной почты",
+      "invalidEmail": "Введите действительный адрес электронной почты",
+      "updateFailed": "Не удалось обновить запись",
+      "addFailed": "Не удалось добавить адрес уведомлений"
+    },
+    "toast": {
+      "updated": "Запись успешно обновлена",
+      "removed": "«{{email}}» успешно удалён",
+      "added": "Адрес уведомлений успешно добавлен"
+    }
+  },
+  "carePlanRenewal": {
+    "description": "Если включено, система ежедневно в заданное время проверяет, не старше ли опубликованная версия шаблона поддержки по уходу периода продления. На каждую поддержку по уходу создаётся одна задача (не на каждого клиента). Задачи появляются в центре действий, чтобы администраторы создали новую версию шаблона в конструкторе форм. Время проверки — локальное время сервера (как в системе почтовых оповещений).",
+    "enableLabel": "Включить напоминания о продлении поддержки по уходу",
+    "renewalPeriodLabel": "Период продления (дни)",
+    "renewalPeriodPlaceholder": "например, 30",
+    "dailyCheckTimeLabel": "Время ежедневной проверки",
+    "dailyCheckTimePlaceholder": "09:00",
+    "serverTimeNow": "Сейчас на сервере:",
+    "toast": {
+      "saved": "Настройки продления поддержки по уходу сохранены",
+      "saveFailed": "Не удалось сохранить настройки продления поддержки по уходу"
+    }
+  },
+  "carePlanOptions": {
+    "nameField": "Название пункта",
+    "categoryField": "Категория",
+    "categoryPlaceholder": "Выберите категорию",
+    "isParentField": "Родительский пункт",
+    "parentItemField": "Родительский пункт",
+    "parentItemPlaceholder": "Выберите родительский пункт",
+    "noParentOption": "Нет (пункт верхнего уровня)",
+    "parentBadge": "Родительский пункт",
+    "subItemOf": "Подпункт: {{parent}}",
+    "subItemCount_one": "{{count}} подпункт",
+    "subItemCount_few": "{{count}} подпункта",
+    "subItemCount_many": "{{count}} подпунктов",
+    "subItemCount_other": "{{count}} подпункта",
+    "unassignedCategory": "Чек-лист",
+    "emptyList": "Пунктов поддержки по уходу пока нет.",
+    "addHeading": "Добавить новый пункт",
+    "addHint": "Отметьте пункт как родительский, чтобы добавлять подпункты, или выберите родителя, чтобы вложить пункт. Вложенность — до трёх уровней.",
+    "columns": {
+      "itemName": "Название пункта",
+      "category": "Категория",
+      "parentItem": "Родительский пункт",
+      "required": "Обязательно",
+      "actions": "Действия",
+      "timeRequired": "Обязательно время",
+      "notesRequired": "Обязательна заметка"
+    },
+    "requirements": {
+      "timeRequired": "Обязательно время",
+      "notesRequired": "Обязательна заметка",
+      "inherited": "Унаследовано",
+      "overridden": "Переопределено",
+      "reset": "Сбросить к категории",
+      "yes": "Да",
+      "no": "Нет",
+      "hint": "Каждый пункт наследует «Обязательно время» и «Обязательна заметка» от своей категории. Измените значение, чтобы переопределить его для пункта, или сбросьте, чтобы снова следовать категории."
+    },
+    "isRequiredField": "Обязательно",
+    "requiredBadge": "Обязательно",
+    "editTooltip": "Изменить {{label}}",
+    "showWhenCheckedField": "Если отмечено, показать",
+    "showWhenCheckedPlaceholder": "Выберите пункты для показа",
+    "showWhenCheckedHint": "Эти пункты скрыты в чек-листе смены, пока этот пункт не отмечен, и обязательны только когда он отмечен.",
+    "showWhenCheckedSummary": "Если отмечено, показывает: {{items}}",
+    "errors": {
+      "addFailed": "Не удалось добавить пункт",
+      "updateFailed": "Не удалось обновить пункт",
+      "parentRequired": "Выберите родительский пункт или отметьте этот пункт как родительский"
+    }
+  },
+  "carePlanCategories": {
+    "labelField": "Название категории",
+    "colorField": "Цвет оттенка",
+    "add": "Добавить категорию",
+    "systemDefault": "Системное значение",
+    "categoriesHeading": "Категории",
+    "reorderHint": "Перетаскивайте категории, чтобы изменить порядок для DSP и в поддержке по уходу клиента.",
+    "dragHandle": "Перетащить для изменения порядка категории",
+    "checklistItemHeading": "Пункт чек-листа по умолчанию",
+    "checklistItemBadge": "Пункт чек-листа",
+    "notACategory": "Не категория",
+    "otherDescription": "«Другое» — встроенный пункт чек-листа (белый) для свободных записей по клиенту. Это не категория, её нельзя удалить.",
+    "errors": {
+      "labelRequired": "Укажите название категории",
+      "colorInvalid": "Введите действительный HEX-цвет (например, #DBEAFE)",
+      "addFailed": "Не удалось добавить категорию",
+      "updateFailed": "Не удалось обновить категорию",
+      "removeFailed": "Не удалось удалить категорию",
+      "otherReserved": "«Другое» зарезервировано как пункт чек-листа по умолчанию, а не как категория",
+      "reorderFailed": "Не удалось изменить порядок категорий"
+    },
+    "edit": {
+      "title": "Настройки: {{name}}",
+      "aiSummaryAvailable": "Доступна сводка ИИ",
+      "aiSummaryHint": "Если включено, DSP могут создавать заметки с помощью ИИ для пунктов этой категории.",
+      "condensed": "Сжатый вид",
+      "condensedHint": "Если включено, DSP видят эту категорию свёрнутой в одну строку. При нажатии список пунктов раскрывается на месте, сгруппированный по подкатегориям (если есть).",
+      "oneSummaryForSection": "Одно резюме для всего раздела",
+      "oneSummaryForSectionHint": "Если включено, DSP отмечают пункты простыми флажками и пишут одно резюме «Как вы поддержали все пункты выше?» для всего раздела вместо заметки к каждому пункту.",
+      "itemDefaultsHeading": "Значения по умолчанию для пунктов",
+      "itemDefaultsHint": "Новые и сброшенные пункты этой категории используют эти значения. Каждый пункт может переопределить их в списке пунктов поддержки.",
+      "timeRequired": "Обязательно время",
+      "notesRequired": "Обязательна заметка",
+      "statusOptionsHeading": "Варианты статуса",
+      "statusOptionsHint": "Выберите статусы, доступные DSP. Ниже настройте обязательные поля для каждого статуса.",
+      "statusLabel": "Название статуса",
+      "addStatusLabel": "Добавить свой статус",
+      "addStatusPlaceholder": "Введите, чтобы добавить (например, частично выполнено)...",
+      "addStatus": "Добавить статус",
+      "configureStatus": "Настроить требования статуса",
+      "requireChange": "Не принимать без изменений",
+      "requireComment": "Требовать заметку при завершении",
+      "requireTime": "Требовать время при завершении",
+      "commentHelpText": "Подсказка к полю заметки",
+      "timeHelpText": "Подсказка к полю времени",
+      "statusLabelRequired": "Введите название статуса, чтобы добавить"
+    }
+  },
+  "dspViewEditor": {
+    "fixedTitle": "Фиксировано на каждой смене",
+    "fixedHeader": "Заголовок и статус",
+    "fixedClient": "Карточка клиента",
+    "fixedClockOut": "Завершить смену",
+    "sortableTitle": "Блоки документации",
+    "dragHandle": "Перетащить для изменения порядка",
+    "moveUp": "Выше",
+    "moveDown": "Ниже",
+    "resetToDefault": "Сбросить по умолчанию",
+    "blocks": {
+      "notepad": "Добавить заметку и сохранить",
+      "carePlan": "Поддержка по уходу (обязательно)",
+      "aiSummary": "Предложенная сводка ИИ",
+      "shiftNotes": "Заметки смены",
+      "medicalProfessionalVisits": "Визиты медицинских специалистов",
+      "reviewPlans": "Просмотреть поддержку по уходу / план рисков",
+      "reportIncident": "Сообщить об инциденте",
+      "photo": "Фото"
+    },
+    "toast": {
+      "saved": "Порядок вида DSP сохранён.",
+      "saveFailed": "Не удалось сохранить порядок вида DSP. Повторите попытку."
+    }
+  },
+  "completedShiftsLockTimer": {
+    "description": "После отправки завершённой смены DSP может редактировать её до истечения этого таймера. По истечении срока смена блокируется и не может быть изменена.",
+    "lockTimerValueLabel": "Значение таймера блокировки",
+    "lockTimerValuePlaceholder": "например, 24",
+    "unitLabel": "Единица",
+    "unitPlaceholder": "Выберите единицу",
+    "units": {
+      "MINUTES": "Минуты",
+      "HOURS": "Часы",
+      "DAYS": "Дни"
+    },
+    "toast": {
+      "saved": "Таймер блокировки завершённых смен сохранён",
+      "saveFailed": "Не удалось сохранить настройки таймера блокировки"
+    }
+  },
+  "familyPortal": {
+    "description": "Выберите, какие разделы заметок смены видны пользователям семьи на портале.",
+    "currentShiftNotesLabel": "Разрешить семье просматривать текущие заметки смены",
+    "previousShiftNotesLabel": "Разрешить семье просматривать предыдущие заметки смены",
+    "errors": {
+      "atLeastOneRequired": "Выберите хотя бы один раздел заметок смены для просмотра семьёй."
+    },
+    "toast": {
+      "saved": "Настройки семейного портала сохранены.",
+      "saveFailed": "Не удалось сохранить настройки семейного портала. Повторите попытку."
+    }
+  },
+  "configList": {
+    "loading": "Загрузка...",
+    "empty": "No items yet.",
+    "editTooltip": "Edit {{label}}",
+    "removeTooltip": "Удалить {{label}}",
+    "columns": {
+      "itemName": "Item name",
+      "actions": "Actions"
+    },
+    "errors": {
+      "fieldRequired": "Это поле обязательно",
+      "alreadyExists": "«{{label}}» уже существует",
+      "addFailed": "Не удалось добавить пункт",
+      "removeFailed": "Не удалось удалить пункт",
+      "updateFailed": "Не удалось обновить пункт"
+    }
+  },
+  "emergencyPlans": {
+    "add": "Добавить план",
+    "addTitle": "Добавить план экстренных действий",
+    "name": "Название плана",
+    "scope": "Назначение",
+    "scopeGlobal": "Глобальный (все клиенты)",
+    "scopeClients": "Отдельные клиенты",
+    "scopeClientsCount": "{{count}} клиентов",
+    "clients": "Клиенты",
+    "source": "Тип содержимого",
+    "sourceForm": "Форма",
+    "sourceDocument": "PDF",
+    "selectTemplate": "Форма плана",
+    "selectTemplatePlaceholder": "Выберите опубликованную форму",
+    "noTemplates": "Нет опубликованных форм. Сначала создайте их в конструкторе форм.",
+    "loadingTemplate": "Загрузка формы…",
+    "pdfUpload": "PDF-файл",
+    "pdfOnly": "Разрешены только файлы PDF.",
+    "empty": "Планов пока нет.",
+    "noSearchResults": "Нет планов по вашему запросу.",
+    "searchPlaceholder": "Поиск по названию, клиенту или типу…",
+    "viewPlan": "Открыть план",
+    "submittedAnswers": "Отправленные ответы",
+    "noSubmittedValues": "Нет отправленных значений для этого плана.",
+    "previewUnavailable": "Просмотр PDF недоступен.",
+    "columns": {
+      "name": "Название",
+      "clients": "Клиенты",
+      "assignment": "Назначение",
+      "type": "Тип",
+      "source": "Источник",
+      "actions": "Действия"
+    },
+    "created": "План создан.",
+    "saveFailed": "Не удалось сохранить план.",
+    "uploadFailed": "Ошибка загрузки файла.",
+    "deleted": "Удалено «{{name}}».",
+    "deleteFailed": "Не удалось удалить план.",
+    "delete": "Удалить {{name}}"
+  }
+}

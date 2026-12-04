@@ -1,0 +1,342 @@
+{
+  "title": "Constructor de formularios",
+  "subtitle": "Cree, administre, publique y versione plantillas de formularios reutilizables para clientes, DSP y coordinadores de cuidados",
+  "createPage": {
+    "title": "Crear nueva plantilla",
+    "subtitle": "Configure la información básica de su nueva plantilla de formulario",
+    "templateCreated": "Plantilla creada correctamente",
+    "createFailed": "No se pudo crear la plantilla",
+    "descriptionOptional": "Descripción (opcional)",
+    "lifecycleMetadata": "Ciclo de vida y metadatos de auditoría",
+    "currentUserAuto": "Usuario actual (automático)",
+    "todayAuto": "Hoy (automático)",
+    "initialVersion": "Versión inicial",
+    "auditHint": "Todos los cambios de la plantilla se versionan y auditan. Las plantillas en borrador se pueden editar libremente antes de publicarlas.",
+    "nextTitle": "Siguiente: cree su formulario",
+    "nextDescription": "Después de crear este borrador, diseñará el formulario con el editor de plantillas. Los borradores se pueden editar y probar antes de publicarlos.",
+    "createDraft": "Crear borrador"
+  },
+  "searchTemplates": "Buscar plantillas...",
+  "allRoles": "Todos los roles",
+  "adminOnly": "Solo administrador",
+  "allStatuses": "Todos los estados",
+  "statusDraft": "Borrador",
+  "statusPublished": "Publicado",
+  "statusRetired": "Retirado",
+  "newTemplate": "Nueva plantilla",
+  "importTemplate": "Importar plantilla",
+  "allFolders": "Todas las carpetas",
+  "loadingFolders": "Cargando carpetas...",
+  "noFolders": "No hay carpetas disponibles",
+  "noFoldersHint": "Contacte a su administrador para configurar carpetas de formularios en Configuración del sistema.",
+  "foldersCount": "Carpetas ({{count}})",
+  "loadingTemplates": "Cargando plantillas...",
+  "noTemplates": "No se encontraron plantillas",
+  "noTemplatesHint": "Comience creando su primera plantilla de formulario en esta carpeta",
+  "createTemplate": "Crear plantilla",
+  "columns": {
+    "templateName": "Nombre de plantilla",
+    "type": "Tipo",
+    "targetAudience": "Audiencia objetivo",
+    "currentVersion": "Versión actual",
+    "status": "Estado",
+    "lastUpdated": "Última actualización",
+    "updatedBy": "Actualizado por",
+    "actions": "Acciones"
+  },
+  "templateType": {
+    "carePlan": "Apoyos de cuidado",
+    "genericForm": "Formulario genérico",
+    "emergencyPlan": "Plan de emergencia"
+  },
+  "actions": {
+    "view": "Ver",
+    "edit": "Editar",
+    "publish": "Publicar",
+    "retire": "Retirar",
+    "moveTo": "Mover a...",
+    "versions": "Versiones",
+    "submissions": "Envíos",
+    "viewSubmissions": "Ver envíos"
+  },
+  "moveModal": {
+    "moveTemplates": "Mover {{count}} plantillas",
+    "moveToFolder": "Mover a carpeta",
+    "moving": "Moviendo: {{name}}",
+    "moveHere": "Mover aquí"
+  },
+  "publishModal": {
+    "title": "Publicar plantilla",
+    "description": "La publicación guardará una instantánea del borrador actual como una nueva versión. Esta versión estará disponible para envíos en vivo. Los cambios futuros requerirán crear un nuevo borrador.",
+    "versionNotes": "Notas de versión",
+    "optional": "(opcional)",
+    "notesPlaceholder": "Describa qué cambió en esta versión...",
+    "cancel": "Cancelar",
+    "publishing": "Publicando...",
+    "publish": "Publicar plantilla"
+  },
+  "retireModal": {
+    "title": "Retirar plantilla",
+    "description": "Retirar esta plantilla impedirá nuevos envíos mientras se preservan todos los envíos históricos y el historial de versiones para fines de auditoría.",
+    "cancel": "Cancelar",
+    "retire": "Retirar plantilla"
+  },
+  "toast": {
+    "folderNotFound": "Carpeta no encontrada o no tiene acceso.",
+    "moved": "Plantilla movida correctamente",
+    "bulkMoved": "{{count}} plantillas movidas correctamente",
+    "published": "Plantilla publicada correctamente",
+    "retired": "Plantilla retirada correctamente",
+    "draftSaved": "Borrador guardado",
+    "saveDraftFailed": "No se pudo guardar el borrador",
+    "publishFailed": "No se pudo publicar la plantilla",
+    "newDraftVersionCreated": "Nueva versión de borrador creada",
+    "createVersionFailed": "No se pudo crear la nueva versión",
+    "previewSaveFailed": "No se pudo guardar el borrador antes de la vista previa",
+    "carePlanRenewed": "Apoyos de cuidado renovado. Tarea(s) de renovación relacionada(s) marcada(s) como completada(s).",
+    "templateCreatedNoOpen": "La plantilla se creó pero no se pudo abrir automáticamente.",
+    "duplicateTemplateName": "Ya existe una plantilla de formulario con este nombre"
+  },
+  "editor": {
+    "loadingTemplate": "Cargando plantilla...",
+    "loadError": "No se pudo cargar la plantilla. Puede haber sido eliminada o no tiene acceso.",
+    "retry": "Reintentar",
+    "backToList": "Volver a la lista",
+    "backToFormsBuilder": "Volver al constructor de formularios",
+    "formTemplateEditor": "Editor de plantillas de formulario",
+    "versions": "Versiones",
+    "preview": "Vista previa",
+    "saving": "Guardando...",
+    "saveDraft": "Guardar borrador",
+    "publishing": "Publicando...",
+    "publish": "Publicar",
+    "creating": "Creando…",
+    "createNewVersion": "Crear nueva versión",
+    "templateName": "Nombre de plantilla",
+    "templateNamePlaceholder": "p. ej., Formulario de admisión de cliente",
+    "templateType": "Tipo de plantilla",
+    "folder": "Carpeta",
+    "status": "Estado",
+    "hideDetails": "Ocultar detalles",
+    "editDetails": "Editar detalles",
+    "selectFolder": "Seleccionar una carpeta",
+    "noFoldersHint": "No hay carpetas disponibles. Agregue una carpeta de formularios en Configuración del sistema y asigne su rol.",
+    "description": "Descripción",
+    "descriptionPlaceholder": "Describa el propósito de esta plantilla...",
+    "currentVersion": "Versión actual",
+    "draft": "Borrador",
+    "createdBy": "Creado por",
+    "createdDate": "Fecha de creación",
+    "lastUpdated": "Última actualización",
+    "viewOnly": "Solo lectura",
+    "viewOnlyDescription": "Esta plantilla está bloqueada. Cree una nueva versión para editar una copia del esquema publicado como un nuevo borrador.",
+    "displayStatusEditingDraft": "{{status}} (editando borrador v{{version}})",
+    "displayStatusUnsaved": "BORRADOR (sin guardar)",
+    "validation": {
+      "addInputField": "Agregue al menos un campo de entrada antes de publicar.",
+      "allFieldsNeedLabel": "Todos los campos deben tener una etiqueta antes de publicar.",
+      "fieldMinOptions_one": "{{label}} debe tener al menos {{count}} opción antes de publicar.",
+      "fieldMinOptions_other": "{{label}} debe tener al menos {{count}} opciones antes de publicar.",
+      "fieldOptionsUnique": "Las opciones de {{label}} deben ser únicas antes de publicar.",
+      "minLengthGreaterThanMax": "{{label}}: La longitud mínima no puede ser mayor que la longitud máxima.",
+      "minValueGreaterThanMax": "{{label}}: El valor mínimo no puede ser mayor que el valor máximo.",
+      "minDateAfterMax": "{{label}}: La fecha mínima no puede ser posterior a la fecha máxima.",
+      "minTimeAfterMax": "{{label}}: La hora mínima no puede ser posterior a la hora máxima.",
+      "timeStepInvalid": "{{label}}: El intervalo de tiempo debe ser mayor que 0.",
+      "fileTypeRequired": "{{label}}: Se requiere al menos un tipo de archivo aceptado.",
+      "maxSizeInvalid": "{{label}}: El tamaño máximo debe ser mayor que 0.",
+      "maxFilesInvalid": "{{label}}: El número máximo de archivos debe ser mayor que 0.",
+      "templateNameRequired": "Ingrese un nombre de plantilla",
+      "folderRequired": "Seleccione una carpeta",
+      "roleRequired": "Seleccione un rol",
+      "selectUserFromRole": "Seleccione al menos un usuario del rol seleccionado",
+      "roleNoUsers": "El rol seleccionado no tiene ningún usuario",
+      "unsupportedFieldType": "{{label}} usa un tipo de campo no compatible ({{type}}) y no se puede publicar."
+    }
+  },
+  "submissions": {
+    "title": "Envíos de formularios",
+    "subtitle": "Ver envíos de {{name}}",
+    "allStatuses": "Todos los estados",
+    "statusSubmitted": "Enviado",
+    "statusDraft": "Borrador",
+    "noSubmissions": "No se encontraron envíos",
+    "submissionDetails": "Detalles del envío",
+    "publicLink": "Enlace público",
+    "submittedAnswers": "Respuestas enviadas",
+    "columns": {
+      "template": "Plantilla",
+      "targetAudience": "Audiencia objetivo",
+      "version": "Versión",
+      "status": "Estado",
+      "submittedAt": "Enviado el",
+      "createdAt": "Creado el",
+      "submittedBy": "Enviado por",
+      "entityId": "ID de entidad",
+      "templateVersion": "Versión de plantilla"
+    }
+  },
+  "propertiesPanel": {
+    "title": "Propiedades del campo",
+    "selectField": "Seleccione un campo para editar sus propiedades",
+    "readOnly": "Solo lectura",
+    "readOnlyDescription": "Las plantillas publicadas y retiradas no se pueden editar. Cree una nueva versión para cambiar los campos.",
+    "label": "Etiqueta",
+    "type": "Tipo",
+    "required": "Obligatorio",
+    "yes": "Sí",
+    "fieldLabel": "Etiqueta del campo",
+    "internalKey": "Clave interna",
+    "dataMappingHint": "Se usa para el mapeo de datos",
+    "requiredField": "Campo obligatorio",
+    "helpText": "Texto de ayuda",
+    "placeholder": "Marcador de posición",
+    "options": "Opciones",
+    "oneOptionPerLine": "Una opción por línea",
+    "addMinOptions_one": "Agregue al menos {{count}} opción.",
+    "addMinOptions_other": "Agregue al menos {{count}} opciones.",
+    "optionsMustBeUnique": "Las opciones deben ser únicas.",
+    "optionsHelpMin_one": "Agregue al menos {{min}} opciones, una por línea.",
+    "optionsHelpMin_other": "Agregue al menos {{min}} opciones, una por línea.",
+    "optionsHelpRange": "Agregue {{min}}-{{max}} opciones, una por línea.",
+    "optionLayout": "Disposición de opciones",
+    "layoutVertical": "Vertical",
+    "layoutHorizontal": "Horizontal",
+    "dropdownBehavior": "Comportamiento del menú desplegable",
+    "allowMultipleSelections": "Permitir selecciones múltiples",
+    "searchableDropdown": "Menú desplegable con búsqueda",
+    "dateFormat": "Formato de fecha",
+    "dateFormatHint": "El formato seleccionado se muestra como indicación del campo de fecha.",
+    "textAlignment": "Alineación del texto",
+    "alignLeft": "Izquierda",
+    "alignCenter": "Centro",
+    "alignRight": "Derecha",
+    "headingLevel": "Nivel de encabezado",
+    "headingLarge": "Encabezado grande",
+    "headingMedium": "Encabezado mediano",
+    "headingSmall": "Encabezado pequeño",
+    "instructionStyle": "Estilo de instrucción",
+    "toneDefault": "Predeterminado",
+    "toneInfo": "Información",
+    "toneWarning": "Advertencia",
+    "toneSuccess": "Éxito",
+    "minLength": "Longitud mínima",
+    "maxLength": "Longitud máxima",
+    "minValue": "Valor mínimo",
+    "maxValue": "Valor máximo",
+    "minDate": "Fecha mínima",
+    "maxDate": "Fecha máxima",
+    "minTime": "Hora mínima",
+    "maxTime": "Hora máxima",
+    "timeStep": "Intervalo de tiempo (minutos)",
+    "timeStepHint": "Controla el intervalo de tiempo seleccionable, como 15 o 30 minutos.",
+    "clear": "Borrar",
+    "acceptedFileTypes": "Tipos de archivo aceptados",
+    "selectFileTypes": "Seleccionar tipos de archivo",
+    "fileTypesHint": "Seleccione uno o más tipos de archivo permitidos por el módulo de archivos.",
+    "maxSizeMb": "Tamaño máximo (MB)",
+    "maxFiles": "Archivos máximos",
+    "penColor": "Color del lápiz",
+    "background": "Fondo",
+    "reset": "Restablecer",
+    "deleteField": "Eliminar campo",
+    "fileTypes": {
+      "pdf": "PDF",
+      "wordDoc": "Documento de Word (.doc)",
+      "wordDocx": "Documento de Word (.docx)",
+      "excelXls": "Hoja de cálculo de Excel (.xls)",
+      "excelXlsx": "Hoja de cálculo de Excel (.xlsx)",
+      "jpeg": "Imagen JPEG",
+      "png": "Imagen PNG",
+      "gif": "Imagen GIF",
+      "webp": "Imagen WebP",
+      "zip": "Archivo ZIP"
+    }
+  },
+  "versions": {
+    "current": "Actual",
+    "unsupportedFieldsWarning_one": "{{count}} campo de esta versión usa un tipo de campo que no se puede mostrar. Se muestra como un aviso a continuación.",
+    "unsupportedFieldsWarning_other": "{{count}} campos de esta versión usan tipos de campo que no se pueden mostrar. Se muestran como avisos a continuación.",
+    "publishDraft": "Publicar versión borrador",
+    "discardDraft": "Descartar versión borrador",
+    "notesTooLong": "Las notas de la versión deben tener {{max}} caracteres o menos.",
+    "discardModal": {
+      "title": "Descartar versión borrador",
+      "description": "Descartar v{{version}} elimina este borrador de forma permanente. Las versiones publicadas y los envíos históricos no se ven afectados.",
+      "cancel": "Cancelar",
+      "discarding": "Descartando...",
+      "discard": "Descartar borrador"
+    },
+    "toast": {
+      "discarded": "Versión borrador descartada",
+      "discardFailed": "No se pudo descartar la versión borrador"
+    }
+  },
+  "carePlanHistory": {
+    "noPastVersions": "No se encontraron versiones anteriores.",
+    "version": "Versión v{{version}}",
+    "submitted": "Enviado {{date}}",
+    "viewCarePlanAria": "Ver apoyos de cuidado v{{version}}"
+  },
+  "library": {
+    "title": "Biblioteca de campos",
+    "searchPlaceholder": "Buscar campos...",
+    "categories": {
+      "basic": "Básico",
+      "dateTime": "Fecha/Hora",
+      "choice": "Opción",
+      "advanced": "Avanzado",
+      "layout": "Diseño"
+    },
+    "types": {
+      "text": {
+        "label": "Texto de una línea",
+        "shortLabel": "Texto"
+      },
+      "textarea": {
+        "label": "Texto de varias líneas",
+        "shortLabel": "Multi"
+      },
+      "number": {
+        "label": "Número",
+        "shortLabel": "Número"
+      },
+      "date": {
+        "label": "Fecha",
+        "shortLabel": "Fecha"
+      },
+      "time": {
+        "label": "Hora",
+        "shortLabel": "Hora"
+      },
+      "checkbox": {
+        "label": "Casilla",
+        "shortLabel": "Casilla"
+      },
+      "radio": {
+        "label": "Opción/Selección",
+        "shortLabel": "Opción"
+      },
+      "select": {
+        "label": "Lista desplegable",
+        "shortLabel": "Lista"
+      },
+      "file_upload": {
+        "label": "Carga de archivo",
+        "shortLabel": "Archivo"
+      },
+      "signature": {
+        "label": "Firma",
+        "shortLabel": "Firma"
+      },
+      "section_header": {
+        "label": "Encabezado de sección",
+        "shortLabel": "Sección"
+      },
+      "instructions": {
+        "label": "Instrucciones/Texto de ayuda",
+        "shortLabel": "Ayuda"
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "title": "Programar turnos",
+  "subtitle": "Cree turnos asignados para {{clientName}}.",
+  "subtitleFallback": "Cliente",
+  "backToClients": "Volver a clientes",
+  "loadingCalendar": "Cargando calendario…",
+  "pastShift": {
+    "cancelTooltip": "No se puede cancelar un turno en una fecha pasada.",
+    "editMessage": "Los turnos pasados no se pueden editar."
+  },
+  "toast": {
+    "cancelMissingSchedule": "No se puede cancelar este turno. Falta la referencia de programación.",
+    "shiftCancelled": "Turno cancelado",
+    "shiftsCancelled": "{{count}} turnos cancelados",
+    "shiftUpdated": "Turno actualizado",
+    "scheduleUpdated": "Programación actualizada"
+  },
+  "common": {
+    "unassigned": "Sin asignar",
+    "loading": "Cargando…",
+    "emDash": "—",
+    "standardVisit": "Visita estándar",
+    "twoToOneCare": "Atención 2 a 1",
+    "scheduled": "Programado",
+    "nextDaySuffix": "(día siguiente)"
+  },
+  "comingSoon": {
+    "title": "Próximamente",
+    "message": "La creación de turnos programados estará disponible pronto."
+  },
+  "drawer": {
+    "title": "Nueva programación",
+    "client": "Cliente",
+    "selectedClient": "Cliente seleccionado",
+    "loadingClients": "Cargando clientes…",
+    "selectClient": "Seleccionar cliente",
+    "assignedDsps": "DSP asignados",
+    "assignedDsp": "DSP asignado",
+    "selectClientHint": "Seleccione un cliente arriba para elegir qué DSP trabajará estas visitas programadas.",
+    "loadingDsps": "Cargando DSP…",
+    "noDsps": "No hay DSP asignados a este cliente. Asigne DSP en Gestión de clientes y regrese aquí.",
+    "twoToOneHint": "La atención 2 a 1 está habilitada: elija el DSP principal (primer registro) y secundario.",
+    "singleDspHint": "Las visitas programadas se crearán para el DSP que seleccione a continuación.",
+    "startTime": "Hora de inicio",
+    "endTime": "Hora de fin",
+    "notes": "Notas",
+    "notesPlaceholder": "Notas opcionales de programación",
+    "cancel": "Cancelar",
+    "createSchedule": "Crear programación",
+    "toastSelectClient": "Seleccione un cliente",
+    "toastSelectBothDsps": "Seleccione DSP principal y secundario",
+    "toastDspsDifferent": "El DSP principal y secundario deben ser personas diferentes",
+    "toastSelectDsp": "Seleccione un DSP",
+    "toastSameStartEnd": "La hora de fin debe ser distinta de la hora de inicio",
+    "endsNextDay": "Termina al día siguiente (turno nocturno)"
+  },
+  "modals": {
+    "shiftDetails": {
+      "title": "Detalles del turno",
+      "editShift": "Editar turno",
+      "cancelShift": "Cancelar turno",
+      "client": "Cliente",
+      "date": "Fecha",
+      "time": "Hora",
+      "service": "Servicio",
+      "notes": "Notas",
+      "dspAssignment": "Asignación de DSP"
+    },
+    "dailyShifts": {
+      "title": "Turnos del {{date}}",
+      "selectHint": "Seleccione un turno para ver los detalles:",
+      "selectAll": "Seleccionar todo",
+      "cancel": "Cancelar"
+    },
+    "cancelConfirm": {
+      "title": "¿Cancelar turno programado?",
+      "description": "Esto cancelará el turno de esta fecha. El horario volverá a estar disponible para programación.",
+      "descriptionMultiple": "Esto cancelará {{count}} turnos seleccionados. Sus horarios volverán a estar disponibles para programación.",
+      "confirm": "Cancelar turno",
+      "keep": "Mantener turno"
+    }
+  },
+  "dspSlotPicker": {
+    "primaryDsp": "DSP principal (1.º)",
+    "secondaryDsp": "DSP secundario (2.º)",
+    "selectDsp": "Seleccionar DSP",
+    "swapOrder": "Intercambiar orden principal / secundario"
+  },
+  "formPanel": {
+    "saveChanges": "Guardar cambios",
+    "cancelEdit": "Cancelar edición",
+    "editSchedule": "Editar programación",
+    "editScope": "Alcance de la edición",
+    "thisShiftOnly": "Solo este turno",
+    "allShiftsInSeries": "Todos los turnos de la serie",
+    "shiftDate": "Fecha del turno",
+    "seriesChangesHint": "Los cambios se aplican a esta programación recurrente y a los turnos futuros.",
+    "loadingScheduleDetails": "Cargando detalles de la programación…"
+  },
+  "daySidebar": {
+    "viewDetails": "Ver detalles",
+    "openClientCalendar": "Abrir calendario del cliente",
+    "selectScope": "Seleccione un cliente o DSP para cargar los turnos programados en el calendario.",
+    "selectDay": "Seleccione un día para ver los detalles del turno.",
+    "pastDateViewOnly": "Fecha pasada: solo lectura. No se pueden crear nuevas programaciones para este día.",
+    "dailySummary": "Resumen diario",
+    "visits": "Visitas",
+    "totalHours": "Horas totales",
+    "noShifts": "No hay turnos este día.",
+    "shifts": "Turnos"
+  },
+  "calendarToolbar": {
+    "today": "Hoy",
+    "month": "Mes",
+    "year": "Año",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "moreCount": "+{{count}} más",
+    "noShiftsInRange": "No hay turnos programados en este rango.",
+    "views": {
+      "month": "Mes",
+      "week": "Semana",
+      "list": "Lista"
+    },
+    "months": {
+      "0": "Enero",
+      "1": "Febrero",
+      "2": "Marzo",
+      "3": "Abril",
+      "4": "Mayo",
+      "5": "Junio",
+      "6": "Julio",
+      "7": "Agosto",
+      "8": "Septiembre",
+      "9": "Octubre",
+      "10": "Noviembre",
+      "11": "Diciembre"
+    },
+    "weekdays": {
+      "sun": "Dom",
+      "mon": "Lun",
+      "tue": "Mar",
+      "wed": "Mié",
+      "thu": "Jue",
+      "fri": "Vie",
+      "sat": "Sáb"
+    }
+  }
+}

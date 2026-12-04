@@ -1,0 +1,86 @@
+{
+  "title": "Centro de capacitación",
+  "subtitle": "Encuentra videos, práctica autoguiada, SOPs y recursos rápidos en un solo lugar.",
+  "searchPlaceholder": "Buscar capacitaciones, guías, videos…",
+  "filters": {
+    "all": "Todos",
+    "allCategories": "Todas las categorías",
+    "category": "Categoría",
+    "type": "Tipo de contenido",
+    "VIDEO": "Videos",
+    "SELF_GUIDED": "Autoguiada",
+    "SOP_GUIDE": "SOPs y guías",
+    "QUICK_RESOURCE": "Recursos rápidos"
+  },
+  "categoryCards": {
+    "VIDEO": "Mira videos de capacitación sobre temas clave y funciones de la plataforma.",
+    "SELF_GUIDED": "Accede a módulos interactivos a tu propio ritmo.",
+    "SOP_GUIDE": "Consulta documentos paso a paso, listas de verificación y guías.",
+    "QUICK_RESOURCE": "Encuentra enlaces rápidos, plantillas y herramientas útiles."
+  },
+  "welcome": {
+    "eyebrow": "¡Bienvenida de nuevo, {{name}}!",
+    "headline": "Tu crecimiento, nuestro apoyo",
+    "body": "Explora capacitaciones, guías y recursos diseñados para ayudarte a brindar la mejor atención.",
+    "nameFallback": "hola"
+  },
+  "sections": {
+    "videos": "Videos",
+    "selfGuided": "Capacitación autoguiada",
+    "sops": "SOPs y guías",
+    "quickResources": "Recursos rápidos",
+    "continueLearning": "Continuar aprendizaje",
+    "continueWatching": "Seguir viendo",
+    "recentlyViewed": "Vistos recientemente",
+    "recent": "Actualizados recientemente",
+    "support": "Preguntas frecuentes / Soporte"
+  },
+  "continueLearning": {
+    "percentCompleted": "{{percent}}% completado",
+    "empty": "Aún no hay capacitación autoguiada para continuar."
+  },
+  "continueWatching": {
+    "title": "Seguir viendo"
+  },
+  "recentlyViewed": {
+    "empty": "Aún no hay capacitaciones vistas recientemente."
+  },
+  "meta": {
+    "category": "Categoría",
+    "duration": "Duración",
+    "audience": "Audiencia",
+    "owner": "Responsable",
+    "updated": "Actualizado",
+    "format": "Formato"
+  },
+  "actions": {
+    "watch": "Ver",
+    "open": "Abrir",
+    "download": "Descargar",
+    "start": "Comenzar",
+    "continue": "Continuar",
+    "continueWatching": "Seguir viendo",
+    "viewAll": "Ver todo",
+    "showLess": "Ver menos",
+    "backToHub": "Volver al centro de capacitación",
+    "openSupport": "Abrir chat de ayuda",
+    "viewFaq": "Ver preguntas frecuentes",
+    "contactSupport": "Contactar soporte",
+    "myTickets": "Mis tickets",
+    "retry": "Intentar de nuevo"
+  },
+  "support": {
+    "title": "¿Aún tienes preguntas?",
+    "body": "Si el contenido de capacitación no resuelve tu problema, contacta soporte desde aquí.",
+    "bannerBody": "Encuentra respuestas en las preguntas frecuentes o comunícate con el equipo de soporte.",
+    "unavailableTitle": "Contenido no disponible",
+    "unavailableBody": "Este elemento de capacitación no está disponible. Contacta soporte si aún necesitas ayuda."
+  },
+  "loadError": {
+    "title": "No se pudo cargar el Centro de capacitación",
+    "body": "Algo salió mal al mostrar tu capacitación. Inténtalo de nuevo o contacta soporte si sigue ocurriendo.",
+    "catalog": "No se pudo cargar el contenido de capacitación en este momento."
+  },
+  "empty": "No hay contenido de capacitación publicado que coincida con tus filtros.",
+  "minutes": "{{count}} min"
+}

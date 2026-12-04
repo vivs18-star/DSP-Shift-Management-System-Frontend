@@ -1,0 +1,10 @@
+{
+  "dsp": "DSP",
+  "moreCount": "+ ещё {{count}}",
+  "datePlaceholder": "MM/DD/YYYY",
+  "notAvailable": "N/A",
+  "empty": {
+    "title": "Визиты не найдены",
+    "description": "Попробуйте изменить фильтры или выбрать другого специалиста по уходу"
+  }
+}

@@ -1,0 +1,681 @@
+{
+  "loading": "Загрузка…",
+  "loadingBuilder": "Загрузка конструктора рабочих процессов...",
+  "createFlow": "Создать процесс",
+  "empty": {
+    "title": "Рабочих процессов пока нет",
+    "description": "Автоматизируйте процессы, создав первый рабочий процесс."
+  },
+  "deleteTitle": "Удалить рабочий процесс",
+  "deleteDescription": "Удалить этот рабочий процесс? Это действие нельзя отменить.",
+  "deleteFailed": "Не удалось удалить рабочий процесс. Повторите попытку.",
+  "badge": {
+    "informationLeavingOrg": "Данные покидают организацию"
+  },
+  "columns": {
+    "workflowName": "Название процесса",
+    "targetObject": "Целевой объект",
+    "triggerType": "Тип триггера",
+    "status": "Статус",
+    "lastModified": "Изменён",
+    "actions": "Действия"
+  },
+  "status": {
+    "ACTIVE": "Активен",
+    "DRAFT": "Черновик",
+    "INACTIVE": "Неактивен"
+  },
+  "tooltips": {
+    "editWorkflow": "Изменить процесс",
+    "executionHistory": "История выполнения",
+    "deleteWorkflow": "Удалить процесс"
+  },
+  "filters": {
+    "searchPlaceholder": "Поиск процессов...",
+    "allStatuses": "Все статусы",
+    "allObjects": "Все объекты",
+    "allTriggers": "Все триггеры",
+    "statusDraft": "Черновик",
+    "statusActive": "Активен",
+    "statusInactive": "Неактивен"
+  },
+  "targets": {
+    "VISIT": "Смена",
+    "USER": "DSP",
+    "PATIENT": "Клиент",
+    "CARE_COORDINATOR": "Координатор ухода",
+    "GROUP": "Группа",
+    "FORM_TEMPLATE": "Шаблон формы",
+    "FORM_SUBMISSION": "Отправка формы",
+    "CARE_PLAN": "Поддержка по уходу",
+    "SHIFT": "Событие смены",
+    "SHIFT_DOCUMENTATION": "Документация смены",
+    "AI_SUGGESTION": "Предложение ИИ",
+    "TASK": "Задача",
+    "ALERT": "Оповещение"
+  },
+  "triggers": {
+    "CREATION": "При создании",
+    "UPDATE": "При обновлении",
+    "DELETION": "При удалении",
+    "STATUS_CHANGE": "При смене статуса",
+    "FIELD_UPDATE": "При обновлении любого поля",
+    "DRAFT": "При черновике",
+    "PUBLISHED": "При публикации",
+    "SUBMITTED": "При отправке",
+    "ACTIVATED": "При активации",
+    "STARTED": "При старте",
+    "ENDED": "При окончании",
+    "INCOMPLETE": "При незавершённом",
+    "COMPLETED": "При завершении",
+    "GENERATED": "При генерации",
+    "UNRESOLVED": "При нерешённом",
+    "APPROVED": "При одобрении",
+    "REJECTED": "При отклонении"
+  },
+  "recipients": {
+    "label": "Получатели",
+    "selectAtLeastOne": "Выберите хотя бы одного получателя.",
+    "hintAllUsers": "«Все пользователи» отправляет всем, если ниже не выбраны конкретные пользователи.",
+    "hintRoles": "Выберите одну или несколько ролей. Необязательно: укажите пользователей для каждой роли.",
+    "placeholder": "Выберите получателей…",
+    "dspUsersOptional": "Пользователи DSP (необязательно)",
+    "adminUsersOptional": "Администраторы (необязательно)",
+    "selectDspUsers": "Выберите пользователей DSP…",
+    "selectAdminUsers": "Выберите администраторов…",
+    "allUsersMessage": "Это сообщение получат все активные пользователи организации с ролями, допущенными к чату.",
+    "roles": {
+      "ALL_USERS": "Все пользователи",
+      "DSP": "DSP",
+      "ADMIN": "Администратор",
+      "CARE_COORDINATOR": "Координатор ухода"
+    }
+  },
+  "assignForms": {
+    "assignToUserTypes": "Назначить типам пользователей",
+    "assignToUserTypesHint": "Выберите, какие типы пользователей должны получить эту форму.",
+    "selectUserTypes": "Выберите типы пользователей…",
+    "assignToDsp": "Назначить DSP",
+    "assignToAdmin": "Назначить администратору",
+    "assignToCareCoordinator": "Назначить координатору ухода",
+    "dspHint": "«Все DSP» выбирает каждого DSP, связанного с созданным клиентом. Чтобы переопределить, выберите конкретных DSP.",
+    "selectRole": "Выберите {{role}}…",
+    "allLabels": {
+      "DSP": "Все DSP",
+      "ADMIN": "Все администраторы",
+      "CARE_COORDINATOR": "Все координаторы ухода"
+    },
+    "roles": {
+      "DSP": "DSP",
+      "ADMIN": "Администратор",
+      "CARE_COORDINATOR": "Координатор ухода"
+    }
+  },
+  "logs": {
+    "executionHistory": "История выполнения",
+    "retryTitle": "Повторить запуск процесса",
+    "retrySkipSteps": "Это пропустит {{count}} шаг, который уже успешно выполнен, и повторит запуск с точки сбоя. Продолжить?",
+    "retrySkipSteps_one": "Это пропустит {{count}} шаг, который уже успешно выполнен, и повторит запуск с точки сбоя. Продолжить?",
+    "retrySkipSteps_few": "Это пропустит {{count}} шага, которые уже успешно выполнены, и повторит запуск с точки сбоя. Продолжить?",
+    "retrySkipSteps_many": "Это пропустит {{count}} шагов, которые уже успешно выполнены, и повторит запуск с точки сбоя. Продолжить?",
+    "retrySkipSteps_other": "Это пропустит {{count}} шага, которые уже успешно выполнены, и повторит запуск с точки сбоя. Продолжить?",
+    "retryFullRun": "Это полностью повторит рабочий процесс с тем же контекстом триггера, что и неудачный запуск. Продолжить?",
+    "retry": "Повторить",
+    "tabs": {
+      "all": "Все",
+      "SUCCESS": "Успех",
+      "FAILED": "Ошибка",
+      "SKIPPED": "Пропущено",
+      "SCHEDULED": "Запланировано",
+      "WAITING": "Ожидание",
+      "HALTED": "Остановлено"
+    },
+    "columns": {
+      "triggeredAt": "Запущено",
+      "status": "Статус",
+      "duration": "Длительность",
+      "error": "Ошибка"
+    },
+    "empty": "Для этого процесса ещё нет журналов выполнения.",
+    "detail": {
+      "triggerContext": "Контекст триггера",
+      "stepTrace": "Трассировка шагов",
+      "rawJson": "Исходный JSON",
+      "backToList": "Назад к списку запусков",
+      "duration": "Длительность",
+      "steps": "Шаги",
+      "error": "Ошибка",
+      "noStepResults": "Результаты шагов не записаны.",
+      "triggerFallback": "Триггер",
+      "type": "Тип",
+      "stepId": "ID шага",
+      "stepProperties": "Свойства шага",
+      "noMatchingStep": "Сохранённый шаг процесса не соответствует этой строке запуска (тип {{type}}). Свойства конструктора не показаны, чтобы не вводить в заблуждение. Используйте «Вывод / детали», если они есть.",
+      "outputDetail": "Вывод / детали",
+      "skippedPrevious": "Пропущено (предыдущий запуск)",
+      "scheduledFor": "Запланировано на {{when}}. Следующие шаги выполнятся, когда наступит это задание.",
+      "laterExecution": "позднее выполнение",
+      "branchStopped": "Ветвь остановлена (условие)",
+      "template": "Шаблон",
+      "resolvedOutput": "Разрешённый вывод",
+      "retryFromHere": "Повторить отсюда",
+      "retryFromHereTitle": "Повторить с этого шага — продолжить процесс, пропустив уже выполненные шаги",
+      "noTriggerContext": "Для этого запуска нет контекста триггера.",
+      "copied": "Скопировано!",
+      "copy": "Копировать",
+      "unknownUser": "Неизвестный пользователь",
+      "unknownRole": "Неизвестная роль",
+      "role": "Роль",
+      "assign": "Назначить",
+      "remove": "Удалить",
+      "user": "Пользователь",
+      "changedFields": "Измененные поля",
+      "field": "Поле",
+      "oldValue": "Старое значение",
+      "newValue": "Новое значение",
+      "noData": "Нет данных."
+    }
+  },
+  "builder": {
+    "loading": "Загрузка процесса…",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "saving": "Сохранение…",
+    "saveAsDraft": "Сохранить как черновик",
+    "saveChanges": "Сохранить изменения",
+    "updating": "Обновление…",
+    "deactivate": "Деактивировать",
+    "activateFlow": "Активировать процесс",
+    "executionHistory": "История выполнения",
+    "closePanel": "Закрыть панель",
+    "closeProperties": "Закрыть свойства",
+    "flowElements": "Элементы процесса",
+    "properties": "Свойства",
+    "selectStepHint": "Выберите шаг на холсте, чтобы просмотреть и изменить его свойства.",
+    "stepCount_one": "{{count}} шаг",
+    "stepCount_few": "{{count}} шага",
+    "stepCount_many": "{{count}} шагов",
+    "stepCount_other": "{{count}} шага",
+    "connectionCount_one": "{{count}} соединение",
+    "connectionCount_few": "{{count}} соединения",
+    "connectionCount_many": "{{count}} соединений",
+    "connectionCount_other": "{{count}} соединения",
+    "canvasMobileHint": "Нажмите нижний порт, затем другой порт, чтобы соединить. Перетащите карточку шага, чтобы переместить её.",
+    "releaseOnCanvas": "Отпустите на холсте, чтобы разместить",
+    "removeStep": "Удалить шаг",
+    "removeConnection": "Удалить соединение",
+    "removeConnectionDescription": "Удалить это соединение?",
+    "yesRemove": "Да, удалить",
+    "noCancel": "Нет, отмена",
+    "unsavedChanges": "Несохранённые изменения",
+    "unsavedDraftDescription": "Есть несохранённые изменения. Сохраните как черновик, чтобы продолжить позже, или отмените, чтобы потерять правки.",
+    "unsavedDescription": "Есть несохранённые изменения. Сохраните, чтобы оставить правки, или отмените, чтобы потерять их.",
+    "continueEditing": "Продолжить редактирование",
+    "discardChanges": "Отменить изменения",
+    "outsideOrgTitle": "Предупреждение: вне организации",
+    "outsideOrgDescription": "Вы собираетесь отправить информацию за пределы RG. Продолжить?",
+    "yesProceed": "Да, продолжить",
+    "defaultWorkflowName": "Процесс {{timestamp}}",
+    "variables": "Переменные",
+    "noVariables": "Для этого целевого объекта нет переменных.",
+    "noVariablesInline": "(Нет переменных)",
+    "copyVariable": "Копировать {{tag}}",
+    "nodes": {
+      "trigger": "Триггер события",
+      "condition": "Условие поля",
+      "updateRecord": "Обновить запись",
+      "createNotification": "Создать оповещение",
+      "createActionItem": "Создать задачу",
+      "assignForms": "Назначить формы",
+      "sendMessage": "Отправить сообщение",
+      "assignGroup": "Назначить в группу",
+      "schedule": "Запланированное действие"
+    },
+    "palette": {
+      "condition": "Проверить условие поля",
+      "updateRecord": "Изменить поле записи",
+      "createNotification": "Отправить оповещение роли исполнителя",
+      "createActionItem": "Создать задачу центра действий для пользователя или группы",
+      "assignForms": "Назначить опубликованные формы при создании клиента",
+      "sendMessage": "Начать чат с выбранными получателями",
+      "assignGroup": "Назначить пользователя в группу",
+      "schedule": "Задержка или ожидание перед следующим шагом",
+      "unavailableDeletion": "Недоступно для процессов удаления.",
+      "noUpdatableFields": "У этого объекта нет изменяемых полей.",
+      "assignFormsClientOnly": "«Назначить формы» доступно только для процессов создания клиента."
+    },
+    "fields": {
+      "stepName": "Название шага",
+      "elementType": "Тип элемента",
+      "targetObject": "Целевой объект",
+      "triggerType": "Тип триггера",
+      "description": "Описание",
+      "field": "Поле",
+      "operator": "Оператор",
+      "value": "Значение",
+      "fieldToUpdate": "Поле для обновления",
+      "assignRelatedRecord": "Назначить связанную запись",
+      "newValue": "Новое значение",
+      "priority": "Приоритет",
+      "assignee": "Исполнитель",
+      "notifyUsers": "Уведомить пользователей",
+      "notificationTemplate": "Шаблон уведомления",
+      "alertTitle": "Заголовок оповещения",
+      "alertMessage": "Текст оповещения",
+      "taskAction": "Действие задачи",
+      "group": "Группа",
+      "assignUsers": "Назначить пользователей",
+      "taskType": "Тип задачи",
+      "requiresAdminVerification": "Требуется проверка администратора",
+      "sendLifecycleNotifications": "Отправлять автоматические уведомления жизненного цикла",
+      "taskTitle": "Название задачи",
+      "taskDetails": "Сведения о задаче",
+      "form": "Форма",
+      "assignToAllDsps": "Назначить всем связанным DSP",
+      "conversationName": "Название переписки (необязательно)",
+      "message": "Сообщение",
+      "timing": "Время",
+      "delayDuration": "Длительность задержки",
+      "executeAt": "Выполнить в",
+      "repeatEveryMinutes": "Повторять каждые N минут",
+      "maxAttempts": "Макс. попыток",
+      "quietHoursStart": "Начало тихих часов",
+      "quietHoursEnd": "Конец тихих часов",
+      "repeatUntilResolved": "Повторять до решения"
+    },
+    "placeholders": {
+      "enterStepName": "Введите название шага…",
+      "selectObject": "Выберите объект…",
+      "selectTrigger": "Выберите триггер…",
+      "addNotes": "Добавьте примечания или описание…",
+      "selectField": "Выберите поле…",
+      "selectOperator": "Выберите оператор…",
+      "enterValue": "Введите значение…",
+      "selectRelatedRecord": "Выберите связанную запись…",
+      "selectValue": "Выберите значение…",
+      "select": "Выберите…",
+      "enterNumber": "Введите число",
+      "enterNewValue": "Введите новое значение…",
+      "selectPriority": "Выберите приоритет…",
+      "selectAssignee": "Выберите исполнителя…",
+      "selectUsers": "Выберите одного или нескольких пользователей…",
+      "optionalTemplate": "Необязательно: выберите шаблон",
+      "alertTitle": "Заголовок оповещения",
+      "alertMessage": "Текст оповещения…",
+      "selectTaskAction": "Выберите действие задачи…",
+      "selectTaskType": "Выберите тип задачи…",
+      "taskTitle": "Название задачи",
+      "taskDetails": "Описание / сведения о задаче…",
+      "clientCreationOnly": "Доступно только при создании клиента",
+      "loadingForms": "Загрузка опубликованных форм...",
+      "selectForm": "Выберите форму...",
+      "enterConversationName": "Введите название переписки…",
+      "enterMessage": "Введите сообщение…",
+      "loadingGroups": "Загрузка групп...",
+      "selectGroup": "Выберите группу...",
+      "selectTiming": "Выберите время…",
+      "delayExample": "например, 30 минут, 2 часа",
+      "noLimit": "Без ограничения",
+      "selectDateTime": "Выберите дату и время"
+    },
+    "hints": {
+      "notifyUsersEmpty": "Оставьте пустым, чтобы уведомить всех с этой ролью (или DSP визита, если применимо).",
+      "assignUsersEmpty": "Оставьте пустым, чтобы назначить всем с этой ролью.",
+      "templateFilteredByCondition": "Шаблоны фильтруются по полю условия выше по потоку.",
+      "templateFilteredByTarget": "Шаблоны фильтруются по назначениям {{target}}.",
+      "conversationNameEmpty": "Оставьте пустым, чтобы использовать название процесса как заголовок переписки.",
+      "assignFormsAllDsps": "Только общая форма. По умолчанию форму получают все DSP, связанные с созданным клиентом.",
+      "assignFormsUserTypes": "Только общая форма. Выберите типы пользователей, затем «Все» или конкретных пользователей для каждого типа.",
+      "assignGroupDownstream": "Следующий шаг «Создать оповещение» уведомит участников этой группы. Процессы DSP также могут добавлять или удалять пользователя контекста из группы.",
+      "executeAtTooSoon": "Это время выполнения слишком близко. Выберите время не раньше чем через {{minutes}} мин. после активации.",
+      "recurringReminders": "Повторяющиеся напоминания используют это расписание как цикл с максимумом попыток, тихими часами и защитой от дубликатов."
+    },
+    "reminderStop": {
+      "stopCondition": "Остановить напоминания",
+      "stopField": "Остановить, когда поле заполнено",
+      "stopAfterCount": "Остановить после этого числа напоминаний",
+      "stopAt": "Остановить в дату/время",
+      "conditions": {
+        "NONE": "После решения (по умолчанию)",
+        "UNTIL_FIELD_FILLED": "Пока поле не заполнено",
+        "AFTER_N_TIMES": "После N раз",
+        "AT_DATETIME": "В дату/время"
+      }
+    },
+    "tagOverrides": {
+      "templateTitle": "Шаблоны по тегам",
+      "templateHint": "Получатели с указанным тегом получают этот шаблон. Срабатывает первый совпавший тег.",
+      "intervalTitle": "Частота по тегам",
+      "intervalHint": "Записи с указанным тегом повторяются с этой частотой. Срабатывает первый совпавший тег.",
+      "selectTag": "Выберите тег…",
+      "selectTemplate": "Выберите шаблон…",
+      "repeatEveryMinutes": "Повторять каждые (мин.)",
+      "add": "+ Добавить правило по тегу",
+      "remove": "Удалить"
+    },
+    "priority": {
+      "low": "Низкий",
+      "medium": "Средний",
+      "high": "Высокий",
+      "urgent": "Срочный"
+    },
+    "taskAction": {
+      "none": "Нет",
+      "approveRejectShift": "Одобрить / отклонить смену"
+    },
+    "assignee": {
+      "admin": "Администратор",
+      "superadmin": "Суперадминистратор",
+      "assignedGroup": "Назначенная группа ({{group}})"
+    },
+    "timing": {
+      "delay": "Задержка",
+      "specificTime": "Конкретное время"
+    },
+    "boolean": {
+      "yes": "Да",
+      "no": "Нет"
+    },
+    "schedule": {
+      "previousMonth": "Предыдущий месяц",
+      "nextMonth": "Следующий месяц",
+      "clear": "Очистить",
+      "ok": "ОК",
+      "weekdaysShort": {
+        "mon": "Пн",
+        "tue": "Вт",
+        "wed": "Ср",
+        "thu": "Чт",
+        "fri": "Пт",
+        "sat": "Сб",
+        "sun": "Вс"
+      }
+    },
+    "operators": {
+      "equals": "Равно",
+      "not_equals": "Не равно",
+      "contains": "Содержит",
+      "greater_than": "Больше",
+      "less_than": "Меньше",
+      "is_empty": "Пусто",
+      "is_not_empty": "Не пусто"
+    },
+    "fieldLabels": {
+      "VISIT": {
+        "status": "Статус смены",
+        "clientId": "Клиент",
+        "dspId": "Назначенный DSP",
+        "scheduledStartAt": "Запланированное начало",
+        "scheduledEndAt": "Запланированное окончание",
+        "startedAt": "Время начала",
+        "endedAt": "Время окончания",
+        "submittedAt": "Отправлено",
+        "serviceType": "Тип услуги",
+        "notes": "Заметки",
+        "runningAlertCount": "Число активных оповещений",
+        "attestation": "Подтверждение выполнено",
+        "clientPresent": "Клиент присутствует",
+        "followUp": "Требуется последующее действие",
+        "medicationReviewed": "Лекарства проверены",
+        "safetyCheck": "Проверка безопасности выполнена"
+      },
+      "USER": {
+        "status": "Статус",
+        "email": "Электронная почта",
+        "firstName": "Имя",
+        "lastName": "Фамилия",
+        "assignedClientId": "Назначенный клиент",
+        "tagId": "Тег"
+      },
+      "PATIENT": {
+        "firstName": "Имя",
+        "lastName": "Фамилия",
+        "status": "Статус клиента",
+        "notes": "Заметки",
+        "carePlanLabels": "Чек-лист поддержки по уходу",
+        "evvException": "Исключение EVV",
+        "phone": "Телефон",
+        "address": "Адрес",
+        "assignedDspId": "Назначенный DSP",
+        "assignedCareCoordinatorId": "Назначенный координатор ухода",
+        "tagId": "Тег"
+      },
+      "CARE_COORDINATOR": {
+        "firstName": "Имя",
+        "lastName": "Фамилия",
+        "type": "Тип",
+        "email": "Электронная почта",
+        "phone": "Телефон",
+        "assignedClientId": "Назначенный клиент",
+        "tagId": "Тег"
+      },
+      "GROUP": {
+        "status": "Статус",
+        "name": "Название"
+      },
+      "FORM_TEMPLATE": {
+        "templateType": "Тип шаблона",
+        "targetAudience": "Целевая аудитория",
+        "userRoleSlugs": "Выбор роли"
+      },
+      "FORM_SUBMISSION": {
+        "templateType": "Тип шаблона",
+        "status": "Статус отправки"
+      },
+      "CARE_PLAN": {
+        "status": "Статус"
+      },
+      "SHIFT": {
+        "status": "Статус смены",
+        "dspId": "DSP",
+        "clientId": "Клиент"
+      },
+      "SHIFT_DOCUMENTATION": {
+        "documentationStatus": "Статус документации",
+        "daysIncomplete": "Дней незавершено",
+        "clientId": "Клиент"
+      },
+      "AI_SUGGESTION": {
+        "suggestionType": "Тип предложения",
+        "status": "Статус"
+      }
+    },
+    "variableLabels": {
+      "visit": {
+        "status": "Статус смены",
+        "scheduledStartAt": "Запланированное время начала",
+        "scheduledEndAt": "Запланированное время окончания",
+        "startedAt": "Фактическое время начала",
+        "endedAt": "Фактическое время окончания",
+        "notes": "Заметки смены"
+      },
+      "user": {
+        "firstName": "Имя пользователя",
+        "lastName": "Фамилия пользователя",
+        "email": "Почта пользователя",
+        "status": "Статус пользователя"
+      },
+      "dsp": {
+        "firstName": "Имя DSP",
+        "lastName": "Фамилия DSP",
+        "email": "Почта DSP",
+        "status": "Статус DSP"
+      },
+      "client": {
+        "firstName": "Имя клиента",
+        "lastName": "Фамилия клиента",
+        "email": "Почта клиента",
+        "phone": "Телефон клиента",
+        "status": "Статус клиента",
+        "assignedDSP": "Назначенный DSP"
+      },
+      "careCoordinator": {
+        "firstName": "Имя координатора ухода",
+        "lastName": "Фамилия координатора ухода",
+        "email": "Почта координатора ухода",
+        "phone": "Телефон координатора ухода"
+      },
+      "group": {
+        "name": "Название группы",
+        "status": "Статус группы"
+      },
+      "template": {
+        "templateName": "Название шаблона",
+        "templateType": "Тип шаблона",
+        "publishedAt": "Опубликовано"
+      },
+      "submission": {
+        "formName": "Название формы",
+        "submittedAt": "Отправлено",
+        "status": "Статус отправки"
+      },
+      "carePlan": {
+        "sourceCarePlanVersion": "Версия исходной поддержки по уходу"
+      },
+      "shift": {
+        "startTime": "Время начала смены",
+        "endTime": "Время окончания смены",
+        "status": "Статус смены"
+      },
+      "documentation": {
+        "documentationStatus": "Статус документации",
+        "daysIncomplete": "Дней незавершено"
+      },
+      "suggestion": {
+        "suggestionType": "Тип предложения",
+        "status": "Статус предложения"
+      }
+    },
+    "preview": {
+      "removeStep": "Удалить шаг",
+      "assignedGroup": "Назначенная группа",
+      "group": "Группа",
+      "groupLoading": "Группа: загрузка...",
+      "loading": "Загрузка…",
+      "unknownUser": "Неизвестный пользователь",
+      "allAssociatedDsps": "Все связанные DSP",
+      "assignee": "Исполнитель",
+      "notify": "Уведомить",
+      "conversation": "Переписка",
+      "recipients": "Получатели",
+      "usersCount": "(+{{count}} польз.)",
+      "userCount_one": "(+{{count}} пользователь)",
+      "userCount_few": "(+{{count}} пользователя)",
+      "userCount_many": "(+{{count}} пользователей)",
+      "userCount_other": "(+{{count}} пользователя)"
+    },
+    "taskTypes": {
+      "SHIFT": "Смена",
+      "DOCUMENTATION": "Документация",
+      "CARE_PLAN": "Поддержка по уходу",
+      "FORM": "Форма",
+      "FOLLOW_UP": "Последующее действие"
+    },
+    "errors": {
+      "deletionUpdateRecord": "«Обновить запись» недоступно для процессов удаления: запись уже удалена.",
+      "noUpdatableFields": "У этого объекта сейчас нет изменяемых полей.",
+      "loopConnections": "Циклические соединения не допускаются.",
+      "singleNextStep": "Этот шаг можно соединить только с одним следующим шагом.",
+      "conditionTwoBranches": "Шаг условия поддерживает только две ветви: TRUE и FALSE.",
+      "conditionBranchesUsed": "Ветви условия уже включают TRUE и FALSE.",
+      "copyVariableFailed": "Не удалось скопировать переменную. Повторите попытку.",
+      "messageRequired": "Сообщение обязательно.",
+      "saveFailed": "Не удалось сохранить процесс. Повторите попытку.",
+      "deactivateFailed": "Не удалось деактивировать процесс.",
+      "activateFailed": "Не удалось активировать процесс. Убедитесь, что триггер связан с шагом действия.",
+      "createdNoId": "Процесс создан, но не удалось получить ID. Обновите страницу."
+    },
+    "toast": {
+      "saved": "Процесс сохранён.",
+      "deactivated": "Процесс деактивирован.",
+      "activated": "Процесс активирован.",
+      "copied": "Скопировано {{tag}}",
+      "copiedWithDisplay": "Скопировано {{tag}} (отображается как {{displayTag}})",
+      "copiedPasteHint": "{{message}}. Вставьте в любое текстовое поле."
+    },
+    "validation": {
+      "nameRequired": "Укажите название рабочего процесса.",
+      "unsupportedTrigger": "{{target}} не поддерживает процессы с триггером {{trigger}}.",
+      "requiresTrigger": "Для процесса требуется триггер.",
+      "addActionStep": "Добавьте хотя бы один шаг действия помимо триггера.",
+      "addActionBesidesConditions": "Добавьте хотя бы один шаг действия помимо условий и расписаний.",
+      "connectTrigger": "Соедините триггер хотя бы с одним шагом действия.",
+      "stepMustConnect": "Шаг «{{label}}» должен быть соединён с триггером.",
+      "scheduleMustConnect": "Шаг расписания «{{label}}» должен быть соединён со следующим шагом действия.",
+      "stepSingleConnection": "Шаг «{{label}}» можно соединить только с одним следующим шагом.",
+      "conditionNeedsBranch": "Шаг условия «{{label}}» должен быть соединён хотя бы с одной ветвью.",
+      "conditionMaxBranches": "Шаг условия «{{label}}» поддерживает только ветви TRUE/FALSE.",
+      "conditionNeedsLabels": "Шаг условия «{{label}}» требует меток TRUE/FALSE, если соединены две ветви.",
+      "conditionDuplicateLabels": "Шаг условия «{{label}}» не может иметь одинаковые метки ветвей.",
+      "assignGroupNeedsDownstream": "Шаг «Назначить в группу» «{{label}}» должен быть соединён с шагом «Создать оповещение» или «Создать задачу».",
+      "actionFromTrigger": "Требуется хотя бы один шаг действия, соединённый с триггером.",
+      "selfBlockingCondition": "Шаг условия «{{conditionLabel}}» уже требует назначения {{fieldLabel}}, поэтому «{{updateLabel}}» ничего не добавит. Удалите это условие или смените оператор на «Не равно».",
+      "conditionIncomplete": "Шаг условия «{{label}}» не заполнен (нужны поле и оператор).",
+      "conditionFieldUnavailable": "Шаг условия «{{label}}» использует поле, недоступное для {{target}}.",
+      "conditionInvalidOperator": "Шаг условия «{{label}}» использует оператор, недопустимый для {{field}}.",
+      "conditionValueRequired": "Шаг условия «{{label}}» не заполнен (нужно значение).",
+      "conditionInvalidValue": "Шаг условия «{{label}}» содержит значение, недопустимое для {{field}}.",
+      "conditionNeedsSelection": "Шаг условия «{{label}}» требует выбранного {{field}} из списка.",
+      "sendMessageNeedsMessage": "Шаг «Отправить сообщение» «{{label}}» требует сообщение.",
+      "sendMessageNeedsRecipient": "Шаг «Отправить сообщение» «{{label}}» требует хотя бы одного получателя.",
+      "alertNeedsAssignee": "Шаг «Создать оповещение» «{{label}}» требует исполнителя.",
+      "alertAssignedGroupUpstream": "Шаг «Создать оповещение» «{{label}}» может использовать назначенную группу только после шага «Назначить в группу».",
+      "alertNeedsTitle": "Шаг «Создать оповещение» «{{label}}» требует заголовок.",
+      "alertNeedsMessage": "Шаг «Создать оповещение» «{{label}}» требует текст оповещения.",
+      "templateAvailabilityLoading": "Доступность шаблонов уведомлений ещё загружается. Повторите попытку.",
+      "alertTemplateMismatch": "Шаг «Создать оповещение» «{{label}}» использует шаблон, не назначенный полю условия выше по потоку.",
+      "alertDspScope": "Шаг «Создать оповещение» «{{label}}» может уведомлять DSP только в процессах DSP или смены, если не выбраны конкретные пользователи.",
+      "alertCareCoordinatorUsers": "Шаг «Создать оповещение» «{{label}}» требует одного или нескольких координаторов ухода с доступом в систему.",
+      "taskNeedsAssignee": "Шаг «Создать задачу» «{{label}}» требует исполнителя.",
+      "taskAssignedGroupUpstream": "Шаг «Создать задачу» «{{label}}» может использовать назначенную группу только после шага «Назначить в группу».",
+      "taskNoUsersWithGroup": "Шаг «Создать задачу» «{{label}}» не может задавать конкретных пользователей, если исполнитель — группа.",
+      "taskNeedsGroup": "Шаг «Создать задачу» «{{label}}» требует выбрать группу.",
+      "taskNeedsTitle": "Шаг «Создать задачу» «{{label}}» требует название задачи.",
+      "taskInvalidPriority": "Шаг «Создать задачу» «{{label}}» использует неподдерживаемый приоритет.",
+      "assignFormsClientOnly": "Шаг «Назначить формы» «{{label}}» доступен только для процессов создания клиента.",
+      "assignFormsNeedsForm": "Шаг «Назначить формы» «{{label}}» требует выбрать форму.",
+      "assignFormsGenericOnly": "Шаг «Назначить формы» «{{label}}» поддерживает только шаблоны общей формы.",
+      "assignFormsNeedsUserType": "Шаг «Назначить формы» «{{label}}» требует хотя бы один тип исполнителя.",
+      "assignFormsNeedsSelections": "Шаг «Назначить формы» «{{label}}» требует выбор исполнителей для {{role}}.",
+      "assignGroupNeedsGroup": "Шаг «Назначить в группу» «{{label}}» требует выбрать группу.",
+      "updateRecordNoFields": "Шаг «Обновить запись» «{{label}}» нельзя использовать: у объекта нет изменяемых полей.",
+      "updateRecordNeedsField": "Шаг «Обновить запись» «{{label}}» требует поле для обновления.",
+      "updateRecordInvalidField": "Шаг «Обновить запись» «{{label}}» использует поле, которое нельзя обновить в процессах {{target}}.",
+      "updateRecordNeedsRecord": "Шаг «Обновить запись» «{{label}}» требует выбранную запись для назначения.",
+      "updateRecordNeedsFromList": "Шаг «Обновить запись» «{{label}}» требует выбранную запись из списка.",
+      "updateRecordNeedsValue": "Шаг «Обновить запись» «{{label}}» требует новое значение.",
+      "scheduleInvalidTiming": "Шаг расписания «{{label}}» поддерживает только задержку или конкретное время.",
+      "scheduleNeedsDelay": "Шаг расписания «{{label}}» требует длительность задержки.",
+      "scheduleMinDelay": "Задержка шага расписания «{{label}}» должна быть не меньше {{minutes}} мин.",
+      "scheduleNeedsTime": "Шаг расписания «{{label}}» требует действительное время выполнения.",
+      "scheduleMinLeadTime": "Время выполнения шага расписания «{{label}}» должно быть не раньше чем через {{minutes}} мин. после активации.",
+      "scheduleMinInterval": "Повторяющиеся напоминания шага «{{label}}» требуют интервал не меньше 1 минуты.",
+      "scheduleMinAttempts": "Максимум попыток шага расписания «{{label}}» должен быть не меньше 1.",
+      "reminderStop": {
+        "unsupported": "Шаг расписания «{{label}}» использует неподдерживаемое условие остановки.",
+        "needsField": "Шагу расписания «{{label}}» нужно поле для условия «пока не заполнено».",
+        "needsDateTime": "Шагу расписания «{{label}}» нужна корректная дата/время остановки.",
+        "needsCount": "Шагу расписания «{{label}}» нужно положительное число напоминаний для «после N раз».",
+        "fieldNotAllowed": "Поле остановки шага расписания «{{label}}» недоступно для этого объекта."
+      },
+      "tagOverride": {
+        "notList": "У шага «{{label}}» некорректные правила по тегам.",
+        "needsTag": "У шага «{{label}}» есть правило по тегу без тега.",
+        "invalidTemplate": "У шага «{{label}}» есть правило по тегу с некорректным шаблоном.",
+        "invalidInterval": "Частота правила по тегу шага «{{label}}» должна быть положительным числом минут.",
+        "duplicateTag": "Шаг «{{label}}» использует один тег в нескольких правилах.",
+        "needsTemplate": "У шага «{{label}}» есть правило по тегу без шаблона.",
+        "needsInterval": "У шага «{{label}}» есть правило по тегу без частоты."
+      },
+      "untitled": "Без названия",
+      "step": "Шаг",
+      "condition": "Условие",
+      "assignGroup": "Назначить в группу",
+      "scheduledAction": "Запланированное действие",
+      "updateRecord": "Обновить запись"
+    },
+    "edges": {
+      "removeConnection": "Удалить соединение"
+    }
+  }
+}

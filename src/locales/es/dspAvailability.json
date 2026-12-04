@@ -1,0 +1,13 @@
+{
+  "title": "Disponibilidad del DSP",
+  "descriptionLocked": "Configure la disponibilidad semanal de este DSP antes de programar turnos.",
+  "descriptionUnlocked": "Seleccione un DSP y configure la disponibilidad semanal antes de programar turnos.",
+  "backAriaLabel": "Volver a Gestión de DSP",
+  "loading": "Cargando…",
+  "dspFallback": "DSP",
+  "loadingDsps": "Cargando DSP…",
+  "selectDsp": "Seleccionar DSP",
+  "weeklySchedule": "Horario semanal",
+  "saveAvailability": "Guardar disponibilidad",
+  "toastSaved": "Disponibilidad guardada"
+}

@@ -1,0 +1,20 @@
+{
+  "search": "Поиск по пользователю/действию/подробностям...",
+  "datePlaceholder": "ММ/ДД/ГГГГ",
+  "allRoles": "Все роли",
+  "allStatus": "Все статусы",
+  "roleDsp": "DSP",
+  "roleAdmin": "Администратор",
+  "roleSystem": "Система",
+  "statusSuccess": "Успешно",
+  "statusFailed": "Ошибка",
+  "columns": {
+    "timestamp": "Отметка времени",
+    "user": "Пользователь",
+    "role": "Роль",
+    "action": "Действие",
+    "entity": "Сущность",
+    "details": "Подробности",
+    "status": "Статус"
+  }
+}

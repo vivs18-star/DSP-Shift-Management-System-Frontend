@@ -1,0 +1,881 @@
+{
+  "title": "System Settings",
+  "section": "Section",
+  "previousTab": "Previous tab",
+  "nextTab": "Next tab",
+  "groupsLabel": "Setting groups",
+  "searchSettings": "Search the settings",
+  "searchEmpty": "No settings match that name.",
+  "groups": {
+    "people": "People",
+    "care": "Care",
+    "records": "Records",
+    "operations": "Operations"
+  },
+  "tabs": {
+    "DSP_TYPE": {
+      "label": "DSP Types",
+      "description": "Manage DSP type classifications.",
+      "inputPlaceholder": "Add new DSP type..."
+    },
+    "UPDATE_CARE_AVAILABILITY": {
+      "label": "Update Care Availability",
+      "description": "Manage every choice list used by Update Care Availability."
+    },
+    "CARE_EMPLOYMENT_TYPE": {
+      "label": "Full Time or Part Time",
+      "description": "Manage the employment type options available for DSP availability.",
+      "inputPlaceholder": "Add new employment type..."
+    },
+    "CARE_MILES": {
+      "label": "Miles willing to travel",
+      "description": "Manage the travel distance options available for DSP availability.",
+      "inputPlaceholder": "Add new mileage option..."
+    },
+    "CARE_EMERGENCY_DISTANCE": {
+      "label": "Emergency Shift Distance",
+      "description": "Manage the emergency shift distance options available for DSP availability.",
+      "inputPlaceholder": "Add new emergency distance..."
+    },
+    "CARE_TIME_RANGE": {
+      "label": "Availability time ranges",
+      "description": "Manage the time range options available for DSP availability.",
+      "inputPlaceholder": "Add new time range..."
+    },
+    "CARE_NOT_WILLING": {
+      "label": "Not willing to perform",
+      "description": "Manage the tasks a DSP can mark as not willing to perform.",
+      "inputPlaceholder": "Add new task..."
+    },
+    "CARE_NURSE_SKILL": {
+      "label": "Nurse Delegated Skills",
+      "description": "Manage the nurse delegated skills options.",
+      "inputPlaceholder": "Add new nurse delegated skill..."
+    },
+    "CARE_OIS_LEVEL": {
+      "label": "OIS levels",
+      "description": "Manage the OIS level options.",
+      "inputPlaceholder": "Add new OIS level..."
+    },
+    "CARE_LANGUAGE": {
+      "label": "Languages",
+      "description": "Manage the language options available for DSP availability.",
+      "inputPlaceholder": "Add new language..."
+    },
+    "CARE_SPECIALIZATION": {
+      "label": "Specializations",
+      "description": "Manage the specialization options available for DSP availability.",
+      "inputPlaceholder": "Add new specialization..."
+    },
+    "CARE_PLAN_OPTION": {
+      "label": "Attendant Care Supports Items",
+      "description": "Manage attendant care supports checklist items available for clients, and assign each item to a category.",
+      "inputPlaceholder": "Add new attendant care supports item..."
+    },
+    "CARE_PLAN_CATEGORY": {
+      "label": "Care Supports Categories",
+      "description": "Global checklist categories (Goals, Checklist, Support Needs, and custom labels) and their shade colors. Other is a built-in checklist item (not a category) for client-specific freeform items.",
+      "inputPlaceholder": "Add new category (e.g. Therapy)..."
+    },
+    "CC_TYPE": {
+      "label": "CC Types",
+      "description": "Manage care coordinator type classifications.",
+      "inputPlaceholder": "Add new CC type..."
+    },
+    "CLIENT_STATUS": {
+      "label": "Client Statuses",
+      "description": "Manage available statuses for clients.",
+      "inputPlaceholder": "Add new client status..."
+    },
+    "DSP_STATUS": {
+      "label": "DSP Statuses",
+      "description": "Manage available statuses for DSPs. System defaults (Active, Inactive, Invited) cannot be removed.",
+      "inputPlaceholder": "Add new DSP status..."
+    },
+    "SCHOOL": {
+      "label": "Schools",
+      "description": "Manage school options available on client profiles and blackout filters.",
+      "inputPlaceholder": "Add new school..."
+    },
+    "INCIDENT_KEYWORD": {
+      "label": "Incident Keywords",
+      "description": "Words or phrases that automatically flag a shift for admin review when found in shift notes, checklist comments, or the shift summary (case-insensitive, exact phrase match).",
+      "inputPlaceholder": "Add a keyword or phrase (e.g. fall, bruise, police)..."
+    },
+    "NOTIFICATIONS": {
+      "label": "Notifications",
+      "description": "Manage reusable templates for workflow notifications across channels."
+    },
+    "TAG": {
+      "label": "Tags",
+      "description": "Define tags with optional expiration in days. Attach tags to users, roles, clients, care coordinators, and DSPs from their respective screens."
+    },
+    "FORM_FOLDER": {
+      "label": "Form Folders",
+      "description": "Manage Form Builder folders and choose which roles can see each folder."
+    },
+    "CLIENT_FILE_TYPES": {
+      "label": "Client File Types",
+      "description": "Manage categories used when uploading client documents, including required file rules and active date windows."
+    },
+    "REMINDERS": {
+      "label": "Reminders",
+      "description": "Manage reminders shown to DSPs during client shifts."
+    },
+    "COMPLETED_SHIFTS_LOCK_TIMER": {
+      "label": "Completed Shifts Lock Timer"
+    },
+    "NOTIFICATION_EMAILS": {
+      "label": "Notification Emails",
+      "description": "Manage administrative email addresses that receive alert notifications when role permissions are updated."
+    },
+    "EXPIRATION_ALERTS": {
+      "label": "Expiration Alerts",
+      "description": "Configure templates used for certification/license and continuing education expiration alerts."
+    },
+    "CARE_PLAN_RENEWAL": {
+      "label": "Care Supports Renewal",
+      "description": "Configure when admins are notified to renew care supports template versions."
+    },
+    "ORGANIZATION_RULES": {
+      "label": "Organization Rules",
+      "description": "Configure geofence tolerance and data retention rules."
+    },
+    "DSP_VIEW_EDITOR": {
+      "label": "DSP View Editor",
+      "description": "Change the top-to-bottom order of documentation blocks on every DSP Current Shift. Header, client, and Clock Out stay fixed."
+    },
+    "FAMILY_PORTAL": {
+      "label": "Family Portal",
+      "description": "Control what shift note information is visible to family users."
+    },
+    "HOURS_POOL": {
+      "label": "Hours Pools",
+      "description": "Configurable service-ratio pools (1:1, 2:1, 3:1, 1:2) used for per-client hour allocations and eXPRES billing export."
+    },
+    "EMERGENCY_PLAN": {
+      "label": "Emergency Plans",
+      "description": "Create global or client-specific emergency plans as a filled form or PDF upload."
+    }
+  },
+  "tags": {
+    "title": "Tags",
+    "addTag": "Add Tag",
+    "editTag": "Edit Tag",
+    "searchTags": "Search tags",
+    "columns": {
+      "name": "Name",
+      "roles": "Roles",
+      "expiration": "Expiration",
+      "action": "Action"
+    },
+    "permanent": "Permanent",
+    "loading": "Loading tags...",
+    "empty": "No tags found.",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "save": "Save",
+    "tagName": "Tag name",
+    "tagNamePlaceholder": "e.g. Trainer",
+    "expirationDays": "Expiration (days)",
+    "expirationPlaceholder": "Leave empty for permanent",
+    "roles": "Roles",
+    "selectRoles": "Select roles",
+    "rolesHint": "Selected roles receive this tag by default. Users with those roles inherit the tag until it is removed on their profile.",
+    "confirmExpirationTitle": "Confirm expiration change",
+    "confirmExpirationDescription": "Shortening the Expiration may cause current users to lose this tag. Please confirm.",
+    "confirm": "Confirm",
+    "deleteTitle": "Delete Tag",
+    "deleteDescription": "Are you sure you want to delete \"{{label}}\"? This action cannot be undone.",
+    "deleteDescriptionGeneric": "Are you sure you want to delete this tag? This action cannot be undone.",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Manage workflow-ready notification templates for in-app, email, text, and phone call channels.",
+    "sectionTabs": {
+      "templates": "Templates",
+      "emailTemplates": "New DSP Invitation",
+      "geofence": "Geofence Notifications",
+      "remainingHours": "Remaining Hours Alerts"
+    },
+    "dspInviteEmail": {
+      "subtitle": "Edit outbound email templates used outside automated workflows.",
+      "title": "New DSP Invitation",
+      "description": "Sent from DSP Management when you invite potential caregivers using a CSV of email addresses. Include {{applicationUrl}} where the application link should appear.",
+      "placeholderHint": "Supported placeholder: {{applicationUrl}}",
+      "loadFailed": "Could not load the invite email template.",
+      "errors": {
+        "required": "Subject and email body are required."
+      },
+      "toast": {
+        "saved": "Invite email template saved.",
+        "saveFailed": "Failed to save invite email template."
+      }
+    },
+    "addTemplate": "Add Template",
+    "searchTemplates": "Search notification templates",
+    "columns": {
+      "name": "Name",
+      "channel": "Channel",
+      "subject": "Subject",
+      "moduleFields": "Module Fields",
+      "status": "Status",
+      "action": "Action"
+    },
+    "channels": {
+      "IN_APP": "In-app",
+      "EMAIL": "Email",
+      "TEXT": "Text",
+      "PHONE_CALL": "Phone Call"
+    },
+    "loading": "Loading templates...",
+    "empty": "No notification templates found.",
+    "notAssigned": "Not assigned",
+    "fields": "Fields",
+    "edit": "Edit",
+    "delete": "Delete",
+    "editTemplate": "Edit Notification Template",
+    "addNotificationTemplate": "Add Notification Template",
+    "cancel": "Cancel",
+    "save": "Save",
+    "name": "Name",
+    "channel": "Channel",
+    "addModuleField": "Add Module Field",
+    "removeModuleFieldTitle": "Remove module field",
+    "removeModuleFieldDescription": "Are you sure you want to remove this module field from the template?",
+    "remove": "Remove",
+    "deleteTemplateTitle": "Delete notification template",
+    "deleteTemplateDescription": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone.",
+    "deleteTemplateDescriptionGeneric": "Are you sure you want to delete this notification template? This action cannot be undone.",
+    "selectChannelsHint": "Select at least one channel to configure template content.",
+    "subject": "Subject",
+    "emailSubjectPreview": "Email subject preview",
+    "smsCharHint": "{{count}}/160 characters recommended for one SMS segment.",
+    "placeholderHint": "Supports placeholders such as {{ name }}, {{ email }}, and workflow fields when available.",
+    "moduleFieldsLabel": "{{module}} Fields",
+    "channelContent": {
+      "IN_APP": {
+        "heading": "In-app Notification",
+        "helper": "Create the message users will see inside the application.",
+        "bodyLabel": "Message",
+        "bodyPlaceholder": "Example: Please complete the missing shift notes.",
+        "previewLabel": "In-app preview"
+      },
+      "EMAIL": {
+        "heading": "Email Template",
+        "helper": "Add an email subject and body for workflow email delivery.",
+        "bodyLabel": "Email Body",
+        "bodyPlaceholder": "Example: Hi {{ name }}, please complete your shift notes.",
+        "previewLabel": "Email preview"
+      },
+      "TEXT": {
+        "heading": "Text Message Template",
+        "helper": "Keep SMS content short and direct. Twilio will send this message.",
+        "bodyLabel": "SMS Message",
+        "bodyPlaceholder": "Example: Reminder: please complete your shift notes.",
+        "previewLabel": "SMS preview"
+      },
+      "PHONE_CALL": {
+        "heading": "Phone Call Task Template",
+        "helper": "Write instructions for the manual follow-up call task that will be created.",
+        "bodyLabel": "Call Instructions",
+        "bodyPlaceholder": "Example: Call the DSP and remind them to complete missing notes.",
+        "previewLabel": "Phone call task preview"
+      }
+    },
+    "errors": {
+      "templateNameRequired": "Template name is required",
+      "selectAtLeastOneChannel": "Select at least one channel",
+      "channelBodyRequired": "{{channel}} body is required",
+      "emailSubjectRequired": "Subject is required for email channel",
+      "templateRequired": "Template is required",
+      "selectAtLeastOneModuleField": "Select at least one module field",
+      "assignModuleFieldBeforeActivate": "Assign at least one module field before activating this template"
+    },
+    "toast": {
+      "availabilitySaved": "Notification availability saved successfully",
+      "availabilitySaveFailed": "Failed to save notification availability",
+      "removeModuleFieldFailed": "Failed to remove module field assignment"
+    },
+    "availability": {
+      "template": "Template",
+      "assignedModuleFields": "Assigned Module Fields",
+      "noModuleFieldsAssigned": "No module fields assigned yet.",
+      "selectModuleFields": "Select Module Fields",
+      "selectModuleFieldsHint": "Select one or more modules, then choose one or more fields under each selected module.",
+      "modules": "Modules",
+      "selectModules": "Select modules",
+      "selectFields": "Select {{module}} fields"
+    }
+  },
+  "geofenceNotifications": {
+    "description": "Configure who receives in-app or email alerts when a DSP clocks in outside the configured company or user-defined geofence range.",
+    "subtitle": "Configure DSP-specific recipients and frequency for geofence violation alerts.",
+    "addRule": "Add DSP",
+    "editRule": "Edit DSP",
+    "removeRule": "Remove DSP",
+    "ruleHeading": "Rule {{index}}",
+    "loading": "Loading geofence notification settings...",
+    "empty": "No geofence notification settings have been created.",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "save": "Save",
+    "deleteTitle": "Remove DSP",
+    "deleteDescription": "Are you sure you want to remove notification settings for \"{{dsp}}\"? This action cannot be undone.",
+    "deleteDescriptionGeneric": "Are you sure you want to remove this DSP notification setting? This action cannot be undone.",
+    "columns": {
+      "dsp": "DSP",
+      "notificationType": "Notification Type",
+      "users": "Users",
+      "groups": "User Groups",
+      "frequency": "Frequency",
+      "action": "Action"
+    },
+    "active": "Active",
+    "inactive": "Inactive",
+    "editTooltip": "Edit setting",
+    "deleteTooltip": "Delete setting",
+    "channels": {
+      "IN_APP": "In-app",
+      "EMAIL": "Email"
+    },
+    "frequency": {
+      "ONCE_PER_SHIFT": "Once per shift",
+      "DAILY": "Daily",
+      "WEEKLY": "Weekly",
+      "EVERY_N_HOURS": "Every N hours",
+      "N_TIMES_PER_DAY": "N times per day"
+    },
+    "fields": {
+      "name": {
+        "label": "Name",
+        "placeholder": "Enter a name for this setting"
+      },
+      "dsp": {
+        "label": "DSP",
+        "placeholder": "Select a DSP"
+      },
+      "users": {
+        "label": "Users",
+        "placeholder": "Select users"
+      },
+      "groups": {
+        "label": "User Groups",
+        "placeholder": "Select user groups",
+        "hint": "All members of selected groups will receive the notification."
+      },
+      "notificationType": {
+        "label": "Notification Type"
+      },
+      "frequency": {
+        "label": "Frequency"
+      },
+      "intervalHours": {
+        "label": "Interval (hours)",
+        "placeholder": "Enter hours between notifications"
+      },
+      "timesPerDay": {
+        "label": "Times per day",
+        "placeholder": "Enter maximum notifications per day"
+      }
+    },
+    "summary": {
+      "allDsps": "Applies to all DSPs",
+      "dspSelected": "{{count}} DSP(s) selected",
+      "recipientCount": "{{users}} user(s), {{groups}} group(s)",
+      "channels": "Channels: {{channels}}",
+      "frequency": "Frequency: {{frequency}}"
+    },
+    "errors": {
+      "dspRequired": "DSP is required for each rule.",
+      "recipientsRequired": "Select at least one user or user group for each rule.",
+      "channelRequired": "Select at least one notification channel.",
+      "intervalRequired": "Enter the interval in hours.",
+      "timesPerDayRequired": "Enter the number of times per day."
+    }
+  },
+  "remainingHoursAlerts": {
+    "subtitle": "Configure when DSPs receive alerts as a client's remaining RG hours reach warning thresholds.",
+    "description": "Alerts use the client's RG Allocated Balance. DSPs receive in-app notifications when remaining hours reach a configured threshold — at clock-in if already low, or after shift completion when hours are deducted. Only the most urgent matching threshold is used (e.g. at 2.3 hrs remaining with thresholds of 5 and 3, only the 3-hour alert is sent).",
+    "loading": "Loading remaining hours alert settings...",
+    "save": "Save",
+    "addThreshold": "Add threshold",
+    "removeThreshold": "Remove threshold",
+    "noThresholds": "No warning thresholds configured.",
+    "hoursUnit": "hrs",
+    "channels": {
+      "IN_APP": "In-app",
+      "EMAIL": "Email"
+    },
+    "frequency": {
+      "ONCE_PER_SHIFT": "Once per shift",
+      "DAILY": "Daily",
+      "WEEKLY": "Weekly",
+      "EVERY_N_HOURS": "Every N hours",
+      "N_TIMES_PER_DAY": "N times per day"
+    },
+    "fields": {
+      "thresholds": {
+        "label": "Warning thresholds (hours remaining)",
+        "hint": "Add up to two values (e.g. 5 hours for an early warning, then 2 hours for a final warning). When balance drops, only the lowest matching threshold triggers."
+      },
+      "thresholdInput": {
+        "label": "Threshold value",
+        "placeholder": "e.g. 5"
+      },
+      "notificationType": {
+        "label": "Notification channels"
+      },
+      "frequency": {
+        "label": "Notification frequency"
+      },
+      "intervalHours": {
+        "label": "Interval (hours)",
+        "placeholder": "Enter hours between notifications"
+      },
+      "timesPerDay": {
+        "label": "Times per day",
+        "placeholder": "Enter maximum notifications per day"
+      }
+    },
+    "errors": {
+      "thresholdRequired": "Add at least one warning threshold.",
+      "maxThresholds": "You can configure at most two warning thresholds.",
+      "invalidThreshold": "Enter a valid non-negative number of hours.",
+      "channelRequired": "Select at least one notification channel.",
+      "intervalRequired": "Enter the interval in hours.",
+      "timesPerDayRequired": "Enter the number of times per day."
+    }
+  },
+  "shared": {
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "yes": "Yes",
+    "no": "No",
+    "none": "None",
+    "active": "Active",
+    "inactive": "Inactive",
+    "required": "Required",
+    "optional": "Optional",
+    "action": "Action",
+    "status": "Status",
+    "name": "Name",
+    "root": "Root"
+  },
+  "reminders": {
+    "description": "Create reminders that can be assigned to clients and shown during DSP shifts.",
+    "addReminder": "Add Reminder",
+    "editReminder": "Edit Reminder",
+    "saveReminder": "Save Reminder",
+    "createReminder": "Create Reminder",
+    "loading": "Loading...",
+    "empty": "No reminders have been created.",
+    "required": "Required",
+    "optional": "Optional",
+    "editTooltip": "Edit reminder",
+    "deleteTooltip": "Delete reminder",
+    "reminderTitle": "Reminder Title",
+    "reminderTitlePlaceholder": "Enter reminder title",
+    "reminderBody": "Reminder Body",
+    "reminderBodyPlaceholder": "Enter reminder body",
+    "requiredReminder": "Required Reminder",
+    "titleAndBodyRequired": "Reminder title and body are required.",
+    "removed": "\"{{title}}\" removed"
+  },
+  "organizationRules": {
+    "settingsTabs": {
+      "ORGANIZATIONAL": "Organizational Level",
+      "DSP": "DSP Level"
+    },
+    "geofenceToleranceLabel": "Geofence Tolerance",
+    "geofenceTolerancePlaceholder": "Enter distance",
+    "geofenceToleranceUnitLabel": "Distance Unit",
+    "geofenceToleranceUnitPlaceholder": "Select unit",
+    "geofenceToleranceHint": "Allows visit submission within this distance from the expected location.",
+    "geofenceSuggestionClockInCountLabel": "Geofence Suggestion Clock-In Count",
+    "geofenceSuggestionClockInCountPlaceholder": "Enter count",
+    "geofenceSuggestionClockInCountHint": "After this many clock-ins within the geofence radius of the same area, admins are alerted to add a geofence there.",
+    "mileageLowBalanceThresholdLabel": "Low Mileage Balance Threshold",
+    "mileageLowBalanceThresholdPlaceholder": "Enter miles",
+    "mileageLowBalanceThresholdHint": "DSPs must acknowledge when a client's remaining monthly miles are at or below this value before clock-out.",
+    "dataRetentionLabel": "Data Retention (Years)",
+    "dataRetentionPlaceholder": "Select Data Retention",
+    "saveRules": "Save Rules",
+    "dataRetentionOptions": {
+      "7": "7 Years (Default)",
+      "5": "5 Years",
+      "3": "3 Years",
+      "1": "1 Year"
+    },
+    "clockOutReminder": {
+      "sectionDescription": "Default company settings for the \"Did you forget to clock out?\" reminder. Per-DSP overrides can be set when editing a user.",
+      "distanceValueLabel": "Geofence Distance",
+      "distanceValuePlaceholder": "Enter distance",
+      "distanceUnitLabel": "Distance Unit",
+      "distanceUnitPlaceholder": "Select unit",
+      "distanceHint": "Triggers a reminder when the DSP leaves this distance from the shift start location.",
+      "hoursLabel": "Hours Threshold",
+      "hoursPlaceholder": "Enter hours",
+      "hoursHint": "Triggers a reminder when a DSP remains clocked in longer than this many hours.",
+      "distanceUnits": {
+        "MILES": "Miles",
+        "FEET": "Feet"
+      }
+    }
+  },
+  "clientFileTypes": {
+    "description": "Manage global client file categories and required document rules.",
+    "addType": "Add Client File Type",
+    "editType": "Edit Client File Type",
+    "loading": "Loading...",
+    "empty": "No client file types have been created.",
+    "columns": {
+      "name": "Name",
+      "effective": "Effective",
+      "expiration": "Expiration",
+      "required": "Required",
+      "status": "Status",
+      "action": "Action"
+    },
+    "saveChanges": "Save Changes",
+    "createType": "Create Type",
+    "searchPlaceholder": "Search client file types",
+    "namePlaceholder": "Enter file type name",
+    "effectiveDate": "Effective Date",
+    "enableExpirationDate": "Enable Expiration Date",
+    "expirationDate": "Expiration Date",
+    "requiredForClientSave": "Required for client save",
+    "datePlaceholder": "DD/MM/YYYY",
+    "editTooltip": "Edit client file type",
+    "deleteTooltip": "Delete client file type",
+    "editAriaLabel": "Edit {{name}}",
+    "deleteAriaLabel": "Delete {{name}}",
+    "deleteTitle": "Delete Client File Type",
+    "deleteDescription": "Are you sure you want to delete \"{{name}}\"?",
+    "errors": {
+      "nameRequired": "File type name is required.",
+      "effectiveDateRequired": "Effective Date is required.",
+      "expirationBeforeEffective": "Expiration Date must be on or after Effective Date."
+    }
+  },
+  "expirationAlerts": {
+    "loading": "Loading expiration alerts...",
+    "certLicenseLabel": "Certificate and License expiration alerts",
+    "continuingEdLabel": "Continuing Education expiration alerts",
+    "templatePlaceholder": "Enter alert template...",
+    "errors": {
+      "bothRequired": "Both expiration alert templates are required."
+    },
+    "toast": {
+      "saved": "Expiration alert settings saved."
+    }
+  },
+  "formFolders": {
+    "roleAccessHint": "Role access controls folder visibility only. Form access is still set on each form's target audience.",
+    "loading": "Loading folders...",
+    "folders": "Folders",
+    "total": "{{count}} total",
+    "noFoldersYet": "No folders yet",
+    "newFolder": "New Folder",
+    "folderNamePlaceholder": "Folder name...",
+    "parentFolderPlaceholder": "Parent folder (optional)",
+    "rootNoParent": "Root (no parent)",
+    "visibleToRoles": "Visible to roles",
+    "addFolder": "Add Folder",
+    "untitledFolder": "Untitled folder",
+    "system": "System",
+    "removeFolderTooltip": "Remove {{name}}",
+    "folderNameLabel": "Folder Name",
+    "visibleToRolesLabel": "Visible To Roles",
+    "selectRolesPlaceholder": "Select roles that can see this folder",
+    "parentFolder": "Parent folder",
+    "visibilityHint": "Folders control navigation and visibility in Form Builder. They do not grant access to forms; target audience still controls who can submit each form.",
+    "childFolders": "Child folders",
+    "childFoldersHint": "Read-only — manage subfolders from the tree or create new folders below.",
+    "formsInThisFolder": "Forms in this folder",
+    "formsVisibilityHint": "Forms are shown here for visibility only. Move forms from the Form Builder editor.",
+    "loadingForms": "Loading forms...",
+    "noFormsInFolder": "No forms in this folder yet",
+    "updated": "Updated {{date}}",
+    "version": "v{{version}}",
+    "draft": "Draft",
+    "statusPublished": "Published",
+    "statusDraft": "Draft",
+    "statusRetired": "Retired",
+    "saveChanges": "Save Changes",
+    "selectFolder": "Select a folder",
+    "selectFolderHint": "Choose a folder from the left panel or create a new one.",
+    "deleteTitle": "Delete Folder",
+    "deleteDescription": "Are you sure you want to delete \"{{name}}\"? This cannot be undone.",
+    "deleteConfirm": "Delete Folder",
+    "roleCategorySystem": "SYSTEM",
+    "roleCategoryOther": "Other",
+    "errors": {
+      "folderNameRequired": "Folder name is required",
+      "selectAtLeastOneRole": "Select at least one role for this folder",
+      "addFailed": "Failed to add folder",
+      "updateFailed": "Failed to update folder",
+      "removeFailed": "Failed to remove folder"
+    },
+    "toast": {
+      "folderAdded": "\"{{name}}\" folder added",
+      "folderUpdated": "\"{{name}}\" folder updated",
+      "folderRemoved": "\"{{name}}\" folder removed"
+    },
+    "formsInFolder_one": "{{count}} form in this folder",
+    "formsInFolder_other": "{{count}} forms in this folder",
+    "formCount_one": "{{count}} form",
+    "formCount_other": "{{count}} forms",
+    "roleCount_one": "{{count}} role",
+    "roleCount_other": "{{count}} roles"
+  },
+  "notificationEmails": {
+    "loading": "Loading…",
+    "empty": "No notification emails yet.",
+    "columns": {
+      "fullName": "Full Name",
+      "emailAddress": "Email Address",
+      "status": "Status"
+    },
+    "fullNamePlaceholder": "Full Name",
+    "emailPlaceholder": "Email Address",
+    "deleteTitle": "Delete Notification Email",
+    "deleteDescription": "Are you sure you want to delete \"{{email}}\"? This will stop security notifications from being sent to this email address.",
+    "deleteDescriptionGeneric": "Are you sure you want to delete this notification email? This action cannot be undone.",
+    "errors": {
+      "fullNameRequired": "Full name is required",
+      "emailRequired": "Email is required",
+      "invalidEmail": "Please enter a valid email address",
+      "updateFailed": "Failed to update record",
+      "addFailed": "Failed to add notification email"
+    },
+    "toast": {
+      "updated": "Record updated successfully",
+      "removed": "\"{{email}}\" removed successfully",
+      "added": "Notification email added successfully"
+    }
+  },
+  "carePlanRenewal": {
+    "description": "When enabled, the system checks daily at the configured time whether any published care supports template version is older than the renewal period. One renewal task is created per care supports (not per client). Tasks appear in Action Center for admins to create a new template version in Form Builder. Check time uses server local time (same as Email Alert System).",
+    "enableLabel": "Enable care supports renewal reminders",
+    "renewalPeriodLabel": "Renewal period (days)",
+    "renewalPeriodPlaceholder": "e.g. 30",
+    "dailyCheckTimeLabel": "Daily check time",
+    "dailyCheckTimePlaceholder": "09:00",
+    "serverTimeNow": "Server time now:",
+    "toast": {
+      "saved": "Care supports renewal settings saved",
+      "saveFailed": "Failed to save care supports renewal settings"
+    }
+  },
+  "carePlanOptions": {
+    "nameField": "Item name",
+    "categoryField": "Category",
+    "categoryPlaceholder": "Select category",
+    "isParentField": "Is Parent Item",
+    "parentItemField": "Parent Item",
+    "parentItemPlaceholder": "Select parent item",
+    "noParentOption": "None (top-level item)",
+    "parentBadge": "Parent item",
+    "subItemOf": "Sub-item of {{parent}}",
+    "subItemCount_one": "{{count}} sub-item",
+    "subItemCount_other": "{{count}} sub-items",
+    "unassignedCategory": "Checklist",
+    "emptyList": "No attendant care supports items yet.",
+    "addHeading": "Add new item",
+    "addHint": "Mark an item as a parent to allow sub-items, and pick a parent to nest it under one. Items can nest up to three levels.",
+    "columns": {
+      "itemName": "Item name",
+      "category": "Category",
+      "parentItem": "Parent item",
+      "required": "Required",
+      "actions": "Actions",
+      "timeRequired": "Time required",
+      "notesRequired": "Notes required"
+    },
+    "requirements": {
+      "timeRequired": "Time Required",
+      "notesRequired": "Notes Required",
+      "inherited": "Inherited",
+      "overridden": "Overridden",
+      "reset": "Reset to category",
+      "yes": "Yes",
+      "no": "No",
+      "hint": "Each item inherits Time Required and Notes Required from its category. Change a value to override it for this item, or reset it to follow the category again."
+    },
+    "isRequiredField": "Required",
+    "requiredBadge": "Required",
+    "editTooltip": "Edit {{label}}",
+    "showWhenCheckedField": "If checked, show",
+    "showWhenCheckedPlaceholder": "Select items to reveal",
+    "showWhenCheckedHint": "These items stay hidden on the shift checklist until this item is checked, and are only required while it is checked.",
+    "showWhenCheckedSummary": "If checked, shows: {{items}}",
+    "errors": {
+      "addFailed": "Failed to add item",
+      "updateFailed": "Failed to update item",
+      "parentRequired": "Select a parent item or mark this as a parent item"
+    }
+  },
+  "carePlanCategories": {
+    "labelField": "Category label",
+    "colorField": "Shade color",
+    "add": "Add category",
+    "systemDefault": "System default",
+    "categoriesHeading": "Categories",
+    "reorderHint": "Drag categories to change the order they appear for DSPs and in client care supports.",
+    "dragHandle": "Drag to reorder category",
+    "checklistItemHeading": "Default checklist item",
+    "checklistItemBadge": "Checklist item",
+    "notACategory": "Not a category",
+    "otherDescription": "Other is a built-in checklist item (white) for client-specific freeform entries. It is not a category and cannot be removed.",
+    "errors": {
+      "labelRequired": "Category label is required",
+      "colorInvalid": "Enter a valid hex color (e.g. #DBEAFE)",
+      "addFailed": "Failed to add category",
+      "updateFailed": "Failed to update category",
+      "removeFailed": "Failed to remove category",
+      "otherReserved": "Other is reserved as a default checklist item, not a category",
+      "reorderFailed": "Failed to reorder categories"
+    },
+    "edit": {
+      "title": "Settings: {{name}}",
+      "aiSummaryAvailable": "AI Summary available",
+      "aiSummaryHint": "When enabled, DSPs can generate AI-assisted notes for items in this category.",
+      "condensed": "Condensed",
+      "condensedHint": "When enabled, DSPs see this category collapsed to one row. Tapping it expands the item list in place, grouped by subcategory (if any).",
+      "oneSummaryForSection": "One Summary for Entire Section",
+      "oneSummaryForSectionHint": "When enabled, DSPs check items as plain checkboxes and write one \"How did you support all the above items?\" summary for the whole section instead of a note per item.",
+      "itemDefaultsHeading": "Care supports item defaults",
+      "itemDefaultsHint": "New and reset care supports items in this category use these values. Items can override them individually in Attendant Care Supports Items.",
+      "timeRequired": "Time Required",
+      "notesRequired": "Notes Required",
+      "statusOptionsHeading": "Status options",
+      "statusOptionsHint": "Choose which statuses DSPs can select. Configure required fields per status below.",
+      "statusLabel": "Status label",
+      "addStatusLabel": "Add custom status",
+      "addStatusPlaceholder": "Type to add (e.g. Partially done)...",
+      "addStatus": "Add status",
+      "configureStatus": "Configure status requirements",
+      "requireChange": "Do not accept without change",
+      "requireComment": "Require note on completion",
+      "requireTime": "Require time on completion",
+      "commentHelpText": "Note field help text",
+      "timeHelpText": "Time field help text",
+      "statusLabelRequired": "Enter a status label to add"
+    }
+  },
+  "dspViewEditor": {
+    "fixedTitle": "Fixed on every shift",
+    "fixedHeader": "Header and status",
+    "fixedClient": "Client card",
+    "fixedClockOut": "Clock Out",
+    "sortableTitle": "Documentation blocks",
+    "dragHandle": "Drag to reorder",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "resetToDefault": "Reset to default",
+    "blocks": {
+      "notepad": "Add a note and save",
+      "carePlan": "Attendant Care Supports (Required)",
+      "aiSummary": "AI Suggested Summary",
+      "shiftNotes": "Shift Notes",
+      "medicalProfessionalVisits": "Medical Professional Visits",
+      "reviewPlans": "Review Care Supports / Risk Plan",
+      "reportIncident": "Report Incident",
+      "photo": "Photo"
+    },
+    "toast": {
+      "saved": "DSP view order saved.",
+      "saveFailed": "Could not save DSP view order. Try again."
+    }
+  },
+  "completedShiftsLockTimer": {
+    "description": "After a DSP submits a completed shift, they can edit it until this timer expires. When the limit is reached, the shift is locked and cannot be changed.",
+    "lockTimerValueLabel": "Lock timer value",
+    "lockTimerValuePlaceholder": "e.g. 24",
+    "unitLabel": "Unit",
+    "unitPlaceholder": "Select unit",
+    "units": {
+      "MINUTES": "Minutes",
+      "HOURS": "Hours",
+      "DAYS": "Days"
+    },
+    "toast": {
+      "saved": "Completed shifts lock timer saved",
+      "saveFailed": "Failed to save lock timer settings"
+    }
+  },
+  "familyPortal": {
+    "description": "Choose which shift note sections are visible to family users in their portal.",
+    "currentShiftNotesLabel": "Allow family to view current shift notes",
+    "previousShiftNotesLabel": "Allow family to view previous shift notes",
+    "errors": {
+      "atLeastOneRequired": "Select at least one shift notes section for family users to view."
+    },
+    "toast": {
+      "saved": "Family portal settings saved.",
+      "saveFailed": "Could not save family portal settings. Try again."
+    }
+  },
+  "configList": {
+    "loading": "Loading...",
+    "empty": "No items yet.",
+    "editTooltip": "Edit {{label}}",
+    "removeTooltip": "Remove {{label}}",
+    "columns": {
+      "itemName": "Item name",
+      "actions": "Actions"
+    },
+    "errors": {
+      "fieldRequired": "This field is required",
+      "alreadyExists": "\"{{label}}\" already exists",
+      "addFailed": "Failed to add item",
+      "removeFailed": "Failed to remove item",
+      "updateFailed": "Failed to update item"
+    }
+  },
+  "emergencyPlans": {
+    "add": "Add emergency plan",
+    "addTitle": "Add emergency plan",
+    "name": "Plan name",
+    "scope": "Assignment",
+    "scopeGlobal": "Global (all clients)",
+    "scopeClients": "Specific clients",
+    "scopeClientsCount": "{{count}} clients",
+    "clients": "Clients",
+    "source": "Content type",
+    "sourceForm": "Form",
+    "sourceDocument": "PDF",
+    "selectTemplate": "Emergency plan form",
+    "selectTemplatePlaceholder": "Select a published emergency plan form",
+    "noTemplates": "No published Emergency Plan forms yet. Create one in Form Builder first.",
+    "loadingTemplate": "Loading form…",
+    "pdfUpload": "PDF file",
+    "pdfOnly": "Only PDF files are allowed.",
+    "empty": "No emergency plans yet.",
+    "noSearchResults": "No emergency plans match your search.",
+    "searchPlaceholder": "Search by name, client, or type…",
+    "viewPlan": "View plan",
+    "submittedAnswers": "Submitted answers",
+    "noSubmittedValues": "No submitted values available for this plan.",
+    "previewUnavailable": "PDF preview is unavailable.",
+    "columns": {
+      "name": "Name",
+      "clients": "Clients",
+      "assignment": "Assignment",
+      "type": "Type",
+      "source": "Source",
+      "actions": "Actions"
+    },
+    "created": "Emergency plan created.",
+    "saveFailed": "Could not save the emergency plan.",
+    "uploadFailed": "File upload failed.",
+    "deleted": "Removed “{{name}}”.",
+    "deleteFailed": "Could not delete the emergency plan.",
+    "delete": "Delete {{name}}"
+  }
+}

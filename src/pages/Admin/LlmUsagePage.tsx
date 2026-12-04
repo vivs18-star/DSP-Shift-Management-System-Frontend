@@ -1,0 +1,10 @@
+import LlmUsageFeature from '@features/admin/LlmUsage';
+
+/** Full-height shell — parent LayoutMainScroll is overflow-hidden on this route. */
+const LlmUsagePage = () => (
+  <div className="flex h-full min-h-0 w-full flex-1 flex-col">
+    <LlmUsageFeature />
+  </div>
+);
+
+export default LlmUsagePage;

@@ -1,0 +1,93 @@
+{
+  "title": "Notifications",
+  "closeAria": "Close notifications",
+  "filters": {
+    "all": "All",
+    "unread": "Unread"
+  },
+  "showingCount": "Showing {{count}} of {{total}}",
+  "clearAll": "Clear All",
+  "empty": {
+    "allCaughtUpTitle": "You're all caught up",
+    "allCaughtUpSubtitle": "When something needs your attention, it will appear here.",
+    "noUnreadTitle": "No unread notifications",
+    "noUnreadSubtitle": "Switch to All to see your notification history."
+  },
+  "badge": {
+    "new": "New"
+  },
+  "actions": {
+    "markAsRead": "Mark as read",
+    "markAllAsRead": "Mark all as read",
+    "viewAll": "View all notifications",
+    "seeFullList": "See full list",
+    "retry": "Try again"
+  },
+  "error": {
+    "loadFailedTitle": "Couldn't load notifications",
+    "loadFailedSubtitle": "Check your connection and try again."
+  },
+  "loading": {
+    "more": "Loading more notifications...",
+    "scrollForMore": "Scroll for more notifications"
+  },
+  "endOfList": "No more notifications",
+  "shiftRunning": {
+    "title": "Shift running",
+    "message": "Your shift with {{clientName}} has been running for {{duration}}.",
+    "messageInProgress": "Your shift is currently in progress.",
+    "clientFallback": "your client"
+  },
+  "events": {
+    "geofenceAlert": "Geofence Alert",
+    "clockOutReminder": "Did you forget to clock out?",
+    "generic": "Notification"
+  },
+  "eventGroups": {
+    "title": "Notification Types",
+    "viewNotifications": "View notifications →",
+    "viewingNotifications": "Viewing notifications",
+    "viewingBucket": "Showing: {{type}}",
+    "clearBucket": "Show all types",
+    "empty": "No notification types to show yet.",
+    "loadMoreTypes": "Load more types ({{remaining}} remaining)",
+    "unreadChip": "{{count}} Unread",
+    "columns": {
+      "type": "Notification Type",
+      "count": "Notifications",
+      "unread": "Unread",
+      "mostRecent": "Most Recent",
+      "action": "Action"
+    },
+    "types": {
+      "ACTION_CENTER_UPDATE": "Action Center",
+      "SHIFT_TIME_OVERLAP": "Shift Time Overlap",
+      "TWO_TO_ONE_DISCREPANCY": "2-1 Discrepancy",
+      "TWO_TO_ONE_CONFIRM_REQUEST": "2-1 Confirm Request",
+      "TWO_TO_ONE_STILL_CLOCKED_IN": "2-1 Still Clocked In",
+      "SHIFT_IS_RUNNING": "Shift Running",
+      "SHIFT_RUNNING_REMINDER": "Shift Running",
+      "LONG_SHIFT_CLOCK_OUT": "Long Shift Clock Out",
+      "CLOCK_OUT_REMINDER": "Clock Out Reminder",
+      "REMAINING_HOURS_ALERT": "Remaining Hours",
+      "SHIFT_HANDOFF_AVAILABLE": "Shift Handoff",
+      "CLIENT_ASSIGNED": "Client Assigned",
+      "FORM_ASSIGNED": "Form Assigned",
+      "CARE_PLAN_VERSION_UPDATED": "Care Plan Updated",
+      "CLIENT_CARE_CHANGE_ACK_REQUIRED": "Care Change Acknowledgement",
+      "CARE_PLAN_RENEWAL_DUE": "Care Plan Renewal Due",
+      "TASK_LIFECYCLE": "Tasks",
+      "WORKFLOW_NOTIFICATION": "Workflow",
+      "SUPPORT_TICKET_UPDATE": "Support Tickets",
+      "CLIENT_CHECKLIST_READY": "Checklist Suggestions",
+      "GEOFENCE_ALERT": "Geofence Alert"
+    }
+  },
+  "phoneCall": {
+    "header": "Phone Follow-up",
+    "fallbackTitle": "Phone Follow-up Required",
+    "now": "now",
+    "dismissAria": "Dismiss",
+    "acknowledge": "Acknowledge"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "assignViaBuilder": "Asignar mediante el constructor de formularios",
+  "title": "Formularios",
+  "subtitle": "Envíe los formularios asignados a usted. Cada versión publicada se puede enviar una vez.",
+  "stats": {
+    "pending": "Pendiente",
+    "submitted": "Enviado",
+    "totalForm": "Total de formularios"
+  },
+  "filters": {
+    "title": "Filtros",
+    "clearAll": "Borrar todo",
+    "search": "Buscar formularios",
+    "type": "Tipo",
+    "status": "Estado",
+    "priority": "Prioridad",
+    "allTypes": "Todos los tipos",
+    "allStatus": "Todos los estados",
+    "allPriorities": "Todas las prioridades"
+  },
+  "typeOptions": {
+    "all": "Todos los tipos",
+    "generalForm": "Formulario general",
+    "carePlan": "Apoyos de cuidado"
+  },
+  "statusOptions": {
+    "all": "Todos los estados",
+    "pending": "Pendiente",
+    "draft": "Borrador",
+    "submitted": "Enviado"
+  },
+  "priorityOptions": {
+    "all": "Todas las prioridades",
+    "high": "Alta",
+    "medium": "Media",
+    "low": "Baja"
+  },
+  "tabs": {
+    "all": "Todos los formularios",
+    "pending": "Pendiente",
+    "submitted": "Enviado"
+  },
+  "status": {
+    "pending": "Pendiente",
+    "draft": "Borrador",
+    "submitted": "Enviado"
+  },
+  "empty": {
+    "noneAssigned": "No tiene formularios asignados en este momento.",
+    "noMatch": "Ningún formulario coincide con el filtro seleccionado."
+  },
+  "loadError": {
+    "message": "No pudimos cargar sus formularios.",
+    "retry": "Intentar de nuevo"
+  },
+  "assignedBy": "Asignado por: Administrador",
+  "carePlanSubmittedByAdmin": "Apoyos de cuidado completado para un cliente",
+  "carePlanForClient": "Cliente: {{name}}",
+  "defaultDescription": "Revise toda la información cuidadosamente y envíe.",
+  "submittedOn": "Enviado: {{date}}",
+  "assignedOn": "Asignado: {{date}}",
+  "due": "Vence: -",
+  "viewSubmission": "Ver envío",
+  "startForm": "Iniciar formulario",
+  "pagination": {
+    "showing": "Mostrando",
+    "to": "a",
+    "of": "de",
+    "items": "elementos",
+    "previousPage": "Página anterior",
+    "nextPage": "Página siguiente"
+  },
+  "publicSubmission": {
+    "loading": "Cargando formulario...",
+    "missingEntity": "Este enlace de formulario no incluye entityType o entityId.",
+    "unavailableTitle": "Formulario no disponible",
+    "unavailableMessage": "Este formulario puede estar sin publicar, retirado o ya no estar disponible.",
+    "successTitle": "Envío recibido",
+    "successMessage": "Gracias. Su formulario se envió correctamente.",
+    "submitSuccess": "Formulario enviado correctamente",
+    "submitError": "No se pudo enviar el formulario",
+    "noFields": "Este formulario no tiene campos."
+  },
+  "renderer": {
+    "selectPlaceholder": "Seleccionar...",
+    "multipleSelection": "Selección múltiple",
+    "searchable": "Buscable",
+    "noFilesUploaded": "No hay archivos cargados",
+    "anyFileType": "Cualquier tipo de archivo",
+    "singleFile": "Un solo archivo",
+    "saving": "Guardando...",
+    "saveDraft": "Guardar borrador",
+    "submitting": "Enviando...",
+    "submitForm": "Enviar formulario",
+    "unsupportedFieldType": "Tipo de campo no compatible: {{type}}"
+  }
+}

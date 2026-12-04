@@ -1,0 +1,173 @@
+{
+  "searchPlaceholder": "Buscar alertas por correo",
+  "addEmailAlert": "Agregar alerta por correo",
+  "editEmailAlert": "Editar alerta por correo",
+  "badge": {
+    "informationLeavingOrg": "Información saliendo de la organización"
+  },
+  "columns": {
+    "name": "Nombre",
+    "manageRecipients": "Administrar destinatarios",
+    "status": "Estado",
+    "notificationFrequency": "Frecuencia de notificación",
+    "history": "Historial",
+    "action": "Acción"
+  },
+  "recipients": {
+    "addUsersRolesTags": "Agregar usuarios / roles / etiquetas",
+    "tagPrefix": "Etiqueta: {{label}}"
+  },
+  "actions": {
+    "viewTemplate": "Ver plantilla",
+    "editNotificationFrequency": "Editar frecuencia de notificación",
+    "editAlert": "Editar alerta"
+  },
+  "tooltips": {
+    "executionHistory": "Historial de ejecución"
+  },
+  "previewModal": {
+    "title": "Ver plantilla",
+    "emailAlert": "Alerta por correo",
+    "subject": "Asunto",
+    "messagePreview": "Vista previa del mensaje",
+    "recipients": "Destinatarios",
+    "badgeRole": "Rol",
+    "badgeTag": "Etiqueta"
+  },
+  "frequencyModal": {
+    "setTitle": "Establecer frecuencia de notificación",
+    "editTitle": "Editar frecuencia de notificación",
+    "saveFrequency": "Guardar frecuencia",
+    "recurringAlert": "Alerta recurrente",
+    "scheduledAlert": "Alerta programada",
+    "alertStartTime": "Hora de inicio de la alerta",
+    "alertEndTime": "Hora de fin de la alerta",
+    "everyMinutes": "Cada (minutos)",
+    "maxAttemptsOptional": "Intentos máximos (opcional)",
+    "noLimit": "Sin límite",
+    "randomize": "Aleatorizar",
+    "randomMinMinutes": "Mínimo aleatorio (minutos)",
+    "randomMaxMinutes": "Máximo aleatorio (minutos)",
+    "whatTime": "¿A qué hora?",
+    "howOften": "¿Con qué frecuencia?",
+    "repeatDaily": "Diario",
+    "repeatWeekly": "Semanal",
+    "repeatMonthly": "Mensual",
+    "selectDays": "Seleccionar días",
+    "enableQuietHours": "Habilitar horas silenciosas",
+    "clearQuietHours": "Borrar horas silenciosas",
+    "quietHoursStart": "Inicio de horas silenciosas",
+    "quietHoursEnd": "Fin de horas silenciosas",
+    "duplicatePrevention": "Prevención de duplicados habilitada",
+    "monthlyDates": "Fechas mensuales",
+    "monthlyDatesPlaceholder": "Buscar fechas mensuales",
+    "monthlyDatesHint": "Seleccione números de día recurrentes. Use Último día del mes para 28/29/30/31.",
+    "lastDayOfMonth": "Último día del mes",
+    "badgeDate": "Fecha",
+    "badgeMonthEnd": "Fin de mes"
+  },
+  "outsideOrgModal": {
+    "title": "Alerta fuera de la organización",
+    "description": "Está a punto de enviar información fuera de RG, ¿está seguro?",
+    "yesProceed": "Sí, continuar"
+  },
+  "form": {
+    "lowHoursThreshold": "Umbral de horas bajas (Horas disponibles ≤ X)",
+    "lowHoursPlaceholder": "ej. 5",
+    "name": "Nombre",
+    "subject": "Asunto",
+    "body": "Cuerpo",
+    "bodyTooltip": "Use solo los marcadores de la clave de campos. Los valores de horas bajas aplican cuando un turno deja a un cliente en o por debajo del umbral configurado arriba.",
+    "bodyPlaceholder": "Use {{name}}, {{email}}, {{alertName}}, {{clientName}}, {{availableHours}}, {{threshold}}",
+    "users": "Usuarios",
+    "usersPlaceholder": "Buscar usuarios por nombre, correo o rol",
+    "roles": "Roles",
+    "rolesPlaceholder": "Buscar roles",
+    "tags": "Etiquetas",
+    "tagsPlaceholder": "Buscar etiquetas"
+  },
+  "roles": {
+    "superAdmin": "Super administrador",
+    "admin": "Administrador",
+    "dsp": "DSP",
+    "careCoordinator": "Coordinador de cuidados",
+    "designatedRepresentative": "Representante designado",
+    "fallback": "Rol"
+  },
+  "tags": {
+    "permanent": "Permanente",
+    "days": "{{count}}d"
+  },
+  "users": {
+    "unnamed": "Usuario sin nombre"
+  },
+  "frequencySummary": {
+    "toBeSet": "Por establecer",
+    "selectedDays": "días seleccionados",
+    "lastDay": "último día",
+    "selectedDates": "fechas seleccionadas",
+    "scheduledWeekly": "Programado {{time}} semanalmente ({{days}})",
+    "scheduledMonthly": "Programado {{time}} mensualmente el {{dates}}",
+    "scheduledDaily": "Programado {{time}} diariamente",
+    "randomInterval": "Aleatorio {{min}}-{{max}}m",
+    "everyInterval": "Cada {{interval}}m"
+  },
+  "placeholderKey": {
+    "title": "Clave de campos",
+    "hint": "Inserte estos tokens en el asunto o cuerpo. Se reemplazan cuando se envía el correo.",
+    "configurable": {
+      "name": "Nombre completo del destinatario.",
+      "email": "Correo del destinatario.",
+      "alertName": "Nombre de esta alerta (campo Nombre arriba).",
+      "clientName": "Nombre completo del cliente (solo alertas de horas bajas).",
+      "availableHours": "Horas disponibles del cliente tras el turno (solo horas bajas).",
+      "threshold": "Umbral de horas bajas de esta alerta (solo horas bajas)."
+    },
+    "hardCoded": {
+      "name": "Nombre completo del administrador destinatario.",
+      "requesterName": "Cuidador (DSP) que activó la alerta.",
+      "clientName": "Cliente relacionado con la solicitud.",
+      "fieldToChange": "Campo de tarjeta de tiempo que se ajusta (alertas de tarjeta).",
+      "shiftDate": "Fecha/hora del turno de la solicitud (alertas de tarjeta).",
+      "blackoutReason": "Motivo de la ventana de bloqueo (excepciones de bloqueo).",
+      "explanation": "Explicación del cuidador para la excepción (alertas de bloqueo)."
+    }
+  },
+  "hardCoded": {
+    "title": "Alertas predefinidas",
+    "description": "Alertas definidas por el sistema con lógica de activación fija. Los administradores con permiso de edición pueden personalizar la plantilla, los destinatarios y el estado activo.",
+    "editTitle": "Editar alerta predefinida",
+    "badge": "Alerta predefinida",
+    "addUsers": "Agregar usuarios",
+    "deliveryHistory": "Historial de entregas",
+    "previewAttestationHeader": "Atestación de visita domiciliaria",
+    "previewResolveButton": "Resolver ajuste de tarjeta de tiempo",
+    "activateRequiresUser": "Seleccione al menos un usuario antes de activar esta alerta"
+  },
+  "validation": {
+    "requiredFields": "Nombre, asunto y cuerpo son obligatorios",
+    "recipientRequired": "Seleccione al menos un destinatario (usuario, rol o etiqueta)",
+    "unsupportedPlaceholders": "Marcadores no admitidos: {{placeholders}}",
+    "lowHoursThresholdNonNegative": "El umbral de horas bajas no puede ser negativo",
+    "maxAttempts": "Los intentos máximos deben ser mayores que 0",
+    "alertTimesRequired": "La hora de inicio y fin de la alerta son obligatorias",
+    "alertTimesValid": "La hora de inicio y fin de la alerta deben ser válidas",
+    "alertEndAfterStart": "La hora de fin de la alerta debe ser posterior a la de inicio",
+    "intervalRange": "Los minutos deben estar entre 1 y 60",
+    "randomRange": "Los minutos mínimo y máximo aleatorios deben estar entre 1 y 60",
+    "randomMinGreater": "Los minutos mínimos aleatorios no pueden ser mayores que los máximos",
+    "randomMaxLower": "Los minutos máximos aleatorios no pueden ser menores que los mínimos",
+    "scheduledTimeRequired": "La hora programada es obligatoria",
+    "scheduledTimeValid": "La hora programada debe ser válida",
+    "monthlyDateRequired": "Seleccione al menos una fecha mensual o el último día del mes",
+    "monthlyDateRange": "Las fechas mensuales deben estar entre 1 y 31",
+    "dayRequired": "Seleccione al menos un día",
+    "quietHoursRequired": "Seleccione inicio y fin de horas silenciosas antes de guardar",
+    "quietHoursValid": "El inicio y fin de horas silenciosas deben ser válidos",
+    "quietHoursSame": "El inicio y fin de horas silenciosas no pueden ser iguales",
+    "quietHoursOvernight": "Las horas silenciosas nocturnas deben comenzar a las 18:00 o después",
+    "alertOverlapQuietHours": "La ventana de tiempo de la alerta no puede superponerse con las horas silenciosas",
+    "scheduledInQuietHours": "La hora programada no puede estar dentro de las horas silenciosas",
+    "recipientMustRemain": "Debe permanecer seleccionado al menos un destinatario"
+  }
+}

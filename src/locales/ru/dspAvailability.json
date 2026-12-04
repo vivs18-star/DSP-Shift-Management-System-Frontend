@@ -1,0 +1,13 @@
+{
+  "title": "Доступность DSP",
+  "descriptionLocked": "Настройте еженедельную доступность этого DSP перед планированием смен.",
+  "descriptionUnlocked": "Выберите DSP и настройте еженедельную доступность перед планированием смен.",
+  "backAriaLabel": "Назад к управлению DSP",
+  "loading": "Загрузка…",
+  "dspFallback": "DSP",
+  "loadingDsps": "Загрузка DSP…",
+  "selectDsp": "Выберите DSP",
+  "weeklySchedule": "Еженедельное расписание",
+  "saveAvailability": "Сохранить доступность",
+  "toastSaved": "Доступность сохранена"
+}

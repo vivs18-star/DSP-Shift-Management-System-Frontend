@@ -1,0 +1,56 @@
+{
+  "intro": "Choose shift notes, Goals checklist comments, tagged Action Center subchats, or any combination. The AI combines your selection into one summary per period.",
+  "filters": {
+    "include": "Include in summary",
+    "includeShifts": "Summarize Shifts",
+    "includeGoals": "Summarize Goals",
+    "includeChats": "Summarize Chats",
+    "includeHint": "Select one or more. Subchats must be tagged with the selected client; when specific DSPs are chosen, only subchats also tagged with those DSPs are included.",
+    "client": "Client",
+    "selectClient": "Select a client",
+    "dsp": "DSP",
+    "selectDsp": "All DSPs",
+    "allDsp": "All DSPs",
+    "dateRange": "Date range",
+    "datePlaceholder": "MM/DD/YYYY",
+    "sinceLastCall": "Since last client call",
+    "sinceLastCallHint": "Set dates from the last recorded client-relations call through today.",
+    "noLastCall": "This client has no recorded client-relations call.",
+    "selectClientForLastCall": "Select a client first.",
+    "period": "Summary grouping",
+    "detail": "Summary type",
+    "entireRange": "Summarize the entire range selected",
+    "entireRangeHint": "Ignore grouping and produce one summary for the whole date range, using the selected summary type.",
+    "select": "Select"
+  },
+  "period": {
+    "weekly": "Weekly summary",
+    "monthly": "Monthly summary",
+    "daily": "Daily summary",
+    "shift": "Shift summary"
+  },
+  "detail": {
+    "quick": "Quick (2–3 sentences)",
+    "detailed": "Detailed (3–5 sentences)",
+    "full": "Full (combine all notes)"
+  },
+  "buttons": {
+    "summarize": "Summarize all Notes",
+    "summarizing": "Summarizing…",
+    "copy": "Copy",
+    "copied": "Copied"
+  },
+  "errors": {
+    "clientRequired": "Select a client.",
+    "startDateRequired": "Select a start date.",
+    "endDateRequired": "Select an end date.",
+    "endBeforeStart": "End date must be on or after the start date.",
+    "rangeTooLong": "Date range cannot exceed 90 days.",
+    "sourceRequired": "Select at least one of Summarize Shifts, Summarize Goals, or Summarize Chats.",
+    "generic": "Could not generate the summary. Try again."
+  },
+  "empty": "No notes found for these filters.",
+  "permissionDenied": "You do not have permission to summarize client notes.",
+  "shiftsCount_one": "{{count}} shift",
+  "shiftsCount_other": "{{count}} shifts"
+}

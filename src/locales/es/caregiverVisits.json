@@ -1,0 +1,10 @@
+{
+  "dsp": "DSP",
+  "moreCount": "+ {{count}} más",
+  "datePlaceholder": "MM/DD/AAAA",
+  "notAvailable": "N/D",
+  "empty": {
+    "title": "No se encontraron visitas",
+    "description": "Intente ajustar los filtros o seleccionar otro cuidador"
+  }
+}

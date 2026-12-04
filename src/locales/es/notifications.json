@@ -1,0 +1,92 @@
+{
+  "title": "Notificaciones",
+  "closeAria": "Cerrar notificaciones",
+  "filters": {
+    "all": "Todas",
+    "unread": "No leídas"
+  },
+  "showingCount": "Mostrando {{count}} de {{total}}",
+  "clearAll": "Borrar todo",
+  "empty": {
+    "allCaughtUpTitle": "Está al día",
+    "allCaughtUpSubtitle": "Cuando algo requiera su atención, aparecerá aquí.",
+    "noUnreadTitle": "No hay notificaciones sin leer",
+    "noUnreadSubtitle": "Cambie a Todas para ver su historial de notificaciones."
+  },
+  "badge": {
+    "new": "Nueva"
+  },
+  "actions": {
+    "markAsRead": "Marcar como leída",
+    "markAllAsRead": "Marcar todas como leídas",
+    "viewAll": "Ver todas las notificaciones",
+    "seeFullList": "Ver lista completa",
+    "retry": "Intentar de nuevo"
+  },
+  "error": {
+    "loadFailedTitle": "No se pudieron cargar las notificaciones",
+    "loadFailedSubtitle": "Compruebe su conexión e inténtelo de nuevo."
+  },
+  "loading": {
+    "more": "Cargando más notificaciones...",
+    "scrollForMore": "Desplácese para ver más notificaciones"
+  },
+  "endOfList": "No hay más notificaciones",
+  "shiftRunning": {
+    "title": "Turno en curso",
+    "message": "Su turno con {{clientName}} lleva {{duration}} en curso.",
+    "messageInProgress": "Su turno está actualmente en curso.",
+    "clientFallback": "su cliente"
+  },
+  "events": {
+    "geofenceAlert": "Alerta de geocerca",
+    "generic": "Notificación"
+  },
+  "eventGroups": {
+    "title": "Tipos de notificación",
+    "viewNotifications": "Ver notificaciones →",
+    "viewingNotifications": "Viendo notificaciones",
+    "viewingBucket": "Mostrando: {{type}}",
+    "clearBucket": "Mostrar todos los tipos",
+    "empty": "Aún no hay tipos de notificación para mostrar.",
+    "loadMoreTypes": "Cargar más tipos ({{remaining}} restantes)",
+    "unreadChip": "{{count}} No leídas",
+    "columns": {
+      "type": "Tipo de notificación",
+      "count": "Notificaciones",
+      "unread": "No leídas",
+      "mostRecent": "Más reciente",
+      "action": "Acción"
+    },
+    "types": {
+      "ACTION_CENTER_UPDATE": "Centro de acciones",
+      "SHIFT_TIME_OVERLAP": "Solapamiento de turnos",
+      "TWO_TO_ONE_DISCREPANCY": "Discrepancia 2-1",
+      "TWO_TO_ONE_CONFIRM_REQUEST": "Confirmación 2-1",
+      "TWO_TO_ONE_STILL_CLOCKED_IN": "2-1 aún fichado",
+      "SHIFT_IS_RUNNING": "Turno en curso",
+      "SHIFT_RUNNING_REMINDER": "Turno en curso",
+      "LONG_SHIFT_CLOCK_OUT": "Salida de turno largo",
+      "CLOCK_OUT_REMINDER": "Recordatorio de salida",
+      "REMAINING_HOURS_ALERT": "Horas restantes",
+      "SHIFT_HANDOFF_AVAILABLE": "Traspaso de turno",
+      "CLIENT_ASSIGNED": "Cliente asignado",
+      "FORM_ASSIGNED": "Formulario asignado",
+      "CARE_PLAN_VERSION_UPDATED": "Plan de cuidados actualizado",
+      "CLIENT_CARE_CHANGE_ACK_REQUIRED": "Acuse de cambio de cuidados",
+      "CARE_PLAN_RENEWAL_DUE": "Renovación de plan de cuidados",
+      "TASK_LIFECYCLE": "Tareas",
+      "WORKFLOW_NOTIFICATION": "Flujo de trabajo",
+      "SUPPORT_TICKET_UPDATE": "Tickets de soporte",
+      "CLIENT_CHECKLIST_READY": "Sugerencias de lista de verificación",
+      "GEOFENCE_ALERT": "Alerta de geocerca"
+    }
+  },
+  "phoneCall": {
+    "header": "Seguimiento telefónico",
+    "fallbackTitle": "Se requiere seguimiento telefónico",
+    "now": "ahora",
+    "dismissAria": "Descartar",
+    "acknowledge": "Confirmar"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "searchByName": "Поиск по имени...",
+  "allTypes": "Все типы",
+  "addCoordinator": "Добавить координатора по уходу",
+  "editCoordinator": "Редактировать координатора по уходу",
+  "removeTitle": "Удалить координатора по уходу",
+  "removeDescription": "Координатор по уходу будет снят с активного использования. При необходимости его можно будет восстановить позже.",
+  "columns": {
+    "name": "Имя",
+    "email": "Электронная почта",
+    "phone": "Номер телефона",
+    "type": "Тип",
+    "clients": "Клиенты",
+    "actions": "Действия"
+  },
+  "types": {
+    "CARE_SUPPORT": "Поддержка по уходу",
+    "CUSTODIAL": "Бытовой уход",
+    "CLINICAL": "Клинический",
+    "ADMINISTRATIVE": "Административный",
+    "SUPER_DSP": "Super DSP"
+  },
+  "tooltips": {
+    "view": "Просмотр",
+    "edit": "Изменить",
+    "delete": "Удалить"
+  },
+  "formSections": {
+    "personalInformation": "Личная информация",
+    "address": "Адрес",
+    "careCoordinatorFiles": "Файлы координатора по уходу"
+  },
+  "viewModal": {
+    "title": "Просмотр координатора по уходу",
+    "notFound": "Не удалось загрузить данные координатора.",
+    "viewOnlyBadge": "Только просмотр",
+    "viewOnlyFooter": "Только просмотр — информацию нельзя изменить.",
+    "notProvided": "Не указано",
+    "filesTitle": "Файлы координатора по уходу",
+    "filesDescription": "Документы и файлы, связанные с этим координатором по уходу.",
+    "noFiles": "Файлы ещё не загружены.",
+    "updating": "обновление…",
+    "downloadError": "Не удалось скачать файл.",
+    "downloadFile": "Скачать {{name}}"
+  },
+  "form": {
+    "firstName": "Имя",
+    "firstNamePlaceholder": "Введите имя",
+    "lastName": "Фамилия",
+    "lastNamePlaceholder": "Введите фамилию",
+    "email": "Электронная почта",
+    "emailPlaceholder": "Введите адрес электронной почты",
+    "phone": "Номер телефона",
+    "phonePlaceholder": "Введите номер телефона",
+    "type": "Тип",
+    "selectType": "Выберите тип",
+    "assignClients": "Назначить клиентов",
+    "tagsOptional": "Теги (необязательно)",
+    "selectClient": "Выберите клиента",
+    "address": "Адрес",
+    "addressPlaceholder": "Введите адрес",
+    "city": "Город",
+    "cityPlaceholder": "Введите город",
+    "zipCode": "Почтовый индекс",
+    "zipCodePlaceholder": "Введите индекс",
+    "state": "Штат",
+    "county": "Округ",
+    "filesSectionDescription": "Документы и файлы, связанные с этим координатором по уходу. Можно выбрать несколько файлов (Ctrl/Cmd + щелчок).",
+    "filesUploadHint": "Выбранные файлы загружаются при нажатии «Сохранить».",
+    "noFilesUploadedYet": "Файлы ещё не загружены.",
+    "selectedFilesCount": "Выбранные файлы ({{count}})",
+    "uploadFiles": "Загрузить файлы",
+    "removeFile": "Удалить файл",
+    "selectFilesUpload": "Выберите файлы для загрузки",
+    "uploadedFiles": "Загруженные файлы",
+    "filesSelectedUpload": "Файлы, выбранные для загрузки"
+  }
+}

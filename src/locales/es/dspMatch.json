@@ -1,0 +1,65 @@
+{
+  "title": "Coincidencia de DSP",
+  "emergencyTitle": "Coincidencia de emergencia de DSP",
+  "subtitle": "Encuentre DSPs y DSPs potenciales que cubran la dirección del cliente y acepten nuevos clientes.",
+  "emergencySubtitle": "Encuentre DSPs y DSPs potenciales que cumplan la distancia de cobertura de emergencia para esta dirección.",
+  "emergencyMatch": "Coincidencia de emergencia",
+  "clientOptional": "Cliente (opcional)",
+  "clientPlaceholder": "Seleccione un cliente",
+  "address": "Dirección",
+  "addressPlaceholder": "Ingrese una dirección",
+  "county": "Condado",
+  "countyPlaceholder": "Filtro de condado opcional",
+  "countyHint": "Opcional. Se completa desde el cliente o la sugerencia de dirección cuando está disponible.",
+  "logic": {
+    "title": "Cómo funciona la coincidencia de DSP",
+    "address": "La dirección se convierte en coordenadas desde un cliente seleccionado, coordenadas guardadas, autocompletado o geocodificación.",
+    "county": "El estado y el condado de la dirección se comparan solo con las selecciones de estado y condado del DSP (donde presta servicio), no con su domicilio. Un DSP que vive en Oregón pero eligió California coincidirá con direcciones de California.",
+    "normal": "La coincidencia normal muestra DSPs existentes que aceptan nuevos clientes y cuyo rango de millas cubre la distancia.",
+    "emergency": "La coincidencia de emergencia muestra personas con cobertura de emergencia cuyo rango de distancia de emergencia cubre la distancia.",
+    "potential": "Las solicitudes NUEVAS de DSP potenciales se incluyen cuando coinciden por distancia y condado opcional."
+  },
+  "search": "Buscar coincidencias",
+  "searching": "Buscando...",
+  "clear": "Limpiar",
+  "resultsHeading": "Coincidencias",
+  "noResults": "No se encontraron DSPs o DSPs potenciales para esta dirección.",
+  "noFilteredResults": "Ninguna coincidencia acepta nuevos clientes. Quite el filtro para ver todas las coincidencias.",
+  "filters": {
+    "acceptingOnly": "Acepta nuevos clientes"
+  },
+  "matchedCriteria": "Criterios coincidentes",
+  "criteria": {
+    "acceptingNewClients": "Acepta nuevos clientes",
+    "emergencyShiftCoverage": "Cobertura de turnos de emergencia",
+    "emergencyDistance": "Distancia de emergencia",
+    "serviceArea": "Área de servicio",
+    "distance": "Distancia",
+    "potential": "DSP potencial"
+  },
+  "emptyPrompt": "Ingrese una dirección, opcionalmente agregue un condado, luego busque para ver coincidencias.",
+  "errors": {
+    "addressRequired": "La dirección es obligatoria",
+    "searchFailed": "No se pudo ejecutar la coincidencia de DSP. Inténtelo de nuevo."
+  },
+  "badge": {
+    "dsp": "DSP",
+    "potential": "DSP potencial"
+  },
+  "fields": {
+    "distance": "Distancia",
+    "range": "Rango",
+    "county": "Condado",
+    "phone": "Teléfono",
+    "email": "Correo",
+    "accepting": "Acepta nuevos clientes",
+    "emergency": "Cobertura de emergencia"
+  },
+  "actions": {
+    "viewDsp": "Ver DSP",
+    "reviewApplication": "Revisar solicitud"
+  },
+  "yes": "Sí",
+  "no": "No",
+  "miles": "{{count}} mi"
+}

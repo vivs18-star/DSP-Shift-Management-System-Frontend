@@ -1,0 +1,90 @@
+{
+  "title": "Биллинг",
+  "reportTitle": "Отчёт «Готово к выставлению счёта»",
+  "filters": {
+    "dspOptional": "DSP (необязательно)",
+    "clientOptional": "Клиент (необязательно)",
+    "select": "Выбрать",
+    "allDsp": "Все DSP",
+    "allClients": "Все клиенты",
+    "startDatePlaceholder": "Дата начала (ММ/ДД/ГГГГ)",
+    "endDatePlaceholder": "Дата окончания (ММ/ДД/ГГГГ)",
+    "resetTooltip": "Сбросить фильтры"
+  },
+  "buttons": {
+    "running": "Выполнение...",
+    "runReport": "Сформировать отчёт",
+    "exporting": "Экспорт...",
+    "exportCsv": "Экспорт CSV для проверки",
+    "exportReviewCsv": "Экспорт CSV для проверки",
+    "exportIntegrationCsv": "Экспорт CSV {{name}}",
+    "confirmExport": "Подтвердить экспорт"
+  },
+  "selectedCount": "Выбран {{count}} табель",
+  "selectedCount_one": "Выбран {{count}} табель",
+  "selectedCount_few": "Выбрано {{count}} табеля",
+  "selectedCount_many": "Выбрано {{count}} табелей",
+  "selectedCount_other": "Выбрано {{count}} табеля",
+  "columns": {
+    "dspName": "Имя DSP",
+    "clientName": "Имя клиента",
+    "shiftStartDate": "Дата начала смены",
+    "geoIn": "Вход по геозоне",
+    "geoOut": "Выход по геозоне",
+    "clockInTime": "Время входа",
+    "clockOutTime": "Время ухода",
+    "totalTime": "Общее время",
+    "notes": "Примечания",
+    "billingStatus": "Статус биллинга"
+  },
+  "status": {
+    "exported": "Экспортировано",
+    "exportedCount": "({{count}}x)",
+    "readyToBill": "Готово к выставлению счёта",
+    "notReady": "Не готово"
+  },
+  "excludeFlagged": {
+    "label": "Экспортировать всё, кроме отмеченных"
+  },
+  "feedback": {
+    "excludedCount": "Исключено из экспорта отмеченных табелей: {{count}}."
+  },
+  "notReadyModal": {
+    "title": "Табели не готовы к выставлению счёта",
+    "description": "Не готовы к выставлению счёта: {{count}}; готовы: {{valid}}. Исправьте отмеченные табели или экспортируйте только готовые.",
+    "exportValid": "Экспортировать готовые табели ({{count}})"
+  },
+  "notAvailable": "N/A",
+  "errors": {
+    "noViewPermission": "У вас нет права просматривать отчёты по биллингу",
+    "startDateRequired": "Укажите дату начала",
+    "endDateRequired": "Укажите дату окончания",
+    "noExportPermission": "У вас нет права экспортировать отчёты по биллингу",
+    "noTimesheetsSelected": "Выберите хотя бы один табель для экспорта",
+    "noExportableRows": "Строк для экспорта не найдено.",
+    "exportFailed": "Не удалось экспортировать отчёт по биллингу",
+    "integrationExportFailed": "Не удалось экспортировать CSV интеграции"
+  },
+  "toast": {
+    "exportSuccess": "Отчёт по биллингу успешно экспортирован",
+    "integrationExportSuccess": "Экспортировано записей {{name}}: {{count}}.",
+    "integrationExportPartial": "Экспортировано записей {{name}}: {{count}}. Пропущено из‑за отсутствия классификации: {{omitted}}."
+  },
+  "reExportModal": {
+    "title": "Подтвердить повторный экспорт",
+    "description": "Табели ниже уже были экспортированы. Подтвердите, что хотите экспортировать их снова.",
+    "lastExported": "Последний: {{date}}",
+    "previouslyExported": "Ранее экспортировано"
+  },
+  "exportColumns": {
+    "dspName": "Имя DSP",
+    "clientName": "Имя клиента",
+    "shiftStartDate": "Дата начала смены",
+    "geoIn": "Вход по геозоне",
+    "geoOut": "Выход по геозоне",
+    "clockInTime": "Время входа",
+    "clockOutTime": "Время ухода",
+    "totalTime": "Общее время",
+    "notes": "Примечания"
+  }
+}

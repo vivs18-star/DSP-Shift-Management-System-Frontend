@@ -1,0 +1,320 @@
+{
+  "dashboard": {
+    "title": "Resumen de Asistencia IA",
+    "subtitle": "Documentación asistida por IA con supervisión humana y responsabilidad",
+    "bannerTitle": "Asistencia IA - Responsabilidad humana",
+    "bannerText": "Todas las sugerencias de IA requieren revisión y aprobación humana. La IA no puede enviar documentación automáticamente ni eliminar elementos requeridos. Los DSP y el personal de cuidados siguen siendo totalmente responsables de la exactitud y completitud de la documentación final."
+  },
+  "stats": {
+    "generatedToday": "Generados hoy",
+    "accepted": "Aceptados",
+    "edited": "Editados",
+    "rejected": "Rechazados",
+    "unresolved": "Sin resolver",
+    "reviewQueue": "Cola de revisión"
+  },
+  "quickActions": {
+    "title": "Acciones rápidas",
+    "reviewQueue": "Cola de revisión IA",
+    "pendingItems": "{{count}} elementos pendientes",
+    "incidentAlerts": "Alertas de incidentes IA",
+    "openIncidents": "{{count}} incidentes abiertos",
+    "activityLog": "Registro de actividad y auditoría",
+    "viewHistory": "Ver historial completo"
+  },
+  "recentActivity": {
+    "title": "Actividad reciente",
+    "empty": "Aún no hay actividad reciente."
+  },
+  "queue": {
+    "title": "Cola de revisión IA",
+    "subtitleDocumentation": "Sugerencias de IA pendientes o sin resolver que esperan revisión humana",
+    "subtitleIncidents": "Incidentes detectados por IA que esperan revisión del administrador",
+    "tabDocumentation": "Documentación",
+    "tabIncidents": "Alertas de incidentes",
+    "infoAdminVisibility": "Solo visibilidad del administrador",
+    "infoIncidentReview": "Solo revisión de incidentes",
+    "infoDocumentationText": "Esta cola es para supervisión del administrador o revisor. Las acciones finales de completado del DSP ocurren en la pantalla de documentación del turno.",
+    "infoIncidentsText": "Estas alertas se generaron silenciosamente durante el envío del turno del DSP. Los DSP nunca ven la interfaz de detección de incidentes.",
+    "totalInQueue": "Total en cola",
+    "awaitingReview": "En espera de revisión",
+    "inReview": "En revisión",
+    "unresolved": "Sin resolver",
+    "criticalHigh": "Crítico / Alto",
+    "highConfidence": "Alta confianza",
+    "filterAllStatuses": "Todos los estados",
+    "filterAllConfidence": "Todos los niveles de confianza",
+    "filterAllSeverities": "Todas las severidades",
+    "filterAllDsps": "Todos los DSP",
+    "toastEscalated": "Sugerencia escalada",
+    "toastEscalationFailed": "Error al escalar",
+    "toastShiftMissing": "Faltan los detalles del turno para este incidente.",
+    "toastActionFailed": "La acción falló. Inténtelo de nuevo.",
+    "toastAccepted": "Sugerencia aceptada",
+    "toastRejected": "Sugerencia rechazada",
+    "toastAcknowledged": "Incidente reconocido",
+    "toastReviewed": "Incidente marcado como revisado",
+    "toastEditedAccepted": "Sugerencia editada y aceptada",
+    "toastDismissed": "Incidente descartado"
+  },
+  "incidentColumns": {
+    "client": "Cliente",
+    "dsp": "DSP",
+    "shiftDateTime": "Fecha/hora del turno",
+    "severity": "Severidad",
+    "incidentType": "Tipo de incidente",
+    "summary": "Resumen",
+    "status": "Estado",
+    "actions": "Acciones",
+    "review": "Revisar"
+  },
+  "activity": {
+    "title": "Registro de actividad y auditoría",
+    "subtitle": "Historial completo de sugerencias de IA, acciones del revisor y resultados",
+    "auditNotice": "Todas las entradas se registran permanentemente para auditoría y cumplimiento. Esto incluye atribución de usuario, niveles de confianza, decisiones de aceptación/rechazo y enlaces a artefactos de evidencia de origen.",
+    "columns": {
+      "dateTime": "Fecha/hora",
+      "shiftId": "ID del turno",
+      "itemType": "Tipo de elemento",
+      "event": "Evento",
+      "outcome": "Resultado",
+      "status": "Estado",
+      "user": "Usuario"
+    }
+  },
+  "dismissModal": {
+    "title": "Descartar falso positivo",
+    "description": "Proporcione un motivo para descartar esta alerta de incidente. Esta acción se registra con fines de auditoría.",
+    "reasonPlaceholder": "Motivo del descarte (obligatorio)",
+    "dismissing": "Descartando...",
+    "dismissIncident": "Descartar incidente"
+  },
+  "assignModal": {
+    "title": "Asignar para revisión",
+    "selectReviewer": "Seleccionar revisor",
+    "loadingUsers": "Cargando usuarios...",
+    "chooseUser": "Elija un usuario...",
+    "assign": "Asignar",
+    "toastSuccess": "Sugerencia asignada correctamente",
+    "toastError": "Error al asignar la sugerencia"
+  },
+  "drawer": {
+    "closeDrawer": "Cerrar panel",
+    "viewShiftDetails": "Ver detalles del turno",
+    "acknowledge": "Reconocer",
+    "markReviewed": "Marcar como revisado",
+    "dismiss": "Descartar",
+    "openRelatedShift": "Abrir turno relacionado",
+    "accept": "Aceptar",
+    "reject": "Rechazar"
+  },
+  "incidentFilters": {
+    "searchPlaceholder": "Buscar incidentes...",
+    "severity": "Severidad",
+    "status": "Estado",
+    "dsp": "DSP",
+    "severityLow": "Baja",
+    "severityMedium": "Media",
+    "severityHigh": "Alta",
+    "severityCritical": "Crítica",
+    "statusReviewed": "Revisado",
+    "statusDismissed": "Descartado"
+  },
+  "editSuggestionModal": {
+    "title": "Editar sugerencia de IA",
+    "description": "Edite la sugerencia de IA antes de aceptarla:",
+    "submitting": "Enviando...",
+    "acceptWithEdits": "Aceptar con ediciones"
+  },
+  "docColumns": {
+    "shiftId": "ID del turno",
+    "client": "Cliente",
+    "dsp": "DSP",
+    "status": "Estado",
+    "generatedAt": "Generado el",
+    "confidence": "Confianza",
+    "actions": "Acciones",
+    "review": "Revisar",
+    "assign": "Asignar",
+    "escalate": "Escalar"
+  },
+  "docFilters": {
+    "searchPlaceholder": "Buscar en la cola...",
+    "statusPlaceholder": "Estado",
+    "confidencePlaceholder": "Confianza",
+    "dspPlaceholder": "DSP",
+    "statusRejected": "Rechazado"
+  },
+  "statusValues": {
+    "awaiting_review": "En espera de revisión",
+    "unresolved": "Sin resolver",
+    "in_review": "En revisión",
+    "rejected": "Rechazado",
+    "reviewed": "Revisado",
+    "dismissed": "Descartado"
+  },
+  "confidenceValues": {
+    "high": "Alta",
+    "medium": "Media",
+    "low": "Baja"
+  },
+  "severityValues": {
+    "low": "Baja",
+    "medium": "Media",
+    "high": "Alta",
+    "critical": "Crítica"
+  },
+  "activityStatusValues": {
+    "pending": "Pendiente",
+    "accepted": "Aceptado",
+    "edited": "Editado",
+    "rejected": "Rechazado",
+    "escalated": "Escalado",
+    "assigned": "Asignado"
+  },
+  "activityBadges": {
+    "pending": "Pendiente",
+    "escalated": "Escalado",
+    "assigned": "Asignado"
+  },
+  "guardrails": {
+    "title": "Reglas y configuración de IA",
+    "subtitle": "Reglas aplicadas por el sistema que garantizan que la IA siga siendo asistiva y se preserve la responsabilidad humana",
+    "coreTitle": "Principio fundamental: humano en el ciclo",
+    "coreText": "AI Assist está diseñado solo como herramienta de asistencia. No puede completar, enviar ni omitir pasos de documentación requeridos de forma autónoma. Los DSP y el personal de cuidados siguen siendo totalmente responsables de la exactitud y completitud de toda la documentación.",
+    "enforcedTitle": "Reglas aplicadas",
+    "enforcedBadge": "Aplicada",
+    "canDoTitle": "Lo que la IA puede hacer",
+    "cannotDoTitle": "Lo que la IA no puede hacer",
+    "auditTitle": "Registro de auditoría y cumplimiento",
+    "auditText": "Toda la actividad de IA se registra permanentemente, incluyendo: marca de tiempo de generación de sugerencias, evidencia de origen utilizada, nivel de confianza, acción del DSP (aceptar/editar/rechazar), documentación final enviada y atribución de usuario. Este registro está disponible para revisión de cumplimiento, garantía de calidad e inspección regulatoria.",
+    "categories": {
+      "human_accountability": "Responsabilidad humana",
+      "data_integrity": "Integridad de datos",
+      "audit_compliance": "Auditoría y cumplimiento",
+      "operational_safety": "Seguridad operativa"
+    },
+    "items": {
+      "1": {
+        "rule": "La IA no puede enviar documentación automáticamente",
+        "description": "Las sugerencias de IA deben ser aceptadas, editadas o rechazadas explícitamente por el DSP. No se permite el envío final automático.",
+        "category": "human_accountability"
+      },
+      "2": {
+        "rule": "La IA no puede eliminar elementos requeridos",
+        "description": "La IA no puede marcar elementos requeridos de los apoyos de cuidado como omitidos o no aplicables. Solo usuarios autorizados pueden modificar listas de elementos requeridos.",
+        "category": "data_integrity"
+      },
+      "3": {
+        "rule": "Las sugerencias de IA requieren revisión humana",
+        "description": "Cada sugerencia generada por IA debe ser revisada por un humano antes de aceptarse en la documentación final.",
+        "category": "human_accountability"
+      },
+      "4": {
+        "rule": "Las ediciones de IA deben ser rastreables",
+        "description": "Todas las sugerencias de IA y acciones humanas (aceptar/editar/rechazar) se registran con marcas de tiempo y atribución de usuario con fines de auditoría.",
+        "category": "audit_compliance"
+      },
+      "5": {
+        "rule": "Las fuentes de evidencia deben permanecer auditables",
+        "description": "La evidencia de origen (bloc de notas, transcripción de voz, imágenes, notas del turno) utilizada por la IA debe conservarse y vincularse a las sugerencias.",
+        "category": "audit_compliance"
+      },
+      "6": {
+        "rule": "La IA no puede omitir requisitos de tiempo",
+        "description": "La IA no puede anular reglas de tiempo estructuradas (Cada turno, Al inicio del turno, etc.) definidas en los apoyos de cuidado.",
+        "category": "data_integrity"
+      },
+      "7": {
+        "rule": "Las sugerencias sin resolver no bloquean",
+        "description": "Si la IA no puede generar una sugerencia, el DSP puede completar la documentación manualmente sin asistencia de IA.",
+        "category": "operational_safety"
+      },
+      "8": {
+        "rule": "Los niveles de confianza de IA son solo orientativos",
+        "description": "Los indicadores de confianza Alta/Media/Baja ayudan a los DSP, pero no aprueban ni rechazan sugerencias automáticamente.",
+        "category": "human_accountability"
+      }
+    },
+    "canDo": {
+      "1": "Generar sugerencias de documentación basadas en evidencia capturada",
+      "2": "Analizar entradas del bloc de notas, transcripciones de voz, imágenes y notas del turno",
+      "3": "Proporcionar indicadores de confianza para ayudar en la decisión del DSP",
+      "4": "Señalar cuando no hay evidencia suficiente para generar una sugerencia"
+    },
+    "cannotDo": {
+      "1": "Enviar o finalizar documentación automáticamente sin acción del DSP",
+      "2": "Eliminar u omitir elementos requeridos de los apoyos de cuidado",
+      "3": "Anular reglas de tiempo estructuradas o restricciones de los apoyos de cuidado",
+      "4": "Modificar o eliminar artefactos de evidencia de origen"
+    }
+  },
+  "drawerDetail": {
+    "incidentTitle": "Alerta de incidente IA",
+    "suggestionTitle": "Detalle de sugerencia IA",
+    "confidenceSuffix": "confianza {{level}}",
+    "statusLabel": "Estado: {{status}}",
+    "incidentModuleTitle": "Módulo de revisión de incidentes",
+    "adminModuleTitle": "Módulo de supervisión del administrador",
+    "incidentModuleText": "Este incidente se detectó silenciosamente durante el envío del turno del DSP. Revise el resumen, las notas desencadenantes y tome la acción de seguimiento apropiada.",
+    "adminModuleText": "Esta es solo una pantalla de revisión del administrador. La finalización y el envío del turno ocurren en la pantalla de documentación del turno. AI Assist proporciona visibilidad de supervisión y permite a los administradores revisar, escalar o monitorear la calidad de las sugerencias.",
+    "incidentSummary": "Resumen del incidente",
+    "suggestedNextStep": "Siguiente paso sugerido",
+    "triggeringNotes": "Notas desencadenantes destacadas",
+    "triggeringNotesHint": "Notas del turno y entradas del bloc de notas asociadas con esta visita.",
+    "shiftNotes": "Notas del turno",
+    "noShiftNotes": "No hay notas del turno registradas.",
+    "shiftContext": "Contexto del turno",
+    "shiftId": "ID del turno",
+    "client": "Cliente",
+    "dsp": "DSP",
+    "shiftDate": "Fecha del turno",
+    "carePlanVersion": "Versión de los apoyos de cuidado",
+    "targetCarePlanItem": "Elemento de los apoyos de cuidado del asistente objetivo",
+    "itemType": "Tipo de elemento",
+    "goalFallback": "Objetivo",
+    "required": "Requerido",
+    "title": "Título",
+    "description": "Descripción",
+    "timingContext": "Contexto de tiempo",
+    "statusTracking": "Seguimiento de estado",
+    "aiSuggestionStatus": "Estado de sugerencia IA",
+    "shiftDocumentationStatus": "Estado de documentación del turno",
+    "unknown": "Desconocido",
+    "statusTrackingNote": "Estos estados se rastrean por separado. La finalización del turno ocurre en la pantalla de documentación del turno por el DSP.",
+    "aiGeneratedSuggestion": "Sugerencia generada por IA",
+    "advisoryOnly": "Solo orientativo",
+    "confidenceNote": "Nota: El nivel de confianza es solo una ayuda para el revisor y nunca un mecanismo de aprobación automática. Todas las sugerencias requieren revisión humana.",
+    "linkedEvidence": "Fuentes de evidencia vinculadas",
+    "linkedEvidenceHint": "La IA analizó los siguientes artefactos de evidencia capturados durante el turno para generar esta sugerencia. Toda la evidencia permanece auditable y vinculada permanentemente.",
+    "auditMetadata": "Metadatos de auditoría y cumplimiento",
+    "suggestedBy": "Sugerido por",
+    "aiSystem": "Sistema IA",
+    "generatedAt": "Generado el",
+    "reviewedBy": "Revisado por",
+    "pendingReview": "Revisión pendiente",
+    "reviewedAt": "Revisado el",
+    "notYetReviewed": "Aún no revisado",
+    "acceptedAsIs": "Aceptado tal cual",
+    "editedThenAccepted": "Editado y luego aceptado",
+    "rejectedLabel": "Rechazado",
+    "finalizedByDsp": "Finalizado por DSP",
+    "notYetFinalized": "Aún no finalizado",
+    "yes": "Sí",
+    "evidenceLinked": "Evidencia vinculada",
+    "evidenceArtifacts": "{{count}} artefactos de evidencia",
+    "suggestionId": "ID de sugerencia",
+    "guardrailsTitle": "Reglas de responsabilidad humana",
+    "guardrail1": "La IA no puede enviar ni finalizar automáticamente la documentación del turno",
+    "guardrail2": "La IA no puede eliminar u omitir elementos requeridos de los apoyos de cuidado",
+    "guardrail3": "Todas las sugerencias de IA requieren revisión y acción explícita del DSP",
+    "guardrail4": "La exactitud de la documentación final es responsabilidad del DSP",
+    "guardrail5": "Todas las acciones del revisor se registran permanentemente con atribución de usuario",
+    "auditTrailTitle": "Registro de auditoría completo",
+    "auditTrailText": "Todas las sugerencias de IA, fuentes de evidencia, acciones del revisor, marcas de tiempo y resultados finales se registran permanentemente con fines de auditoría y cumplimiento. Esto incluye atribución de usuario, niveles de confianza, decisiones de aceptación/rechazo y enlaces a artefactos de evidencia de origen.",
+    "navigation": "Navegación",
+    "incidentReviewActions": "Acciones de revisión de incidente",
+    "reviewActionsAdmin": "Acciones de revisión (solo administrador)",
+    "footerNote": "La finalización del turno por el DSP ocurre en la pantalla de documentación del turno"
+  }
+}

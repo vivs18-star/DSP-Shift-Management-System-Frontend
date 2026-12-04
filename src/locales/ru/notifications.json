@@ -1,0 +1,93 @@
+{
+  "title": "Уведомления",
+  "closeAria": "Закрыть уведомления",
+  "filters": {
+    "all": "Все",
+    "unread": "Непрочитанные"
+  },
+  "showingCount": "Показано {{count}} из {{total}}",
+  "clearAll": "Очистить все",
+  "empty": {
+    "allCaughtUpTitle": "Все просмотрено",
+    "allCaughtUpSubtitle": "Когда что-либо потребует вашего внимания, уведомление появится здесь.",
+    "noUnreadTitle": "Нет непрочитанных уведомлений",
+    "noUnreadSubtitle": "Переключитесь на «Все», чтобы просмотреть историю уведомлений."
+  },
+  "badge": {
+    "new": "Новое"
+  },
+  "actions": {
+    "markAsRead": "Отметить как прочитанное",
+    "markAllAsRead": "Отметить все как прочитанные",
+    "viewAll": "Показать все уведомления",
+    "seeFullList": "Открыть полный список",
+    "retry": "Повторить"
+  },
+  "error": {
+    "loadFailedTitle": "Не удалось загрузить уведомления",
+    "loadFailedSubtitle": "Проверьте подключение и повторите попытку."
+  },
+  "loading": {
+    "more": "Загрузка дополнительных уведомлений...",
+    "scrollForMore": "Прокрутите, чтобы загрузить другие уведомления"
+  },
+  "endOfList": "Больше уведомлений нет",
+  "shiftRunning": {
+    "title": "Смена продолжается",
+    "message": "Ваша смена с клиентом {{clientName}} продолжается уже {{duration}}.",
+    "messageInProgress": "Ваша смена сейчас продолжается.",
+    "clientFallback": "вашим клиентом"
+  },
+  "events": {
+    "geofenceAlert": "Оповещение о геозоне",
+    "clockOutReminder": "Вы не забыли завершить смену?",
+    "generic": "Уведомление"
+  },
+  "eventGroups": {
+    "title": "Типы уведомлений",
+    "viewNotifications": "Смотреть уведомления →",
+    "viewingNotifications": "Просмотр уведомлений",
+    "viewingBucket": "Показано: {{type}}",
+    "clearBucket": "Показать все типы",
+    "empty": "Пока нет типов уведомлений для отображения.",
+    "loadMoreTypes": "Загрузить ещё типы (осталось {{remaining}})",
+    "unreadChip": "{{count}} непрочит.",
+    "columns": {
+      "type": "Тип уведомления",
+      "count": "Уведомления",
+      "unread": "Непрочитанные",
+      "mostRecent": "Последнее",
+      "action": "Действие"
+    },
+    "types": {
+      "ACTION_CENTER_UPDATE": "Центр действий",
+      "SHIFT_TIME_OVERLAP": "Пересечение смен",
+      "TWO_TO_ONE_DISCREPANCY": "Расхождение 2-1",
+      "TWO_TO_ONE_CONFIRM_REQUEST": "Подтверждение 2-1",
+      "TWO_TO_ONE_STILL_CLOCKED_IN": "2-1 всё ещё в смене",
+      "SHIFT_IS_RUNNING": "Смена продолжается",
+      "SHIFT_RUNNING_REMINDER": "Смена продолжается",
+      "LONG_SHIFT_CLOCK_OUT": "Долгая смена — выход",
+      "CLOCK_OUT_REMINDER": "Напоминание о выходе",
+      "REMAINING_HOURS_ALERT": "Оставшиеся часы",
+      "SHIFT_HANDOFF_AVAILABLE": "Передача смены",
+      "CLIENT_ASSIGNED": "Клиент назначен",
+      "FORM_ASSIGNED": "Форма назначена",
+      "CARE_PLAN_VERSION_UPDATED": "План ухода обновлён",
+      "CLIENT_CARE_CHANGE_ACK_REQUIRED": "Подтверждение изменения ухода",
+      "CARE_PLAN_RENEWAL_DUE": "Продление плана ухода",
+      "TASK_LIFECYCLE": "Задачи",
+      "WORKFLOW_NOTIFICATION": "Рабочий процесс",
+      "SUPPORT_TICKET_UPDATE": "Тикеты поддержки",
+      "CLIENT_CHECKLIST_READY": "Предложения для чек-листа",
+      "GEOFENCE_ALERT": "Оповещение о геозоне"
+    }
+  },
+  "phoneCall": {
+    "header": "Последующий звонок",
+    "fallbackTitle": "Требуется последующий звонок",
+    "now": "сейчас",
+    "dismissAria": "Закрыть",
+    "acknowledge": "Подтвердить"
+  }
+}

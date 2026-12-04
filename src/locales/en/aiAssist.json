@@ -1,0 +1,320 @@
+{
+  "dashboard": {
+    "title": "AI Assist Overview",
+    "subtitle": "AI-assisted documentation with human oversight and accountability",
+    "bannerTitle": "AI Assistance - Human Accountability",
+    "bannerText": "All AI suggestions require human review and approval. AI cannot auto-submit documentation or remove required items. DSPs and care staff remain fully responsible for final documentation accuracy and completeness."
+  },
+  "stats": {
+    "generatedToday": "Generated Today",
+    "accepted": "Accepted",
+    "edited": "Edited",
+    "rejected": "Rejected",
+    "unresolved": "Unresolved",
+    "reviewQueue": "Review Queue"
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "reviewQueue": "AI Review Queue",
+    "pendingItems": "{{count}} pending items",
+    "incidentAlerts": "AI Incident Alerts",
+    "openIncidents": "{{count}} open incidents",
+    "activityLog": "Activity & Audit Log",
+    "viewHistory": "View complete history"
+  },
+  "recentActivity": {
+    "title": "Recent Activity",
+    "empty": "No recent activity yet."
+  },
+  "queue": {
+    "title": "AI Review Queue",
+    "subtitleDocumentation": "Unresolved or pending AI suggestions awaiting human review",
+    "subtitleIncidents": "AI-detected incidents awaiting admin review",
+    "tabDocumentation": "Documentation",
+    "tabIncidents": "Incident Alerts",
+    "infoAdminVisibility": "Admin Visibility Only",
+    "infoIncidentReview": "Incident Review Only",
+    "infoDocumentationText": "This queue is for admin or reviewer oversight. Final DSP completion actions occur in the shift documentation screen.",
+    "infoIncidentsText": "These alerts were raised silently during DSP shift submit. DSPs never see incident detection UI.",
+    "totalInQueue": "Total in Queue",
+    "awaitingReview": "Awaiting Review",
+    "inReview": "In Review",
+    "unresolved": "Unresolved",
+    "criticalHigh": "Critical / High",
+    "highConfidence": "High Confidence",
+    "filterAllStatuses": "All Statuses",
+    "filterAllConfidence": "All Confidence Levels",
+    "filterAllSeverities": "All Severities",
+    "filterAllDsps": "All DSPs",
+    "toastEscalated": "Suggestion escalated",
+    "toastEscalationFailed": "Escalation failed",
+    "toastShiftMissing": "Shift details are missing for this incident.",
+    "toastActionFailed": "Action failed. Please try again.",
+    "toastAccepted": "Suggestion accepted",
+    "toastRejected": "Suggestion rejected",
+    "toastAcknowledged": "Incident acknowledged",
+    "toastReviewed": "Incident marked as reviewed",
+    "toastEditedAccepted": "Suggestion edited and accepted",
+    "toastDismissed": "Incident dismissed"
+  },
+  "incidentColumns": {
+    "client": "Client",
+    "dsp": "DSP",
+    "shiftDateTime": "Shift Date/Time",
+    "severity": "Severity",
+    "incidentType": "Incident Type",
+    "summary": "Summary",
+    "status": "Status",
+    "actions": "Actions",
+    "review": "Review"
+  },
+  "activity": {
+    "title": "Activity & Audit Log",
+    "subtitle": "Complete history of AI suggestions, reviewer actions, and outcomes",
+    "auditNotice": "All entries are permanently logged for audit and compliance. This includes user attribution, confidence levels, acceptance/rejection decisions, and links to source evidence artifacts.",
+    "columns": {
+      "dateTime": "Date/Time",
+      "shiftId": "Shift ID",
+      "itemType": "Item Type",
+      "event": "Event",
+      "outcome": "Outcome",
+      "status": "Status",
+      "user": "User"
+    }
+  },
+  "dismissModal": {
+    "title": "Dismiss False Positive",
+    "description": "Provide a reason for dismissing this incident alert. This action is logged for audit purposes.",
+    "reasonPlaceholder": "Reason for dismissal (required)",
+    "dismissing": "Dismissing...",
+    "dismissIncident": "Dismiss Incident"
+  },
+  "assignModal": {
+    "title": "Assign for Review",
+    "selectReviewer": "Select reviewer",
+    "loadingUsers": "Loading users...",
+    "chooseUser": "Choose a user...",
+    "assign": "Assign",
+    "toastSuccess": "Suggestion assigned successfully",
+    "toastError": "Failed to assign suggestion"
+  },
+  "drawer": {
+    "closeDrawer": "Close drawer",
+    "viewShiftDetails": "View Shift Details",
+    "acknowledge": "Acknowledge",
+    "markReviewed": "Mark Reviewed",
+    "dismiss": "Dismiss",
+    "openRelatedShift": "Open Related Shift",
+    "accept": "Accept",
+    "reject": "Reject"
+  },
+  "incidentFilters": {
+    "searchPlaceholder": "Search incidents...",
+    "severity": "Severity",
+    "status": "Status",
+    "dsp": "DSP",
+    "severityLow": "Low",
+    "severityMedium": "Medium",
+    "severityHigh": "High",
+    "severityCritical": "Critical",
+    "statusReviewed": "Reviewed",
+    "statusDismissed": "Dismissed"
+  },
+  "editSuggestionModal": {
+    "title": "Edit AI Suggestion",
+    "description": "Edit the AI suggestion before accepting:",
+    "submitting": "Submitting...",
+    "acceptWithEdits": "Accept with Edits"
+  },
+  "docColumns": {
+    "shiftId": "Shift ID",
+    "client": "Client",
+    "dsp": "DSP",
+    "status": "Status",
+    "generatedAt": "Generated At",
+    "confidence": "Confidence",
+    "actions": "Actions",
+    "review": "Review",
+    "assign": "Assign",
+    "escalate": "Escalate"
+  },
+  "docFilters": {
+    "searchPlaceholder": "Search queue...",
+    "statusPlaceholder": "Status",
+    "confidencePlaceholder": "Confidence",
+    "dspPlaceholder": "DSP",
+    "statusRejected": "Rejected"
+  },
+  "statusValues": {
+    "awaiting_review": "Awaiting Review",
+    "unresolved": "Unresolved",
+    "in_review": "In Review",
+    "rejected": "Rejected",
+    "reviewed": "Reviewed",
+    "dismissed": "Dismissed"
+  },
+  "confidenceValues": {
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "severityValues": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "critical": "Critical"
+  },
+  "activityStatusValues": {
+    "pending": "Pending",
+    "accepted": "Accepted",
+    "edited": "Edited",
+    "rejected": "Rejected",
+    "escalated": "Escalated",
+    "assigned": "Assigned"
+  },
+  "activityBadges": {
+    "pending": "Pending",
+    "escalated": "Escalated",
+    "assigned": "Assigned"
+  },
+  "guardrails": {
+    "title": "AI Guardrails & Settings",
+    "subtitle": "System-enforced rules that ensure AI remains assistive and human accountability is preserved",
+    "coreTitle": "Core Principle: Human-in-the-Loop",
+    "coreText": "AI Assist is designed as an assistive tool only. It cannot autonomously complete, submit, or bypass required documentation steps. DSPs and care staff remain fully responsible for accuracy and completeness of all documentation.",
+    "enforcedTitle": "Enforced Guardrails",
+    "enforcedBadge": "Enforced",
+    "canDoTitle": "What AI Can Do",
+    "cannotDoTitle": "What AI Cannot Do",
+    "auditTitle": "Audit Trail & Compliance",
+    "auditText": "All AI activity is permanently logged including: suggestion generation timestamp, source evidence used, confidence level, DSP user action (accept/edit/reject), final documentation submitted, and user attribution. This audit trail is available for compliance review, quality assurance, and regulatory inspection.",
+    "categories": {
+      "human_accountability": "Human Accountability",
+      "data_integrity": "Data Integrity",
+      "audit_compliance": "Audit & Compliance",
+      "operational_safety": "Operational Safety"
+    },
+    "items": {
+      "1": {
+        "rule": "AI Cannot Auto-Submit Documentation",
+        "description": "AI suggestions must be explicitly accepted, edited, or rejected by the DSP. No automatic final submission is allowed.",
+        "category": "human_accountability"
+      },
+      "2": {
+        "rule": "AI Cannot Remove Required Items",
+        "description": "AI cannot mark required care supports items as skipped or not applicable. Only authorized users can modify required item lists.",
+        "category": "data_integrity"
+      },
+      "3": {
+        "rule": "AI Suggestions Require Human Review",
+        "description": "Every AI-generated suggestion must be reviewed by a human before being accepted into final documentation.",
+        "category": "human_accountability"
+      },
+      "4": {
+        "rule": "AI Edits Must Be Traceable",
+        "description": "All AI suggestions and human actions (accept/edit/reject) are logged with timestamps and user attribution for audit purposes.",
+        "category": "audit_compliance"
+      },
+      "5": {
+        "rule": "Evidence Sources Must Remain Auditable",
+        "description": "Source evidence (notepad, voice transcript, images, shift notes) used by AI must be preserved and linked to suggestions.",
+        "category": "audit_compliance"
+      },
+      "6": {
+        "rule": "AI Cannot Bypass Timing Requirements",
+        "description": "AI cannot override structured timing rules (Every Shift, At Shift Start, etc.) defined in care supports.",
+        "category": "data_integrity"
+      },
+      "7": {
+        "rule": "Unresolved Suggestions Do Not Block",
+        "description": "If AI cannot generate a suggestion, DSP can complete documentation manually without AI assistance.",
+        "category": "operational_safety"
+      },
+      "8": {
+        "rule": "AI Confidence Levels Are Advisory Only",
+        "description": "High/Medium/Low confidence indicators help DSPs, but do not automatically approve or reject suggestions.",
+        "category": "human_accountability"
+      }
+    },
+    "canDo": {
+      "1": "Generate documentation suggestions based on captured evidence",
+      "2": "Analyze notepad entries, voice transcripts, images, and shift notes",
+      "3": "Provide confidence indicators to help DSP decision-making",
+      "4": "Flag when insufficient evidence exists for suggestion generation"
+    },
+    "cannotDo": {
+      "1": "Automatically submit or finalize documentation without DSP action",
+      "2": "Remove or skip required care supports items",
+      "3": "Override structured timing rules or care supports constraints",
+      "4": "Modify or delete source evidence artifacts"
+    }
+  },
+  "drawerDetail": {
+    "incidentTitle": "AI Incident Alert",
+    "suggestionTitle": "AI Suggestion Detail",
+    "confidenceSuffix": "{{level}} confidence",
+    "statusLabel": "Status: {{status}}",
+    "incidentModuleTitle": "Incident Review Module",
+    "adminModuleTitle": "Admin Oversight Module",
+    "incidentModuleText": "This incident was detected silently during DSP shift submit. Review the summary, triggering notes, and take appropriate follow-up action.",
+    "adminModuleText": "This is an admin review screen only. Final DSP completion and submission occurs in the shift documentation screen. AI Assist provides oversight visibility and allows admins to review, escalate, or monitor suggestion quality.",
+    "incidentSummary": "Incident Summary",
+    "suggestedNextStep": "Suggested Next Step",
+    "triggeringNotes": "Highlighted Triggering Notes",
+    "triggeringNotesHint": "Shift notes and notepad entries associated with this visit.",
+    "shiftNotes": "Shift Notes",
+    "noShiftNotes": "No shift notes recorded.",
+    "shiftContext": "Shift Context",
+    "shiftId": "Shift ID",
+    "client": "Client",
+    "dsp": "DSP",
+    "shiftDate": "Shift Date",
+    "carePlanVersion": "Care Supports Version",
+    "targetCarePlanItem": "Target Attendant Care Supports Item",
+    "itemType": "Item Type",
+    "goalFallback": "Goal",
+    "required": "Required",
+    "title": "Title",
+    "description": "Description",
+    "timingContext": "Timing Context",
+    "statusTracking": "Status Tracking",
+    "aiSuggestionStatus": "AI Suggestion Status",
+    "shiftDocumentationStatus": "Shift Documentation Status",
+    "unknown": "Unknown",
+    "statusTrackingNote": "These statuses are tracked separately. Final shift completion occurs in the shift documentation screen by the DSP.",
+    "aiGeneratedSuggestion": "AI Generated Suggestion",
+    "advisoryOnly": "Advisory Only",
+    "confidenceNote": "Note: Confidence level is a reviewer aid only and never an automatic approval mechanism. All suggestions require human review.",
+    "linkedEvidence": "Linked Evidence Sources",
+    "linkedEvidenceHint": "AI analyzed the following evidence artifacts captured during the shift to generate this suggestion. All evidence remains auditable and permanently linked.",
+    "auditMetadata": "Audit & Compliance Metadata",
+    "suggestedBy": "Suggested By",
+    "aiSystem": "AI System",
+    "generatedAt": "Generated At",
+    "reviewedBy": "Reviewed By",
+    "pendingReview": "Pending Review",
+    "reviewedAt": "Reviewed At",
+    "notYetReviewed": "Not Yet Reviewed",
+    "acceptedAsIs": "Accepted As-Is",
+    "editedThenAccepted": "Edited Then Accepted",
+    "rejectedLabel": "Rejected",
+    "finalizedByDsp": "Finalized By DSP",
+    "notYetFinalized": "Not Yet Finalized",
+    "yes": "Yes",
+    "evidenceLinked": "Evidence Linked",
+    "evidenceArtifacts": "{{count}} Evidence Artifacts",
+    "suggestionId": "Suggestion ID",
+    "guardrailsTitle": "Human Accountability Guardrails",
+    "guardrail1": "AI cannot auto-submit or finalize shift documentation",
+    "guardrail2": "AI cannot remove or skip required care supports items",
+    "guardrail3": "All AI suggestions require DSP review and explicit action",
+    "guardrail4": "Final documentation accuracy is the DSP's responsibility",
+    "guardrail5": "All reviewer actions are permanently logged with user attribution",
+    "auditTrailTitle": "Complete Audit Trail",
+    "auditTrailText": "All AI suggestions, evidence sources, reviewer actions, timestamps, and final outcomes are permanently logged for audit and compliance purposes. This includes user attribution, confidence levels, acceptance/rejection decisions, and links to source evidence artifacts.",
+    "navigation": "Navigation",
+    "incidentReviewActions": "Incident Review Actions",
+    "reviewActionsAdmin": "Review Actions (Admin Only)",
+    "footerNote": "Final DSP completion occurs in shift documentation screen"
+  }
+}

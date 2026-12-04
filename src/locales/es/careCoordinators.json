@@ -1,0 +1,75 @@
+{
+  "searchByName": "Buscar por nombre...",
+  "allTypes": "Todos los tipos",
+  "addCoordinator": "Agregar coordinador de cuidado",
+  "editCoordinator": "Editar coordinador de cuidado",
+  "removeTitle": "Eliminar coordinador de cuidado",
+  "removeDescription": "Esto eliminará al coordinador de cuidado del uso activo. Puede restaurarlo más tarde si es necesario.",
+  "columns": {
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "phone": "Número de teléfono",
+    "type": "Tipo",
+    "clients": "Clientes",
+    "actions": "Acciones"
+  },
+  "types": {
+    "CARE_SUPPORT": "Apoyo al cuidado",
+    "CUSTODIAL": "Custodia",
+    "CLINICAL": "Clínico",
+    "ADMINISTRATIVE": "Administrativo",
+    "SUPER_DSP": "Super DSP"
+  },
+  "tooltips": {
+    "view": "Ver",
+    "edit": "Editar",
+    "delete": "Eliminar"
+  },
+  "formSections": {
+    "personalInformation": "Información personal",
+    "address": "Dirección",
+    "careCoordinatorFiles": "Archivos del coordinador de cuidado"
+  },
+  "viewModal": {
+    "title": "Ver coordinador de cuidado",
+    "notFound": "No se pudieron cargar los datos del coordinador.",
+    "viewOnlyBadge": "Solo lectura",
+    "viewOnlyFooter": "Solo lectura: la información no se puede editar.",
+    "notProvided": "No proporcionado",
+    "filesTitle": "Archivos del coordinador de cuidado",
+    "filesDescription": "Documentos y archivos relacionados con este coordinador de cuidado.",
+    "noFiles": "Aún no hay archivos subidos.",
+    "updating": "actualizando…",
+    "downloadError": "No se pudo descargar el archivo.",
+    "downloadFile": "Descargar {{name}}"
+  },
+  "form": {
+    "firstName": "Nombre",
+    "firstNamePlaceholder": "Ingrese el nombre",
+    "lastName": "Apellido",
+    "lastNamePlaceholder": "Ingrese el apellido",
+    "email": "Correo electrónico",
+    "emailPlaceholder": "Ingrese la dirección de correo",
+    "phone": "Número de teléfono",
+    "phonePlaceholder": "Ingrese el número de teléfono",
+    "type": "Tipo",
+    "selectType": "Seleccionar tipo",
+    "assignClients": "Asignar clientes",
+    "tagsOptional": "Etiquetas (opcional)",
+    "selectClient": "Seleccionar cliente",
+    "address": "Dirección",
+    "city": "Ciudad",
+    "zipCode": "Código postal",
+    "state": "Estado",
+    "county": "Condado",
+    "filesSectionDescription": "Documentos y archivos relacionados con este coordinador de cuidado. Puede seleccionar varios archivos a la vez (Ctrl/Cmd + clic).",
+    "filesUploadHint": "Los archivos seleccionados se suben al hacer clic en Guardar.",
+    "noFilesUploadedYet": "Aún no hay archivos subidos.",
+    "selectedFilesCount": "Archivos seleccionados ({{count}})",
+    "uploadFiles": "Subir archivos",
+    "removeFile": "Eliminar archivo",
+    "selectFilesUpload": "Seleccionar archivos para subir",
+    "uploadedFiles": "Archivos subidos",
+    "filesSelectedUpload": "Archivos seleccionados para subir"
+  }
+}

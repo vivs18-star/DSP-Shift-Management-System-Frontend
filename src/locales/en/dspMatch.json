@@ -1,0 +1,65 @@
+{
+  "title": "DSP Match",
+  "emergencyTitle": "DSP Emergency Match",
+  "subtitle": "Find DSPs and potential DSPs who cover a client address and are accepting new clients.",
+  "emergencySubtitle": "Find DSPs and potential DSPs who meet emergency coverage distance for this address.",
+  "emergencyMatch": "Emergency Match",
+  "clientOptional": "Client (optional)",
+  "clientPlaceholder": "Select a client",
+  "address": "Address",
+  "addressPlaceholder": "Enter an address",
+  "county": "County",
+  "countyPlaceholder": "Optional county filter",
+  "countyHint": "Optional. Autofilled from the selected client or address suggestion when available.",
+  "logic": {
+    "title": "How DSP Match works",
+    "address": "The address is converted to map coordinates from a selected client, saved client coordinates, address autocomplete, or geocoding.",
+    "county": "The address state and county are matched only against the DSP State & County Selections (where they serve), not the DSP home address. A DSP who lives in Oregon but selected California will match California addresses.",
+    "normal": "Normal match shows existing DSPs accepting new clients whose selected Miles range covers the distance.",
+    "emergency": "Emergency Match shows people with Emergency Shift Coverage whose Emergency Distance range covers the distance.",
+    "potential": "NEW potential DSP applications are included when their distance and optional county criteria match."
+  },
+  "search": "Find matches",
+  "searching": "Searching...",
+  "clear": "Clear",
+  "resultsHeading": "Matches",
+  "noResults": "No matching DSPs or potential DSPs found for this address.",
+  "noFilteredResults": "No matches are accepting new clients. Clear the filter to see all matches.",
+  "filters": {
+    "acceptingOnly": "Accepting new clients"
+  },
+  "matchedCriteria": "Matched criteria",
+  "criteria": {
+    "acceptingNewClients": "Accepting new clients",
+    "emergencyShiftCoverage": "Emergency shift coverage",
+    "emergencyDistance": "Emergency distance",
+    "serviceArea": "Service area",
+    "distance": "Distance",
+    "potential": "Potential DSP"
+  },
+  "emptyPrompt": "Enter an address, optionally add a county filter, then search to see matches.",
+  "errors": {
+    "addressRequired": "Address is required",
+    "searchFailed": "Could not run DSP match. Try again."
+  },
+  "badge": {
+    "dsp": "DSP",
+    "potential": "Potential DSP"
+  },
+  "fields": {
+    "distance": "Distance",
+    "range": "Range",
+    "county": "County",
+    "phone": "Phone",
+    "email": "Email",
+    "accepting": "Accepting new clients",
+    "emergency": "Emergency coverage"
+  },
+  "actions": {
+    "viewDsp": "View DSP",
+    "reviewApplication": "Review application"
+  },
+  "yes": "Yes",
+  "no": "No",
+  "miles": "{{count}} mi"
+}

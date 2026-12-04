@@ -1,0 +1,44 @@
+{
+  "createGroup": "Создать группу",
+  "editGroup": "Изменить группу",
+  "createNewGroup": "Создать новую группу",
+  "updateGroup": "Обновить группу",
+  "searchGroups": "Поиск групп...",
+  "allStatus": "Все статусы",
+  "statusActive": "Активна",
+  "statusInactive": "Неактивна",
+  "deleteTitle": "Удалить группу",
+  "deleteDescription": "Вы уверены, что хотите удалить эту группу? Это действие нельзя отменить.",
+  "columns": {
+    "groupName": "Название группы",
+    "description": "Описание",
+    "members": "Участники",
+    "status": "Статус"
+  },
+  "tooltips": {
+    "edit": "Изменить группу",
+    "delete": "Удалить группу"
+  },
+  "form": {
+    "groupName": "Название группы",
+    "groupNamePlaceholder": "напр., HR, Уход, Расписание, Комплаенс",
+    "description": "Описание",
+    "descriptionPlaceholder": "Опишите назначение этой группы",
+    "status": "Статус",
+    "searchMembers": "Поиск пользователей по имени или электронной почте",
+    "membersCountLabel": "Участники ({{count}})",
+    "membersMin": "Нужно выбрать как минимум двух участников",
+    "loadingUsers": "Загрузка пользователей...",
+    "noUsersFound": "Пользователи не найдены"
+  },
+  "grid": {
+    "emptyTitle": "Группы не найдены",
+    "emptyDescription": "Измените фильтры или создайте новую группу",
+    "membersCount": "{{count}} участник",
+    "membersCount_one": "{{count}} участник",
+    "membersCount_few": "{{count}} участника",
+    "membersCount_many": "{{count}} участников",
+    "membersCount_other": "{{count}} участника",
+    "moreMembers": "+ещё {{count}}"
+  }
+}

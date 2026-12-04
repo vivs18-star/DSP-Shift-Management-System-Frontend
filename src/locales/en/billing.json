@@ -1,0 +1,87 @@
+{
+  "title": "Billing",
+  "reportTitle": "Ready To Bill Report",
+  "filters": {
+    "dspOptional": "DSP (Optional)",
+    "clientOptional": "Client (Optional)",
+    "select": "Select",
+    "allDsp": "All DSP",
+    "allClients": "All Clients",
+    "startDatePlaceholder": "Start Date (MM/DD/YYYY)",
+    "endDatePlaceholder": "End Date (MM/DD/YYYY)",
+    "resetTooltip": "Reset filters"
+  },
+  "buttons": {
+    "running": "Running...",
+    "runReport": "Run Report",
+    "exporting": "Exporting...",
+    "exportCsv": "Export Review CSV",
+    "exportReviewCsv": "Export Review CSV",
+    "exportIntegrationCsv": "Export {{name}} CSV",
+    "confirmExport": "Confirm Export"
+  },
+  "columns": {
+    "dspName": "DSP Name",
+    "clientName": "Client Name",
+    "shiftStartDate": "Shift Start Date",
+    "geoIn": "Geo In",
+    "geoOut": "Geo Out",
+    "clockInTime": "Clock In Time",
+    "clockOutTime": "Clock Out Time",
+    "totalTime": "Total Time",
+    "notes": "Notes",
+    "billingStatus": "Billing Status"
+  },
+  "status": {
+    "exported": "Exported",
+    "exportedCount": "({{count}}x)",
+    "readyToBill": "Ready to bill",
+    "notReady": "Not ready"
+  },
+  "excludeFlagged": {
+    "label": "Export all except flagged"
+  },
+  "feedback": {
+    "excludedCount": "{{count}} flagged timesheet(s) were excluded from the export."
+  },
+  "notReadyModal": {
+    "title": "Timesheets not ready to bill",
+    "description": "{{count}} selected timesheet(s) are not ready to bill and {{valid}} are. Fix the flagged timesheets, or export only the valid ones.",
+    "exportValid": "Export {{count}} valid timesheet(s)"
+  },
+  "notAvailable": "N/A",
+  "errors": {
+    "noViewPermission": "You do not have permission to view billing reports",
+    "startDateRequired": "Start date is required",
+    "endDateRequired": "End date is required",
+    "noExportPermission": "You do not have permission to export billing reports",
+    "noTimesheetsSelected": "Select at least one timesheet to export",
+    "noExportableRows": "No exportable rows found.",
+    "exportFailed": "Failed to export billing report",
+    "integrationExportFailed": "Failed to export integration CSV"
+  },
+  "toast": {
+    "exportSuccess": "Billing report exported successfully",
+    "integrationExportSuccess": "Exported {{count}} {{name}} record(s).",
+    "integrationExportPartial": "Exported {{count}} {{name}} record(s). {{omitted}} record(s) were omitted because classification is missing."
+  },
+  "reExportModal": {
+    "title": "Confirm Re-export",
+    "description": "The timesheets below have already been exported, please confirm you'd like to export again.",
+    "lastExported": "Last: {{date}}",
+    "previouslyExported": "Previously exported"
+  },
+  "exportColumns": {
+    "dspName": "DSP Name",
+    "clientName": "Client Name",
+    "shiftStartDate": "Shift Start Date",
+    "geoIn": "Geo In",
+    "geoOut": "Geo Out",
+    "clockInTime": "Clock In Time",
+    "clockOutTime": "Clock Out Time",
+    "totalTime": "Total Time",
+    "notes": "Notes"
+  },
+  "selectedCount_one": "{{count}} timesheet selected",
+  "selectedCount_other": "{{count}} timesheets selected"
+}

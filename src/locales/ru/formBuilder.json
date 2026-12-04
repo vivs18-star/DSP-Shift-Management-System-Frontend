@@ -1,0 +1,350 @@
+{
+  "title": "Конструктор форм",
+  "subtitle": "Создавайте, управляйте, публикуйте и версионируйте многоразовые шаблоны форм для клиентов, DSP и координаторов ухода",
+  "createPage": {
+    "title": "Создать новый шаблон",
+    "subtitle": "Укажите основные сведения о новом шаблоне формы",
+    "templateCreated": "Шаблон успешно создан",
+    "createFailed": "Не удалось создать шаблон",
+    "descriptionOptional": "Описание (необязательно)",
+    "lifecycleMetadata": "Жизненный цикл и метаданные аудита",
+    "currentUserAuto": "Текущий пользователь (автоматически)",
+    "todayAuto": "Сегодня (автоматически)",
+    "initialVersion": "Начальная версия",
+    "auditHint": "Все изменения шаблона версионируются и доступны для аудита. Черновики можно свободно редактировать до публикации.",
+    "nextTitle": "Далее: создайте форму",
+    "nextDescription": "После создания черновика вы спроектируете форму в редакторе шаблонов. Черновики можно редактировать и тестировать до публикации.",
+    "createDraft": "Создать черновик"
+  },
+  "searchTemplates": "Поиск шаблонов...",
+  "allRoles": "Все роли",
+  "adminOnly": "Только администратор",
+  "allStatuses": "Все статусы",
+  "statusDraft": "Черновик",
+  "statusPublished": "Опубликован",
+  "statusRetired": "Снят с публикации",
+  "newTemplate": "Новый шаблон",
+  "importTemplate": "Импортировать шаблон",
+  "allFolders": "Все папки",
+  "loadingFolders": "Загрузка папок...",
+  "noFolders": "Папки недоступны",
+  "noFoldersHint": "Обратитесь к администратору, чтобы настроить папки форм в системных настройках.",
+  "foldersCount": "Папки ({{count}})",
+  "loadingTemplates": "Загрузка шаблонов...",
+  "noTemplates": "Шаблоны не найдены",
+  "noTemplatesHint": "Начните с создания первого шаблона формы в этой папке",
+  "createTemplate": "Создать шаблон",
+  "columns": {
+    "templateName": "Название шаблона",
+    "type": "Тип",
+    "targetAudience": "Целевая аудитория",
+    "currentVersion": "Текущая версия",
+    "status": "Статус",
+    "lastUpdated": "Последнее обновление",
+    "updatedBy": "Кто обновил",
+    "actions": "Действия"
+  },
+  "templateType": {
+    "carePlan": "Меры поддержки",
+    "genericForm": "Общая форма",
+    "emergencyPlan": "План экстренных действий"
+  },
+  "actions": {
+    "view": "Просмотр",
+    "edit": "Изменить",
+    "publish": "Опубликовать",
+    "retire": "Снять с публикации",
+    "moveTo": "Переместить в...",
+    "versions": "Версии",
+    "submissions": "Отправки",
+    "viewSubmissions": "Просмотреть отправки"
+  },
+  "moveModal": {
+    "moveTemplates": "Переместить шаблоны: {{count}}",
+    "moveToFolder": "Переместить в папку",
+    "moving": "Перемещение: {{name}}",
+    "moveHere": "Переместить сюда"
+  },
+  "publishModal": {
+    "title": "Опубликовать шаблон",
+    "description": "Публикация сохранит текущий черновик как новую версию. Эта версия станет доступна для живых отправок. Дальнейшие изменения потребуют нового черновика.",
+    "versionNotes": "Примечания к версии",
+    "optional": "(необязательно)",
+    "notesPlaceholder": "Опишите, что изменилось в этой версии...",
+    "cancel": "Отмена",
+    "publishing": "Публикация...",
+    "publish": "Опубликовать шаблон"
+  },
+  "retireModal": {
+    "title": "Снять шаблон с публикации",
+    "description": "Снятие шаблона с публикации запретит новые отправки, сохранив все исторические отправки и историю версий для аудита.",
+    "cancel": "Отмена",
+    "retire": "Снять шаблон с публикации"
+  },
+  "toast": {
+    "folderNotFound": "Папка не найдена или у вас нет доступа.",
+    "moved": "Шаблон успешно перемещён",
+    "bulkMoved": "Шаблоны успешно перемещены: {{count}}",
+    "published": "Шаблон успешно опубликован",
+    "retired": "Шаблон снят с публикации",
+    "draftSaved": "Черновик сохранён",
+    "saveDraftFailed": "Не удалось сохранить черновик",
+    "publishFailed": "Не удалось опубликовать шаблон",
+    "newDraftVersionCreated": "Создана новая черновая версия",
+    "createVersionFailed": "Не удалось создать новую версию",
+    "previewSaveFailed": "Не удалось сохранить черновик перед предпросмотром",
+    "carePlanRenewed": "Меры поддержки обновлены. Связанные задачи продления отмечены как выполненные.",
+    "templateCreatedNoOpen": "Шаблон создан, но не удалось открыть его автоматически.",
+    "duplicateTemplateName": "Шаблон формы с таким названием уже существует"
+  },
+  "editor": {
+    "loadingTemplate": "Загрузка шаблона...",
+    "loadError": "Не удалось загрузить шаблон. Возможно, он удалён или у вас нет доступа.",
+    "retry": "Повторить",
+    "backToList": "Назад к списку",
+    "backToFormsBuilder": "Назад к конструктору форм",
+    "formTemplateEditor": "Редактор шаблона формы",
+    "versions": "Версии",
+    "preview": "Предпросмотр",
+    "saving": "Сохранение...",
+    "saveDraft": "Сохранить черновик",
+    "publishing": "Публикация...",
+    "publish": "Опубликовать",
+    "creating": "Создание…",
+    "createNewVersion": "Создать новую версию",
+    "templateName": "Название шаблона",
+    "templateNamePlaceholder": "напр., Форма приёма клиента",
+    "templateType": "Тип шаблона",
+    "folder": "Папка",
+    "status": "Статус",
+    "hideDetails": "Скрыть сведения",
+    "editDetails": "Изменить сведения",
+    "selectFolder": "Выберите папку",
+    "noFoldersHint": "Папки недоступны. Добавьте папку форм в системных настройках и назначьте ей свою роль.",
+    "description": "Описание",
+    "descriptionPlaceholder": "Опишите назначение этого шаблона...",
+    "currentVersion": "Текущая версия",
+    "draft": "Черновик",
+    "createdBy": "Кто создал",
+    "createdDate": "Дата создания",
+    "lastUpdated": "Последнее обновление",
+    "viewOnly": "Только просмотр",
+    "viewOnlyDescription": "Этот шаблон заблокирован. Создайте новую версию, чтобы изменить копию опубликованной схемы как новый черновик.",
+    "displayStatusEditingDraft": "{{status}} (редактирование черновика v{{version}})",
+    "displayStatusUnsaved": "ЧЕРНОВИК (не сохранён)",
+    "validation": {
+      "addInputField": "Перед публикацией добавьте хотя бы одно поле ввода.",
+      "allFieldsNeedLabel": "Перед публикацией у всех полей должна быть метка.",
+      "fieldMinOptions_one": "Перед публикацией у «{{label}}» должен быть хотя бы {{count}} вариант.",
+      "fieldMinOptions_few": "Перед публикацией у «{{label}}» должно быть хотя бы {{count}} варианта.",
+      "fieldMinOptions_many": "Перед публикацией у «{{label}}» должно быть хотя бы {{count}} вариантов.",
+      "fieldMinOptions_other": "Перед публикацией у «{{label}}» должно быть хотя бы {{count}} варианта.",
+      "fieldOptionsUnique": "Перед публикацией варианты «{{label}}» должны быть уникальными.",
+      "minLengthGreaterThanMax": "{{label}}: минимальная длина не может быть больше максимальной.",
+      "minValueGreaterThanMax": "{{label}}: минимальное значение не может быть больше максимального.",
+      "minDateAfterMax": "{{label}}: минимальная дата не может быть позже максимальной.",
+      "minTimeAfterMax": "{{label}}: минимальное время не может быть позже максимального.",
+      "timeStepInvalid": "{{label}}: шаг времени должен быть больше 0.",
+      "fileTypeRequired": "{{label}}: требуется хотя бы один допустимый тип файла.",
+      "maxSizeInvalid": "{{label}}: максимальный размер должен быть больше 0.",
+      "maxFilesInvalid": "{{label}}: максимальное число файлов должно быть больше 0.",
+      "templateNameRequired": "Введите название шаблона",
+      "folderRequired": "Выберите папку",
+      "roleRequired": "Выберите роль",
+      "selectUserFromRole": "Выберите хотя бы одного пользователя из выбранной роли",
+      "roleNoUsers": "У выбранной роли нет пользователей",
+      "unsupportedFieldType": "{{label}} использует неподдерживаемый тип поля ({{type}}) и не может быть опубликовано."
+    }
+  },
+  "submissions": {
+    "title": "Отправки форм",
+    "subtitle": "Просмотр отправок для {{name}}",
+    "allStatuses": "Все статусы",
+    "statusSubmitted": "Отправлена",
+    "statusDraft": "Черновик",
+    "noSubmissions": "Отправки не найдены",
+    "submissionDetails": "Сведения об отправке",
+    "publicLink": "Публичная ссылка",
+    "submittedAnswers": "Отправленные ответы",
+    "columns": {
+      "template": "Шаблон",
+      "targetAudience": "Целевая аудитория",
+      "version": "Версия",
+      "status": "Статус",
+      "submittedAt": "Отправлено",
+      "createdAt": "Создано",
+      "submittedBy": "Кто отправил",
+      "entityId": "Идентификатор объекта",
+      "templateVersion": "Версия шаблона"
+    }
+  },
+  "propertiesPanel": {
+    "title": "Свойства поля",
+    "selectField": "Выберите поле, чтобы изменить его свойства",
+    "readOnly": "Только чтение",
+    "readOnlyDescription": "Опубликованные и снятые с публикации шаблоны нельзя редактировать. Создайте новую версию, чтобы изменить поля.",
+    "label": "Метка",
+    "type": "Тип",
+    "required": "Обязательное",
+    "yes": "Да",
+    "fieldLabel": "Метка поля",
+    "internalKey": "Внутренний ключ",
+    "dataMappingHint": "Используется для сопоставления данных",
+    "requiredField": "Обязательное поле",
+    "helpText": "Подсказка",
+    "placeholder": "Заполнитель",
+    "options": "Варианты",
+    "oneOptionPerLine": "Один вариант в строке",
+    "addMinOptions_one": "Добавьте хотя бы {{count}} вариант.",
+    "addMinOptions_few": "Добавьте хотя бы {{count}} варианта.",
+    "addMinOptions_many": "Добавьте хотя бы {{count}} вариантов.",
+    "addMinOptions_other": "Добавьте хотя бы {{count}} варианта.",
+    "optionsMustBeUnique": "Варианты должны быть уникальными.",
+    "optionsHelpMin_one": "Добавьте хотя бы {{min}} вариант, по одному в строке.",
+    "optionsHelpMin_few": "Добавьте хотя бы {{min}} варианта, по одному в строке.",
+    "optionsHelpMin_many": "Добавьте хотя бы {{min}} вариантов, по одному в строке.",
+    "optionsHelpMin_other": "Добавьте хотя бы {{min}} варианта, по одному в строке.",
+    "optionsHelpRange": "Добавьте {{min}}–{{max}} вариантов, по одному в строке.",
+    "optionLayout": "Расположение вариантов",
+    "layoutVertical": "Вертикально",
+    "layoutHorizontal": "Горизонтально",
+    "dropdownBehavior": "Поведение списка",
+    "allowMultipleSelections": "Разрешить множественный выбор",
+    "searchableDropdown": "Список с поиском",
+    "dateFormat": "Формат даты",
+    "dateFormatHint": "Выбранный формат отображается как подсказка поля даты.",
+    "textAlignment": "Выравнивание текста",
+    "alignLeft": "По левому краю",
+    "alignCenter": "По центру",
+    "alignRight": "По правому краю",
+    "headingLevel": "Уровень заголовка",
+    "headingLarge": "Крупный заголовок",
+    "headingMedium": "Средний заголовок",
+    "headingSmall": "Мелкий заголовок",
+    "instructionStyle": "Стиль инструкции",
+    "toneDefault": "Обычный",
+    "toneInfo": "Информация",
+    "toneWarning": "Предупреждение",
+    "toneSuccess": "Успех",
+    "minLength": "Мин. длина",
+    "maxLength": "Макс. длина",
+    "minValue": "Мин. значение",
+    "maxValue": "Макс. значение",
+    "minDate": "Мин. дата",
+    "maxDate": "Макс. дата",
+    "minTime": "Мин. время",
+    "maxTime": "Макс. время",
+    "timeStep": "Шаг времени (минуты)",
+    "timeStepHint": "Задаёт интервал выбора времени, например 15 или 30 минут.",
+    "clear": "Очистить",
+    "acceptedFileTypes": "Допустимые типы файлов",
+    "selectFileTypes": "Выберите типы файлов",
+    "fileTypesHint": "Выберите один или несколько типов файлов, разрешённых модулем файлов.",
+    "maxSizeMb": "Макс. размер (МБ)",
+    "maxFiles": "Макс. файлов",
+    "penColor": "Цвет пера",
+    "background": "Фон",
+    "reset": "Сбросить",
+    "deleteField": "Удалить поле",
+    "fileTypes": {
+      "pdf": "PDF",
+      "wordDoc": "Документ Word (.doc)",
+      "wordDocx": "Документ Word (.docx)",
+      "excelXls": "Таблица Excel (.xls)",
+      "excelXlsx": "Таблица Excel (.xlsx)",
+      "jpeg": "Изображение JPEG",
+      "png": "Изображение PNG",
+      "gif": "Изображение GIF",
+      "webp": "Изображение WebP",
+      "zip": "Архив ZIP"
+    }
+  },
+  "versions": {
+    "current": "Текущая",
+    "unsupportedFieldsWarning_one": "{{count}} поле этой версии имеет тип, который нельзя отобразить. Оно показано как уведомление ниже.",
+    "unsupportedFieldsWarning_few": "{{count}} поля этой версии имеют типы, которые нельзя отобразить. Они показаны как уведомления ниже.",
+    "unsupportedFieldsWarning_many": "{{count}} полей этой версии имеют типы, которые нельзя отобразить. Они показаны как уведомления ниже.",
+    "unsupportedFieldsWarning_other": "{{count}} полей этой версии имеют типы, которые нельзя отобразить. Они показаны как уведомления ниже.",
+    "publishDraft": "Опубликовать черновую версию",
+    "discardDraft": "Удалить черновую версию",
+    "notesTooLong": "Заметки к версии должны содержать не более {{max}} символов.",
+    "discardModal": {
+      "title": "Удалить черновую версию",
+      "description": "Удаление v{{version}} безвозвратно удалит этот черновик. Опубликованные версии и исторические отправки не затрагиваются.",
+      "cancel": "Отмена",
+      "discarding": "Удаление...",
+      "discard": "Удалить черновик"
+    },
+    "toast": {
+      "discarded": "Черновая версия удалена",
+      "discardFailed": "Не удалось удалить черновую версию"
+    }
+  },
+  "carePlanHistory": {
+    "noPastVersions": "Прошлые версии не найдены.",
+    "version": "Версия v{{version}}",
+    "submitted": "Отправлено {{date}}",
+    "viewCarePlanAria": "Просмотреть меры поддержки v{{version}}"
+  },
+  "library": {
+    "title": "Библиотека полей",
+    "searchPlaceholder": "Поиск полей...",
+    "categories": {
+      "basic": "Базовые",
+      "dateTime": "Дата/время",
+      "choice": "Выбор",
+      "advanced": "Расширенные",
+      "layout": "Макет"
+    },
+    "types": {
+      "text": {
+        "label": "Однострочный текст",
+        "shortLabel": "Текст"
+      },
+      "textarea": {
+        "label": "Многострочный текст",
+        "shortLabel": "Многостр."
+      },
+      "number": {
+        "label": "Число",
+        "shortLabel": "Число"
+      },
+      "date": {
+        "label": "Дата",
+        "shortLabel": "Дата"
+      },
+      "time": {
+        "label": "Время",
+        "shortLabel": "Время"
+      },
+      "checkbox": {
+        "label": "Флажок",
+        "shortLabel": "Флажок"
+      },
+      "radio": {
+        "label": "Переключатель",
+        "shortLabel": "Radio"
+      },
+      "select": {
+        "label": "Выпадающий список",
+        "shortLabel": "Список"
+      },
+      "file_upload": {
+        "label": "Загрузка файла",
+        "shortLabel": "Файл"
+      },
+      "signature": {
+        "label": "Подпись",
+        "shortLabel": "Подпись"
+      },
+      "section_header": {
+        "label": "Заголовок раздела",
+        "shortLabel": "Раздел"
+      },
+      "instructions": {
+        "label": "Инструкции / подсказка",
+        "shortLabel": "Справка"
+      }
+    }
+  }
+}

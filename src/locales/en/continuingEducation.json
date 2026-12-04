@@ -1,0 +1,50 @@
+{
+  "title": "Continuing Education",
+  "description": "Add continuing education records per DSP with expiration tracking.",
+  "addNew": "Add New",
+  "search": "Search by DSP or description",
+  "loading": "Loading...",
+  "download": "Download",
+  "notUploaded": "Not uploaded",
+  "noRecords": "No records found.",
+  "recordCount_one": "{{count}} record",
+  "recordCount_other": "{{count}} records",
+  "expandDsp": "Expand continuing education",
+  "collapseDsp": "Collapse continuing education",
+  "columns": {
+    "dsp": "DSP",
+    "records": "Records",
+    "submissionDate": "Submission Date",
+    "description": "Description",
+    "hours": "Hours",
+    "expirationDate": "Expiration Date",
+    "document": "Document",
+    "action": "Action"
+  },
+  "addTitle": "Add Continuing Education",
+  "editTitle": "Edit Continuing Education",
+  "deleteTitle": "Delete Continuing Education",
+  "deleteDescription": "Are you sure you want to delete this row?",
+  "form": {
+    "dsp": "DSP",
+    "selectDsp": "Select DSP",
+    "submissionDate": "Date of Submission",
+    "description": "Description",
+    "descriptionPlaceholder": "Enter details...",
+    "hours": "Hours",
+    "expirationDate": "Expiration Date",
+    "datePlaceholder": "MM/DD/YYYY",
+    "remove": "Remove",
+    "unnamedDsp": "Unnamed DSP",
+    "supportingDocument": "Supporting Document",
+    "dragDrop": "Drag and drop a file here, or",
+    "chooseFile": "choose a file",
+    "acceptedFormats": "Accepted: PDF, DOC/DOCX, images",
+    "downloadExisting": "Download existing file",
+    "uploadToReplace": "Upload a file to replace it."
+  },
+  "tooltips": {
+    "edit": "Edit",
+    "delete": "Delete"
+  }
+}

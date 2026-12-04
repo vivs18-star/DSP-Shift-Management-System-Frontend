@@ -1,0 +1,376 @@
+/* ─── RiverGrand Custom Toast Styles ─── */
+
+/* Base toast wrapper — overrides react-toastify defaults */
+.Toastify__toast--rg-custom {
+  padding: 0 !important;
+  min-height: auto !important;
+  border-radius: 12px !important;
+  box-shadow:
+    0 4px 16px 0 rgba(26, 92, 92, 0.1),
+    0 1px 4px 0 rgba(47, 58, 61, 0.06) !important;
+  overflow: hidden !important;
+  background: #ffffff !important;
+  cursor: default !important;
+  margin-bottom: 8px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Hide the default react-toastify body padding */
+.Toastify__toast--rg-custom .Toastify__toast-body {
+  padding: 0 !important;
+  margin: 0 !important;
+  width: 100%;
+  min-width: 0;
+}
+
+/* Hide the default close button — we render our own */
+.Toastify__toast--rg-custom .Toastify__close-button {
+  display: none !important;
+}
+
+/* Progress bar styling */
+.Toastify__toast--rg-custom .Toastify__progress-bar {
+  height: 3px !important;
+  border-radius: 0 0 12px 12px !important;
+}
+
+/* Progress bar color per type */
+.Toastify__toast--rg-custom.rg-toast-type--SUCCESS .Toastify__progress-bar {
+  background: var(--success) !important;
+}
+
+.Toastify__toast--rg-custom.rg-toast-type--SAVED_ON_DEVICE
+  .Toastify__progress-bar {
+  background: #2f6f6d !important;
+}
+
+.Toastify__toast--rg-custom.rg-toast-type--ERROR .Toastify__progress-bar {
+  background: var(--destructive) !important;
+}
+
+.Toastify__toast--rg-custom.rg-toast-type--INFO .Toastify__progress-bar {
+  background: var(--info) !important;
+}
+
+.Toastify__toast--rg-custom.rg-toast-type--WARNING .Toastify__progress-bar {
+  background: #f2a65a !important;
+}
+
+/* ─── Custom Toast Component Styles ─── */
+
+/* Width is driven by the container's `--toastify-toast-width`; the card must
+   fill it exactly, otherwise the wrapper's white background shows past this
+   card's border and reads as a stray second edge. */
+.rg-toast {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px 14px 0;
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  border-radius: 12px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Left accent bar */
+.rg-toast__accent {
+  width: 5px;
+  min-height: 52px;
+  align-self: stretch;
+  border-radius: 12px 0 0 12px;
+  flex-shrink: 0;
+}
+
+/* Icon container */
+.rg-toast__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  color: #fff;
+}
+
+.rg-toast__icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Content area */
+.rg-toast__content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.rg-toast__title {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+
+.rg-toast__message {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--muted-foreground);
+  word-break: break-word;
+}
+
+/* Close button */
+.rg-toast__close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: none;
+  background: var(--muted);
+  cursor: pointer;
+  color: var(--muted-foreground);
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+  padding: 0;
+}
+
+.rg-toast__close:hover {
+  background: var(--border);
+  color: var(--foreground);
+}
+
+/* ─── Type-specific solid backgrounds ─── */
+
+.rg-toast--success {
+  background: #ffffff;
+  border: 1px solid #c8e0c7;
+  border-left: none;
+}
+
+.rg-toast--saved-on-device {
+  background: #ffffff;
+  border: 1px solid #b7d4d2;
+  border-left: none;
+}
+
+.rg-toast--error {
+  background: #ffffff;
+  border: 1px solid #eab8c3;
+  border-left: none;
+}
+
+.rg-toast--info {
+  background: #ffffff;
+  border: 1px solid var(--peach-200);
+  border-left: none;
+}
+
+.rg-toast--warning {
+  background: #ffffff;
+  border: 1px solid #f0d4b0;
+  border-left: none;
+}
+
+/* ─── Slide-in animation ─── */
+
+@keyframes rg-toast-slide-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes rg-toast-slide-out {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+.rg-toast-enter {
+  animation: rg-toast-slide-in 0.35s cubic-bezier(0.21, 1.02, 0.73, 1) forwards;
+}
+
+.rg-toast-exit {
+  animation: rg-toast-slide-out 0.3s cubic-bezier(0.06, 0.71, 0.55, 1) forwards;
+}
+
+/* ─── Centered container (errors & warnings) ─── */
+
+/*
+ * Centred on the content area rather than the window: the desktop sidebar eats
+ * `--app-sidebar-offset` from the left, so a plain `left: 50%` lands the toast
+ * left of where the user is actually looking. Shifting by half the offset keeps
+ * it optically centred whether the sidebar is expanded, collapsed or absent.
+ */
+.rg-toast-container--center {
+  top: 50% !important;
+  left: calc(50% + var(--app-sidebar-offset, 0px) / 2) !important;
+  transform: translate(-50%, -50%) !important;
+  /* Wide enough that long validation messages don't wrap into a narrow column */
+  --toastify-toast-width: 420px;
+  max-width: calc(100vw - 32px);
+}
+
+/*
+ * A modal occupies the middle of the viewport, so a 50%-centered toast lands
+ * on the form (search fields, buttons). Pin it to the top of the screen
+ * instead so the message stays visible without covering the dialog.
+ */
+body.modal-open .rg-toast-container--center {
+  top: 24px !important;
+  transform: translate(-50%, 0) !important;
+}
+
+@keyframes rg-toast-center-in {
+  from {
+    transform: translateY(-12px) scale(0.97);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes rg-toast-center-out {
+  from {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-8px) scale(0.97);
+    opacity: 0;
+  }
+}
+
+.rg-toast-center-enter {
+  animation: rg-toast-center-in 0.28s cubic-bezier(0.21, 1.02, 0.73, 1) forwards;
+}
+
+.rg-toast-center-exit {
+  animation: rg-toast-center-out 0.22s ease forwards;
+}
+
+/* ─── Responsive ─── */
+
+@media (max-width: 480px) {
+  .rg-toast {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .Toastify__toast-container {
+    padding: 8px !important;
+  }
+}
+
+/* Auth mobile PWA — toast positioning (light + dark) */
+@media (max-width: 1023px) {
+  .Toastify__toast-container--top-right {
+    top: 16px !important;
+    right: 16px !important;
+    left: 16px !important;
+    width: auto !important;
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  .rg-toast-container--center {
+    top: 50% !important;
+    right: 16px !important;
+    left: 16px !important;
+    width: auto !important;
+    max-width: none !important;
+    padding: 0 !important;
+    transform: translateY(-50%) !important;
+  }
+
+  body.modal-open .rg-toast-container--center {
+    top: 16px !important;
+    transform: none !important;
+  }
+
+  .Toastify__toast--rg-custom {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 8px !important;
+    background: var(--color-surface) !important;
+    border: 1px solid var(--color-border) !important;
+    box-shadow: 0 8px 24px rgba(45, 80, 78, 0.12) !important;
+  }
+
+  .rg-toast {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    width: 100%;
+    padding-right: 12px;
+  }
+
+  .rg-toast--success,
+  .rg-toast--saved-on-device,
+  .rg-toast--error,
+  .rg-toast--info,
+  .rg-toast--warning {
+    background: var(--color-surface) !important;
+    border-color: var(--color-border) !important;
+  }
+
+  .rg-toast__message {
+    color: var(--color-muted-foreground) !important;
+  }
+
+  .rg-toast__close {
+    background: var(--color-muted) !important;
+    color: var(--color-muted-foreground) !important;
+  }
+
+  .rg-toast__close:hover {
+    background: var(--color-border) !important;
+    color: var(--color-foreground) !important;
+  }
+
+  .dark .Toastify__toast--rg-custom {
+    background: var(--card) !important;
+    border: 1px solid var(--border) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+  }
+
+  .dark .rg-toast--success,
+  .dark .rg-toast--saved-on-device,
+  .dark .rg-toast--error,
+  .dark .rg-toast--info,
+  .dark .rg-toast--warning {
+    background: var(--card) !important;
+    border-color: var(--border) !important;
+  }
+
+  .dark .rg-toast__message {
+    color: rgba(255, 255, 255, 0.7) !important;
+  }
+
+  .dark .rg-toast__close {
+    background: var(--muted) !important;
+    color: rgba(255, 255, 255, 0.65) !important;
+  }
+
+  .dark .rg-toast__close:hover {
+    background: var(--border) !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+  }
+}

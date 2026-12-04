@@ -1,0 +1,10 @@
+{
+  "dsp": "DSP",
+  "moreCount": "+ {{count}} more",
+  "datePlaceholder": "MM/DD/YYYY",
+  "notAvailable": "N/A",
+  "empty": {
+    "title": "No visits found",
+    "description": "Try adjusting your filters or selecting a different caregiver"
+  }
+}
